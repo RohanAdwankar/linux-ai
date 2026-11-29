@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T10:28:09.605Z",
+  "generatedAt": "2026-11-29T19:16:24.439Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
     "totalCommits": 951,
-    "totalSubsystems": 258,
+    "totalSubsystems": 256,
     "totalAuthors": 285,
     "totalAgents": 89
   },
@@ -318,6 +318,24 @@
       ]
     },
     {
+      "sha": "f2f961e0983c8f339f842e1a8c351e6963793868",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f2f961e0983c8f339f842e1a8c351e6963793868",
+      "authoredAt": "2026-11-12T12:16:36.000+01:00",
+      "committedAt": "2026-11-15T10:08:13.000+09:00",
+      "authorName": "koraynilay",
+      "committerName": "Namjae Jeon",
+      "subject": "ksmbd: fix negative timestamps being saved to disk",
+      "subsystem": "ksmbd",
+      "assistedBy": [
+        {
+          "raw": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "agent": "Gemini",
+          "model": "3.8-flash-high antigravity-cli-1.5.3"
+        }
+      ]
+    },
+    {
       "sha": "5d325345185015024a86abca4cc5fa6a3f75294e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5d325345185015024a86abca4cc5fa6a3f75294e",
       "authoredAt": "2026-11-12T10:48:54.000+01:00",
@@ -386,6 +404,24 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "e803eb371559d64f337d3078d5e7749716b39160",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e803eb371559d64f337d3078d5e7749716b39160",
+      "authoredAt": "2026-11-11T23:25:34.000+01:00",
+      "committedAt": "2026-11-15T10:08:12.000+09:00",
+      "authorName": "koraynilay",
+      "committerName": "Namjae Jeon",
+      "subject": "ksmbd: fix timestamp corruption on special values",
+      "subsystem": "ksmbd",
+      "assistedBy": [
+        {
+          "raw": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "agent": "Gemini",
+          "model": "3.8-flash-high antigravity-cli-1.5.3"
         }
       ]
     },
@@ -494,6 +530,24 @@
           "identity": "Claude:opus-4-7",
           "agent": "Claude",
           "model": "opus-4-7"
+        }
+      ]
+    },
+    {
+      "sha": "953e4f5a168238731a1ccf7c7631c83e19dbd7fd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/953e4f5a168238731a1ccf7c7631c83e19dbd7fd",
+      "authoredAt": "2026-11-10T17:16:59.000+01:00",
+      "committedAt": "2026-11-15T10:08:12.000+09:00",
+      "authorName": "koraynilay",
+      "committerName": "Namjae Jeon",
+      "subject": "ksmbd: set create_time to btime in ksmbd_vfs_fill_dentry_attrs()",
+      "subsystem": "ksmbd",
+      "assistedBy": [
+        {
+          "raw": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "agent": "Gemini",
+          "model": "3.8-flash-high antigravity-cli-1.5.3"
         }
       ]
     },
@@ -17102,60 +17156,6 @@
       "committerName": "Greg Kroah-Hartman",
       "subject": "usb: gadget: m66592-udc: Free the IRQ before unmapping registers",
       "subsystem": "usb",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2cf184caab8b406fdd9db126ee40d62418237456",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2cf184caab8b406fdd9db126ee40d62418237456",
-      "authoredAt": "2026-10-02T23:04:39.000-04:00",
-      "committedAt": "2026-10-14T13:28:57.000+01:00",
-      "authorName": "Myeonghun Pak",
-      "committerName": "Lee Jones",
-      "subject": "backlight: lm3630a: Cancel delayed work before destroying workqueue",
-      "subsystem": "backlight",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e2f08fadb48509c239e47cdaf81438c162395932",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e2f08fadb48509c239e47cdaf81438c162395932",
-      "authoredAt": "2026-10-02T19:51:35.000-07:00",
-      "committedAt": "2026-10-19T17:21:22.000-07:00",
-      "authorName": "Fan Wu",
-      "committerName": "Fan Wu",
-      "subject": "ipe: update the project and test suite links",
-      "subsystem": "ipe",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0e5f66bf052223aa5c8caeb8554a7577b54c302f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0e5f66bf052223aa5c8caeb8554a7577b54c302f",
-      "authoredAt": "2026-10-02T19:51:34.000-07:00",
-      "committedAt": "2026-10-19T17:21:22.000-07:00",
-      "authorName": "Fan Wu",
-      "committerName": "Fan Wu",
-      "subject": "ipe: fix enforcement audit",
-      "subsystem": "ipe",
       "assistedBy": [
         {
           "raw": "LLM",
