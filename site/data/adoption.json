@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-03T18:12:59.255Z",
+  "generatedAt": "2026-12-04T09:42:34.481Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 950,
-    "totalSubsystems": 256,
-    "totalAuthors": 288,
-    "totalAgents": 88
+    "totalCommits": 944,
+    "totalSubsystems": 254,
+    "totalAuthors": 287,
+    "totalAgents": 86
   },
   "commits": [
     {
@@ -602,6 +602,24 @@
           "identity": "Opencode:deepseek-v4.1-flash",
           "agent": "Opencode",
           "model": "deepseek-v4.1-flash"
+        }
+      ]
+    },
+    {
+      "sha": "fdec80191ba24cfa4f6f374156efa2dab3828bc1",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fdec80191ba24cfa4f6f374156efa2dab3828bc1",
+      "authoredAt": "2026-11-10T09:25:12.000Z",
+      "committedAt": "2026-11-19T08:42:08.000+01:00",
+      "authorName": "Sewook Seo",
+      "committerName": "Steffen Klassert",
+      "subject": "xfrm: check inner family via skb_dst for small_ipv6 DF clearing",
+      "subsystem": "xfrm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -1884,6 +1902,24 @@
       ]
     },
     {
+      "sha": "2f3afcc47c3c702ba7a556b3ee8567f2b95ef5fd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2f3afcc47c3c702ba7a556b3ee8567f2b95ef5fd",
+      "authoredAt": "2026-10-29T11:19:11.000+08:00",
+      "committedAt": "2026-11-05T10:18:15.000+01:00",
+      "authorName": "Cen Zhang",
+      "committerName": "Steffen Klassert",
+      "subject": "xfrm: keep the mode module pinned until destroy_state returns",
+      "subsystem": "xfrm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "6cea839b2de04818e1b638b68993a1b94eb17081",
       "htmlUrl": "https://github.com/torvalds/linux/commit/6cea839b2de04818e1b638b68993a1b94eb17081",
       "authoredAt": "2026-10-29T10:12:30.000+08:00",
@@ -2856,6 +2892,24 @@
       ]
     },
     {
+      "sha": "66a8ea84d849423c832910f3be3cabe1f2dd0d56",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/66a8ea84d849423c832910f3be3cabe1f2dd0d56",
+      "authoredAt": "2026-10-23T02:32:17.000+08:00",
+      "committedAt": "2026-11-05T10:18:14.000+01:00",
+      "authorName": "Zhiling Zou",
+      "committerName": "Steffen Klassert",
+      "subject": "xfrm: ipcomp: account full fragment pages in truesize",
+      "subsystem": "xfrm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "11b5cd14c0eecae458cecbe53d21a3dbc10190f5",
       "htmlUrl": "https://github.com/torvalds/linux/commit/11b5cd14c0eecae458cecbe53d21a3dbc10190f5",
       "authoredAt": "2026-10-22T11:19:34.000-07:00",
@@ -3769,6 +3823,24 @@
           "raw": "LLM",
           "identity": "LLM",
           "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "680451326592b1c6e37197f6deaac34bd65f5d8a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/680451326592b1c6e37197f6deaac34bd65f5d8a",
+      "authoredAt": "2026-10-20T14:51:25.000+08:00",
+      "committedAt": "2026-11-26T10:14:46.000+01:00",
+      "authorName": "Maoyi Xie",
+      "committerName": "Stefan Schmidt",
+      "subject": "ieee802154: look up the wpan_phy dump ifindex in the caller's netns",
+      "subsystem": "ieee802154",
+      "assistedBy": [
+        {
+          "raw": "LLM codeql",
+          "identity": "LLM codeql",
+          "agent": "LLM codeql",
           "model": ""
         }
       ]
@@ -16952,192 +17024,6 @@
       "committerName": "Paolo Abeni",
       "subject": "net/rds: don't let the rdma_cm destroy an id RDS still owns on route failure",
       "subsystem": "net/rds",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "492ba6ac1b1ffb8a06ff52db0825c1af2cdb28c8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/492ba6ac1b1ffb8a06ff52db0825c1af2cdb28c8",
-      "authoredAt": "2026-10-03T09:34:07.000-07:00",
-      "committedAt": "2026-10-12T18:11:20.000+02:00",
-      "authorName": "Aohan Mei",
-      "committerName": "Paolo Abeni",
-      "subject": "net: rds: fix uninitialized trans dereference in CM event handler",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "CodeBuddy:Kimi-K3",
-          "identity": "CodeBuddy:Kimi-K3",
-          "agent": "CodeBuddy",
-          "model": "Kimi-K3"
-        },
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "af53cdc10cdea83e00dd6ae0f263ea4897f83947",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/af53cdc10cdea83e00dd6ae0f263ea4897f83947",
-      "authoredAt": "2026-10-03T16:33:25.000+03:00",
-      "committedAt": "2026-10-04T20:30:52.000+02:00",
-      "authorName": "Denis Yakovlev",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: hda/realtek: Enable headset mic on HONOR MagicBook Pro 16 2024",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "48eb74077beb6f2310b817ab2b033c0352cd1e49",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/48eb74077beb6f2310b817ab2b033c0352cd1e49",
-      "authoredAt": "2026-10-03T15:26:12.000+02:00",
-      "committedAt": "2026-10-04T20:35:52.000+02:00",
-      "authorName": "Henrik Enquist",
-      "committerName": "Takashi Iwai",
-      "subject": "selftests/alsa: Add a test for snd-aloop notify mode",
-      "subsystem": "selftests/alsa",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "ded106036984a9dd766e7e1451b02e2d15c81438",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ded106036984a9dd766e7e1451b02e2d15c81438",
-      "authoredAt": "2026-10-03T15:26:11.000+02:00",
-      "committedAt": "2026-10-04T20:35:52.000+02:00",
-      "authorName": "Henrik Enquist",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: aloop: Don't constrain playback params in notify mode",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "e6ac89b8b1c12e9104df45a14a26e2dfa96ded06",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e6ac89b8b1c12e9104df45a14a26e2dfa96ded06",
-      "authoredAt": "2026-10-03T11:53:17.000Z",
-      "committedAt": "2026-10-03T13:23:31.000-10:00",
-      "authorName": "Kuba Piecuch",
-      "committerName": "Tejun Heo",
-      "subject": "sched_ext: Generate qseq from a per-task counter",
-      "subsystem": "sched_ext",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5.5",
-          "identity": "Claude:claude-opus-5.5",
-          "agent": "Claude",
-          "model": "claude-opus-5.5"
-        }
-      ]
-    },
-    {
-      "sha": "50abb4245e1ecdd679aef504543bdbc055dc9247",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/50abb4245e1ecdd679aef504543bdbc055dc9247",
-      "authoredAt": "2026-10-03T19:30:29.000+09:00",
-      "committedAt": "2026-11-22T22:24:14.000-08:00",
-      "authorName": "Donggeun Yoo",
-      "committerName": "Andrew Morton",
-      "subject": "userfaultfd: clear the inherited uffd bit in move_swap_pte()",
-      "subsystem": "userfaultfd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "624ee129620a054466b6a29d98cd7a40ccc239cd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/624ee129620a054466b6a29d98cd7a40ccc239cd",
-      "authoredAt": "2026-10-03T19:22:21.000+09:00",
-      "committedAt": "2026-10-05T18:20:14.000-05:00",
-      "authorName": "Donggeun Yoo",
-      "committerName": "Bjorn Helgaas",
-      "subject": "PCI/DOE: Fix double free of a duplicate feature's sysfs name",
-      "subsystem": "pci/doe",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6541871e8e63e721733cd120af4d9cd22c5ef62f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6541871e8e63e721733cd120af4d9cd22c5ef62f",
-      "authoredAt": "2026-10-03T19:18:54.000+09:00",
-      "committedAt": "2026-10-04T20:28:59.000+02:00",
-      "authorName": "Sung Byeongchan",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: pcmtest: handle multiple wraps in random capture fill",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "OpenAI Codex",
-          "identity": "OpenAI Codex",
-          "agent": "OpenAI Codex",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f00d7a241f846b053e89c0bb2285ef5988d4cafc",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f00d7a241f846b053e89c0bb2285ef5988d4cafc",
-      "authoredAt": "2026-10-03T09:34:59.000Z",
-      "committedAt": "2026-10-31T12:24:17.000+08:00",
-      "authorName": "Evanshenf",
-      "committerName": "Icenowy Zheng",
-      "subject": "drm/loongson: Handle buffer mapping failures when clearing a BO",
-      "subsystem": "drm/loongson",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f086dbdeb6e56510e158a853d752c6d8ed9e0674",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f086dbdeb6e56510e158a853d752c6d8ed9e0674",
-      "authoredAt": "2026-10-03T09:34:58.000Z",
-      "committedAt": "2026-10-31T12:24:15.000+08:00",
-      "authorName": "Evanshenf",
-      "committerName": "Icenowy Zheng",
-      "subject": "drm/loongson: Fix double free on BO initialization failure",
-      "subsystem": "drm/loongson",
       "assistedBy": [
         {
           "raw": "LLM",
