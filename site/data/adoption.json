@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:50:08.910Z",
+  "generatedAt": "2026-12-05T10:45:56.963Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
@@ -7,10 +7,46 @@
   "stats": {
     "totalCommits": 943,
     "totalSubsystems": 253,
-    "totalAuthors": 286,
-    "totalAgents": 86
+    "totalAuthors": 288,
+    "totalAgents": 90
   },
   "commits": [
+    {
+      "sha": "6aa8bc0cd6f3d51df869ddb5201c062f6471f4c2",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/6aa8bc0cd6f3d51df869ddb5201c062f6471f4c2",
+      "authoredAt": "2026-11-30T22:40:40.000+01:00",
+      "committedAt": "2026-12-02T17:45:18.000-05:00",
+      "authorName": "Christoph Berliner",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdgpu/gfx9: deactivate the KIQ before MODE2 on APUs",
+      "subsystem": "drm/amdgpu/gfx9",
+      "assistedBy": [
+        {
+          "raw": "Claude:Opus 5.5",
+          "identity": "Claude:Opus 5.5",
+          "agent": "Claude",
+          "model": "Opus 5.5"
+        }
+      ]
+    },
+    {
+      "sha": "c68fd850e226fc93a41d92cdf8dcc397766cc079",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c68fd850e226fc93a41d92cdf8dcc397766cc079",
+      "authoredAt": "2026-11-23T14:09:54.000+02:00",
+      "committedAt": "2026-11-30T09:01:06.000+02:00",
+      "authorName": "Frederik Schwan",
+      "committerName": "Joonas Lahtinen",
+      "subject": "drm/i915/dp: Fix source PHY updates for UHBR links with LTTPRs",
+      "subsystem": "drm/i915/dp",
+      "assistedBy": [
+        {
+          "raw": "Codex:gpt-6",
+          "identity": "Codex:gpt-6",
+          "agent": "Codex",
+          "model": "gpt-6"
+        }
+      ]
+    },
     {
       "sha": "851fb23c38be595f9255a4245a0c3c38869f0d36",
       "htmlUrl": "https://github.com/torvalds/linux/commit/851fb23c38be595f9255a4245a0c3c38869f0d36",
@@ -404,6 +440,42 @@
           "identity": "chatgpt:gpt-6.1-sol",
           "agent": "chatgpt",
           "model": "gpt-6.1-sol"
+        }
+      ]
+    },
+    {
+      "sha": "0dc26e19f41e292fb97b171e4e93ff112a1e3ab6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0dc26e19f41e292fb97b171e4e93ff112a1e3ab6",
+      "authoredAt": "2026-11-12T15:56:34.000+10:30",
+      "committedAt": "2026-11-27T03:19:09.000+01:00",
+      "authorName": "Qu Wenruo",
+      "committerName": "David Sterba",
+      "subject": "btrfs: fix double free of anon_dev in btrfs_get_root_ref() on -EEXIST",
+      "subsystem": "btrfs",
+      "assistedBy": [
+        {
+          "raw": "LLM (exposing the bug)",
+          "identity": "LLM (exposing the bug)",
+          "agent": "LLM (exposing the bug)",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "3d636a60fcafca5fa70a5d419111708429c53d48",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3d636a60fcafca5fa70a5d419111708429c53d48",
+      "authoredAt": "2026-11-12T15:56:33.000+10:30",
+      "committedAt": "2026-11-27T03:19:03.000+01:00",
+      "authorName": "Qu Wenruo",
+      "committerName": "David Sterba",
+      "subject": "btrfs: fix anon_dev leak when snapshot creation races with a root read",
+      "subsystem": "btrfs",
+      "assistedBy": [
+        {
+          "raw": "LLM (planning and coding)",
+          "identity": "LLM (planning and coding)",
+          "agent": "LLM (planning and coding)",
+          "model": ""
         }
       ]
     },
@@ -7346,6 +7418,24 @@
       "committerName": "Paulo Alcantara",
       "subject": "smb: client: do not pass a NULL buf to is_oplock_break()",
       "subsystem": "smb",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "09c1dd5c119276c43b381fd9cea36a9fea07da93",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/09c1dd5c119276c43b381fd9cea36a9fea07da93",
+      "authoredAt": "2026-10-14T08:45:26.000+02:00",
+      "committedAt": "2026-11-20T13:22:56.000+01:00",
+      "authorName": "Frieder Schrempf",
+      "committerName": "Michael Walle",
+      "subject": "mtd: spinand: Do not re-enable continuous reads vetoed during variant selection",
+      "subsystem": "mtd",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -16916,96 +17006,6 @@
       "committerName": "Greg Kroah-Hartman",
       "subject": "usb: typec: ucsi: ccg: Validate altmode index in GET_CURRENT_CAM response",
       "subsystem": "usb",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "53f6efe00cea0c0cf7bd99debe3cdac8567170b5",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/53f6efe00cea0c0cf7bd99debe3cdac8567170b5",
-      "authoredAt": "2026-10-03T21:01:55.000Z",
-      "committedAt": "2026-10-13T08:34:26.000-07:00",
-      "authorName": "Jérémy Jean",
-      "committerName": "Keith Busch",
-      "subject": "nvmet-auth: serialize access to DH-HMAC-CHAP state to fix UAF",
-      "subsystem": "nvmet-auth",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f86bc8a7421defdff701addfb66b286c13abf024",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f86bc8a7421defdff701addfb66b286c13abf024",
-      "authoredAt": "2026-10-03T21:22:56.000+02:00",
-      "committedAt": "2026-10-14T14:32:01.000+08:00",
-      "authorName": "Karl Mehltretter",
-      "committerName": "Jeff Chen",
-      "subject": "wifi: nxpwifi: return timeout error from nxpwifi_sdio_poll_card_status()",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "58e7bca5cf264e910ad9199cfc40246e0a2834f4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/58e7bca5cf264e910ad9199cfc40246e0a2834f4",
-      "authoredAt": "2026-10-03T21:07:38.000+02:00",
-      "committedAt": "2026-10-05T15:04:20.000+02:00",
-      "authorName": "Karl Mehltretter",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: es8375: use devm_clk_get_optional() for mclk",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ba4564fc66ae796f5070925b803e8f3039423ffb",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ba4564fc66ae796f5070925b803e8f3039423ffb",
-      "authoredAt": "2026-10-03T20:42:26.000+02:00",
-      "committedAt": "2026-11-20T13:25:18.000+05:30",
-      "authorName": "Karl Mehltretter",
-      "committerName": "Madhavan Srinivasan",
-      "subject": "powerpc32/bpf: return false from bpf_jit_supports_fsession() on ppc32",
-      "subsystem": "powerpc32/bpf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e1b3c2630d5b8bc755fe4ba86d20d08c734eb504",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e1b3c2630d5b8bc755fe4ba86d20d08c734eb504",
-      "authoredAt": "2026-10-03T18:16:42.000Z",
-      "committedAt": "2026-10-20T15:41:38.000-07:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Guenter Roeck",
-      "subject": "hwmon: (npcm750-pwm-fan) serialize PWM register updates",
-      "subsystem": "hwmon",
       "assistedBy": [
         {
           "raw": "LLM",
