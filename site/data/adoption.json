@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:17:00.941Z",
+  "generatedAt": "2026-12-06T01:01:23.550Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
@@ -7,8 +7,8 @@
   "stats": {
     "totalCommits": 943,
     "totalSubsystems": 253,
-    "totalAuthors": 288,
-    "totalAgents": 90
+    "totalAuthors": 287,
+    "totalAgents": 89
   },
   "commits": [
     {
@@ -26,6 +26,42 @@
           "identity": "Claude:Opus 5.5",
           "agent": "Claude",
           "model": "Opus 5.5"
+        }
+      ]
+    },
+    {
+      "sha": "ddd65481541673361b23ea7efd7981f2f2242cd0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ddd65481541673361b23ea7efd7981f2f2242cd0",
+      "authoredAt": "2026-11-30T11:13:15.000-07:00",
+      "committedAt": "2026-12-01T19:58:12.000-08:00",
+      "authorName": "Luke Macken",
+      "committerName": "Keith Busch",
+      "subject": "nvme-pci: add NVME_QUIRK_DMAPOOL_ALIGN_512 for UMIS AM6B0",
+      "subsystem": "nvme-pci",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "04dcdfc5a636ae63f5674dc03703c2bf7b8b027d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/04dcdfc5a636ae63f5674dc03703c2bf7b8b027d",
+      "authoredAt": "2026-11-25T08:04:20.000-08:00",
+      "committedAt": "2026-11-30T07:44:07.000-08:00",
+      "authorName": "Weiming Shi",
+      "committerName": "Keith Busch",
+      "subject": "nvmet-tcp: reserve connect header digest and align PDUs",
+      "subsystem": "nvmet-tcp",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -16970,42 +17006,6 @@
       "committerName": "Sebastian Reichel",
       "subject": "power: supply: sbs-battery: disable polling before supply teardown",
       "subsystem": "power",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ca75b38b1a3c2eabe81d231dae4ea180cf6287cd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ca75b38b1a3c2eabe81d231dae4ea180cf6287cd",
-      "authoredAt": "2026-10-03T18:28:53.000-04:00",
-      "committedAt": "2026-10-06T10:21:08.000Z",
-      "authorName": "James Fairweather",
-      "committerName": "Tzung-Bi Shih",
-      "subject": "platform/chrome: cros_usbpd_notify: Only use drvdata when parent is GOOG0004",
-      "subsystem": "platform/chrome",
-      "assistedBy": [
-        {
-          "raw": "claude-opus-5-5 checkpatch",
-          "identity": "claude-opus-5-5 checkpatch",
-          "agent": "claude-opus-5-5 checkpatch",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "02ee864e8d2142c5648998944c3306ea6a763c26",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/02ee864e8d2142c5648998944c3306ea6a763c26",
-      "authoredAt": "2026-10-03T17:55:20.000-04:00",
-      "committedAt": "2026-10-11T15:46:37.000+02:00",
-      "authorName": "Seungjin Bae",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "usb: typec: ucsi: ccg: Validate altmode index in GET_CURRENT_CAM response",
-      "subsystem": "usb",
       "assistedBy": [
         {
           "raw": "LLM",
