@@ -1,16 +1,52 @@
 {
-  "generatedAt": "2026-12-10T14:30:43.137Z",
+  "generatedAt": "2026-12-11T07:37:27.926Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 939,
-    "totalSubsystems": 253,
-    "totalAuthors": 287,
+    "totalCommits": 938,
+    "totalSubsystems": 256,
+    "totalAuthors": 285,
     "totalAgents": 89
   },
   "commits": [
+    {
+      "sha": "e9d9699e23504269824e7dbb9272576ced3d3b64",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e9d9699e23504269824e7dbb9272576ced3d3b64",
+      "authoredAt": "2026-12-02T19:35:03.000Z",
+      "committedAt": "2026-12-08T21:24:30.000-05:00",
+      "authorName": "Amir Hosseini",
+      "committerName": "Willem de Bruijn",
+      "subject": "tcp: avoid table_perturb overflow on single node hosts",
+      "subsystem": "tcp",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "a9b43e10b3b7747fcd25598537cdbfd0699fbbba",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a9b43e10b3b7747fcd25598537cdbfd0699fbbba",
+      "authoredAt": "2026-12-01T17:08:14.000+09:00",
+      "committedAt": "2026-12-08T21:24:36.000-05:00",
+      "authorName": "Kyuwon Cho",
+      "committerName": "Willem de Bruijn",
+      "subject": "gtp: don't account echo responses to the ingress device",
+      "subsystem": "gtp",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
     {
       "sha": "6aa8bc0cd6f3d51df869ddb5201c062f6471f4c2",
       "htmlUrl": "https://github.com/torvalds/linux/commit/6aa8bc0cd6f3d51df869ddb5201c062f6471f4c2",
@@ -44,6 +80,60 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "52c4864252b005693930fad3b4596be78ccee930",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/52c4864252b005693930fad3b4596be78ccee930",
+      "authoredAt": "2026-11-30T14:56:17.000+09:00",
+      "committedAt": "2026-12-06T22:08:36.000-05:00",
+      "authorName": "Kyuwon Cho",
+      "committerName": "Willem de Bruijn",
+      "subject": "ip6_gre: return the full header length from ip6gre_header()",
+      "subsystem": "ip6_gre",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "aac2d3a2eb42e55f0e13e42c1d093600a1ef81d4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/aac2d3a2eb42e55f0e13e42c1d093600a1ef81d4",
+      "authoredAt": "2026-11-30T14:56:16.000+09:00",
+      "committedAt": "2026-12-06T22:08:36.000-05:00",
+      "authorName": "Kyuwon Cho",
+      "committerName": "Willem de Bruijn",
+      "subject": "ip6_gre: clear the optional GRE fields in ip6gre_header()",
+      "subsystem": "ip6_gre",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "480e4c7108fbb9f6487ccaf7d3ca1b7cbfbb3224",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/480e4c7108fbb9f6487ccaf7d3ca1b7cbfbb3224",
+      "authoredAt": "2026-11-30T14:56:15.000+09:00",
+      "committedAt": "2026-12-06T22:08:36.000-05:00",
+      "authorName": "Kyuwon Cho",
+      "committerName": "Willem de Bruijn",
+      "subject": "ip_gre: clear the optional GRE fields in ipgre_header()",
+      "subsystem": "ip_gre",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -16831,114 +16921,6 @@
           "raw": "GPT-6 Astra",
           "identity": "GPT-6 Astra",
           "agent": "GPT-6 Astra",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b2010b3a0dbe7da9a1bccce1a78440f8083c69b7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b2010b3a0dbe7da9a1bccce1a78440f8083c69b7",
-      "authoredAt": "2026-10-04T21:12:30.000+09:00",
-      "committedAt": "2026-11-03T10:38:19.000+01:00",
-      "authorName": "FUJITA Tomonori",
-      "committerName": "Johannes Berg",
-      "subject": "rust: arch/um: Fix loading Rust modules",
-      "subsystem": "rust",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "cd9c0566b5b3ccff979b47dbb4abc9e4ad1ada30",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/cd9c0566b5b3ccff979b47dbb4abc9e4ad1ada30",
-      "authoredAt": "2026-10-04T14:14:50.000+03:00",
-      "committedAt": "2026-10-05T15:21:51.000+02:00",
-      "authorName": "Andrei-Alexandru Bleortu",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211: keep the BSS color while a color change is pending",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6b93e8b453fa27a1b6a1d472f3ff8663e6811fae",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6b93e8b453fa27a1b6a1d472f3ff8663e6811fae",
-      "authoredAt": "2026-10-04T19:27:58.000+09:00",
-      "committedAt": "2026-10-05T09:37:59.000+03:00",
-      "authorName": "Joonhoe Kim",
-      "committerName": "Dmitry Baryshkov",
-      "subject": "drm/msm/dpu: round up the compressed INTF width",
-      "subsystem": "drm/msm/dpu",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2b23952d70d43321a90dd8a06bcaab04a1a73118",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2b23952d70d43321a90dd8a06bcaab04a1a73118",
-      "authoredAt": "2026-10-04T06:25:25.000-04:00",
-      "committedAt": "2026-10-13T15:56:57.000+02:00",
-      "authorName": "Joshua Mulloy",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "misc: tifm: don't clear dev->driver in tifm_device_remove()",
-      "subsystem": "misc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b3f17433a1eb9f89b79f8459d7661207abce0b9c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b3f17433a1eb9f89b79f8459d7661207abce0b9c",
-      "authoredAt": "2026-10-04T18:23:46.000+08:00",
-      "committedAt": "2026-10-13T20:59:11.000+01:00",
-      "authorName": "Runyu Xiao",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wcd937x: request watchdog IRQs without devm",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1acc65c30f85d3cce8dbd53ab40d59339a0add85",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1acc65c30f85d3cce8dbd53ab40d59339a0add85",
-      "authoredAt": "2026-10-04T13:16:22.000+03:00",
-      "committedAt": "2026-10-09T18:26:50.000+02:00",
-      "authorName": "Itai Handler",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-crypt: allow encryption sector size up to PAGE_SIZE",
-      "subsystem": "dm-crypt",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
           "model": ""
         }
       ]
