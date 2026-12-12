@@ -1,16 +1,70 @@
 {
-  "generatedAt": "2026-12-11T07:37:27.926Z",
+  "generatedAt": "2026-12-12T01:32:24.415Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 938,
+    "totalCommits": 933,
     "totalSubsystems": 256,
-    "totalAuthors": 285,
-    "totalAgents": 89
+    "totalAuthors": 290,
+    "totalAgents": 90
   },
   "commits": [
+    {
+      "sha": "29993a4d8c8d0338246ffd01e99e40221fa64d9e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/29993a4d8c8d0338246ffd01e99e40221fa64d9e",
+      "authoredAt": "2026-12-07T19:51:32.000Z",
+      "committedAt": "2026-12-08T16:40:03.000Z",
+      "authorName": "Lee Mann",
+      "committerName": "Mark Brown",
+      "subject": "ASoC: tas2783-sdw: only split the stereo stream when the amps share a link",
+      "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "846c8076334f9b3da56a0c2e1e5e48f69a5976b6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/846c8076334f9b3da56a0c2e1e5e48f69a5976b6",
+      "authoredAt": "2026-12-07T19:50:42.000+03:00",
+      "committedAt": "2026-12-07T17:11:49.000Z",
+      "authorName": "Andrey Starostin",
+      "committerName": "Mark Brown",
+      "subject": "ASoC: amd: yc: Add DMI entry for Acer Extensa 215-23",
+      "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "5310547c148b0c4e41ead05a40b86a1c4096e3ab",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5310547c148b0c4e41ead05a40b86a1c4096e3ab",
+      "authoredAt": "2026-12-03T22:18:26.000Z",
+      "committedAt": "2026-12-07T15:33:26.000Z",
+      "authorName": "Lee Mann",
+      "committerName": "Mark Brown",
+      "subject": "ASoC: tas2783-sdw: restore the stereo split when no SDCA function data",
+      "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
     {
       "sha": "e9d9699e23504269824e7dbb9272576ced3d3b64",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e9d9699e23504269824e7dbb9272576ced3d3b64",
@@ -26,6 +80,24 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "f71224d54dde7448e81932b0b1d1a054367787b0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f71224d54dde7448e81932b0b1d1a054367787b0",
+      "authoredAt": "2026-12-01T23:28:14.000Z",
+      "committedAt": "2026-12-02T10:28:08.000+01:00",
+      "authorName": "Changyul Lee",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "slimbus: messaging: hold lock until transaction is completed",
+      "subsystem": "slimbus",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -84,6 +156,24 @@
       ]
     },
     {
+      "sha": "2a959c01b692c56c95867f252dbc8ffec5e2f769",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2a959c01b692c56c95867f252dbc8ffec5e2f769",
+      "authoredAt": "2026-11-30T15:28:36.000+08:00",
+      "committedAt": "2026-12-07T10:39:21.000-07:00",
+      "authorName": "Diangang Li",
+      "committerName": "Jens Axboe",
+      "subject": "io_uring/dma-buf: release the I/O context before the target file",
+      "subsystem": "io_uring/dma-buf",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "52c4864252b005693930fad3b4596be78ccee930",
       "htmlUrl": "https://github.com/torvalds/linux/commit/52c4864252b005693930fad3b4596be78ccee930",
       "authoredAt": "2026-11-30T14:56:17.000+09:00",
@@ -128,6 +218,42 @@
       "committerName": "Willem de Bruijn",
       "subject": "ip_gre: clear the optional GRE fields in ipgre_header()",
       "subsystem": "ip_gre",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "5bd1507e726887d82629fb7653c63d61bf7405a6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5bd1507e726887d82629fb7653c63d61bf7405a6",
+      "authoredAt": "2026-11-30T04:42:45.000Z",
+      "committedAt": "2026-12-03T21:30:42.000+01:00",
+      "authorName": "Weihong Guan",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "USB: cdc-acm: Add MISSING_CAP_BRK quirk for the CH347F",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5.5",
+          "identity": "Claude:claude-opus-5.5",
+          "agent": "Claude",
+          "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
+      "authoredAt": "2026-11-29T14:26:59.000+01:00",
+      "committedAt": "2026-12-03T21:30:16.000+01:00",
+      "authorName": "Lennard Kittner",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: core: Add quirk for HyperX Cloud III S Wireless dongle",
+      "subsystem": "usb",
       "assistedBy": [
         {
           "raw": "Claude:claude-opus-5-5",
@@ -476,6 +602,24 @@
           "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.7",
           "agent": "Gemini",
           "model": "3.8-flash-high antigravity-cli-1.5.7"
+        }
+      ]
+    },
+    {
+      "sha": "7b7139e470ec9e4d9901ba252c2e2bee22f5dbcb",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7b7139e470ec9e4d9901ba252c2e2bee22f5dbcb",
+      "authoredAt": "2026-11-15T18:11:51.000-06:00",
+      "committedAt": "2026-12-09T14:56:55.000-05:00",
+      "authorName": "Claudio Forain",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amd/display: Disallow idle on cursor update during ISM hysteresis",
+      "subsystem": "drm/amd/display",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -12060,6 +12204,24 @@
       ]
     },
     {
+      "sha": "4edb1f316c7a1eb56e0ede5bf01360ee7e670231",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4edb1f316c7a1eb56e0ede5bf01360ee7e670231",
+      "authoredAt": "2026-10-09T02:41:19.000+04:00",
+      "committedAt": "2026-12-03T21:29:10.000+01:00",
+      "authorName": "Aleksei Berezin",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: typec: ucsi: acpi: Add quirk for ASUS ROG Zephyrus Duo 16 GX650PI",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "Claude Opus 5.5 iasl",
+          "identity": "Claude Opus 5.5 iasl",
+          "agent": "Claude Opus 5.5 iasl",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "0d357d9cdc2b6c97d4c6dcbff2181ffc863cc81d",
       "htmlUrl": "https://github.com/torvalds/linux/commit/0d357d9cdc2b6c97d4c6dcbff2181ffc863cc81d",
       "authoredAt": "2026-10-08T18:15:15.000-03:00",
@@ -16669,258 +16831,6 @@
           "raw": "LOLLM # finding obvious bugs",
           "identity": "LOLLM # finding obvious bugs",
           "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1f2a40f954c848dff9d8bb6d81e404f9e47f0e81",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1f2a40f954c848dff9d8bb6d81e404f9e47f0e81",
-      "authoredAt": "2026-10-05T15:34:18.000+11:00",
-      "committedAt": "2026-10-17T23:28:00.000+02:00",
-      "authorName": "Andrew Pam",
-      "committerName": "Sebastian Reichel",
-      "subject": "power: supply: cros_charge-control: restore EC state on resume",
-      "subsystem": "power",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "5831f5fef10030c175e585d51b0e793dc6fef6ab",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/5831f5fef10030c175e585d51b0e793dc6fef6ab",
-      "authoredAt": "2026-10-04T23:56:53.000Z",
-      "committedAt": "2026-10-19T22:06:09.000+02:00",
-      "authorName": "Igor Velkov",
-      "committerName": "Alexandre Belloni",
-      "subject": "rtc: pcf8563: pass the driver data to the alarm interrupt handler",
-      "subsystem": "rtc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a7fe96e04160cae30b7543c5d8d23aaeefea328d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a7fe96e04160cae30b7543c5d8d23aaeefea328d",
-      "authoredAt": "2026-10-04T17:28:21.000-05:00",
-      "committedAt": "2026-10-13T15:32:31.000+02:00",
-      "authorName": "Marinela Tatiana Selseth",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "staging: rtl8723bs: remove dead antenna diversity infrastructure (FAT/SWAT)",
-      "subsystem": "staging",
-      "assistedBy": [
-        {
-          "raw": "Gemini",
-          "identity": "Gemini",
-          "agent": "Gemini",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2281f0473fa257d19d59c9e430e91b5a76f418bc",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2281f0473fa257d19d59c9e430e91b5a76f418bc",
-      "authoredAt": "2026-10-04T22:15:41.000Z",
-      "committedAt": "2026-10-20T15:41:23.000-07:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Guenter Roeck",
-      "subject": "hwmon: (ftsteutates) serialise the watchdog and sensors",
-      "subsystem": "hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b8249a3b6b36937e660d7217773ab18111c6b7fe",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b8249a3b6b36937e660d7217773ab18111c6b7fe",
-      "authoredAt": "2026-10-04T22:15:39.000Z",
-      "committedAt": "2026-10-20T15:41:30.000-07:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Guenter Roeck",
-      "subject": "hwmon: (nct7904) serialise the watchdog and sensors",
-      "subsystem": "hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "666d66df25253070cb297cb920b0bcfcfe5eb871",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/666d66df25253070cb297cb920b0bcfcfe5eb871",
-      "authoredAt": "2026-10-04T14:50:42.000-07:00",
-      "committedAt": "2026-10-08T18:48:07.000+11:00",
-      "authorName": "Rosen Penev",
-      "committerName": "Herbert Xu",
-      "subject": "crypto: talitos - init tasklets before requesting IRQs",
-      "subsystem": "crypto",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ecaccc8c889e7cefcde88b70663d2a8704c41ca7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ecaccc8c889e7cefcde88b70663d2a8704c41ca7",
-      "authoredAt": "2026-10-04T22:54:58.000+02:00",
-      "committedAt": "2026-10-24T01:56:25.000-07:00",
-      "authorName": "Jaeyeon Lee",
-      "committerName": "Andrew Morton",
-      "subject": "selftests/mm: hugetlb-read-hwpoison: add setup of HugeTLB pages",
-      "subsystem": "selftests/mm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ed8ae033bdce922e7e8fd3d66ee728c1cf6e53d2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ed8ae033bdce922e7e8fd3d66ee728c1cf6e53d2",
-      "authoredAt": "2026-10-04T14:55:38.000-05:00",
-      "committedAt": "2026-10-13T15:32:13.000+02:00",
-      "authorName": "Marinela Tatiana Selseth",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "staging: rtl8723bs: condense NDIS encryption status enum",
-      "subsystem": "staging",
-      "assistedBy": [
-        {
-          "raw": "Gemini",
-          "identity": "Gemini",
-          "agent": "Gemini",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4f0dbdbdb3ad122e8bbfb1d722fd584bac7124db",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4f0dbdbdb3ad122e8bbfb1d722fd584bac7124db",
-      "authoredAt": "2026-10-04T12:36:47.000-07:00",
-      "committedAt": "2026-10-08T15:08:32.000+02:00",
-      "authorName": "Rosen Penev",
-      "committerName": "Linus Walleij",
-      "subject": "dt-bindings: pinctrl: brcm,nsp-gpio: Convert to DT schema",
-      "subsystem": "dt-bindings",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3b8386ffc0c33b6b5a6a8e64e1487c1adec57dc9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3b8386ffc0c33b6b5a6a8e64e1487c1adec57dc9",
-      "authoredAt": "2026-10-04T20:46:44.000+02:00",
-      "committedAt": "2026-10-13T19:00:35.000+02:00",
-      "authorName": "Karl Mehltretter",
-      "committerName": "John Paul Adrian Glaubitz",
-      "subject": "sh: sh7785lcr: Register the PCA9564 controller as I2C bus 0",
-      "subsystem": "sh",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "dbd674ccf30f66f5eccf637964a93910df8dbf84",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/dbd674ccf30f66f5eccf637964a93910df8dbf84",
-      "authoredAt": "2026-10-04T18:51:24.000+02:00",
-      "committedAt": "2026-10-12T15:36:07.000+02:00",
-      "authorName": "François Roux",
-      "committerName": "Bartosz Golaszewski",
-      "subject": "power: sequencing: qcom-wcn: power off WLAN at probe",
-      "subsystem": "power",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9af12272061d206af8bc3e40215cb694421ab73a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9af12272061d206af8bc3e40215cb694421ab73a",
-      "authoredAt": "2026-10-05T00:26:12.000+08:00",
-      "committedAt": "2026-10-05T13:10:46.000-04:00",
-      "authorName": "Chengfeng Ye",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: hci_sync: Fix command skb lifetime during scan setup",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "GPT-6 Astra",
-          "identity": "GPT-6 Astra",
-          "agent": "GPT-6 Astra",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "555ff78fa719f50ff4cdbdb40aa1acc6e8e327d3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/555ff78fa719f50ff4cdbdb40aa1acc6e8e327d3",
-      "authoredAt": "2026-10-05T00:25:48.000+08:00",
-      "committedAt": "2026-10-05T13:10:47.000-04:00",
-      "authorName": "Chengfeng Ye",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: ISO: Reject concurrent BIS listener setup",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "GPT-6 Astra",
-          "identity": "GPT-6 Astra",
-          "agent": "GPT-6 Astra",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "381a0925c556a8d91a80a9b9e3e86651d60ffee3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/381a0925c556a8d91a80a9b9e3e86651d60ffee3",
-      "authoredAt": "2026-10-05T00:24:42.000+08:00",
-      "committedAt": "2026-10-05T13:10:46.000-04:00",
-      "authorName": "Chengfeng Ye",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: hci_sock: Serialize dead-device detachment",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "GPT-6 Astra",
-          "identity": "GPT-6 Astra",
-          "agent": "GPT-6 Astra",
           "model": ""
         }
       ]
