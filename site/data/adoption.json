@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T16:38:01.399Z",
+  "generatedAt": "2026-12-17T21:15:45.009Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
@@ -7,10 +7,28 @@
   "stats": {
     "totalCommits": 932,
     "totalSubsystems": 256,
-    "totalAuthors": 290,
+    "totalAuthors": 291,
     "totalAgents": 90
   },
   "commits": [
+    {
+      "sha": "75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "authoredAt": "2026-12-17T00:13:18.000+09:00",
+      "committedAt": "2026-12-17T17:54:45.000+09:00",
+      "authorName": "Tianyi Chen",
+      "committerName": "Masami Hiramatsu (Google)",
+      "subject": "docs: tracing: Explain how uprobes handle file replacement",
+      "subsystem": "docs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
     {
       "sha": "29993a4d8c8d0338246ffd01e99e40221fa64d9e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/29993a4d8c8d0338246ffd01e99e40221fa64d9e",
@@ -16789,24 +16807,6 @@
       "authorName": "Darrick J. Wong",
       "committerName": "Carlos Maiolino",
       "subject": "xfs: forcibly reset quota timers when upgrading to bigtime during repair",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f5b4d8c8ce16675f77c25a4ff06caaa9a2739f31",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f5b4d8c8ce16675f77c25a4ff06caaa9a2739f31",
-      "authoredAt": "2026-10-04T22:55:48.000-07:00",
-      "committedAt": "2026-10-08T12:33:44.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: zero out di_metatype when removing the metadir file iflag",
       "subsystem": "xfs",
       "assistedBy": [
         {
