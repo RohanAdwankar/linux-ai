@@ -1,16 +1,34 @@
 {
-  "generatedAt": "2026-12-19T08:00:53.353Z",
+  "generatedAt": "2026-12-19T14:14:25.452Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 934,
-    "totalSubsystems": 254,
-    "totalAuthors": 284,
-    "totalAgents": 86
+    "totalCommits": 928,
+    "totalSubsystems": 258,
+    "totalAuthors": 292,
+    "totalAgents": 90
   },
   "commits": [
+    {
+      "sha": "75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "authoredAt": "2026-12-17T00:13:18.000+09:00",
+      "committedAt": "2026-12-17T17:54:45.000+09:00",
+      "authorName": "Tianyi Chen",
+      "committerName": "Masami Hiramatsu (Google)",
+      "subject": "docs: tracing: Explain how uprobes handle file replacement",
+      "subsystem": "docs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
     {
       "sha": "29993a4d8c8d0338246ffd01e99e40221fa64d9e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/29993a4d8c8d0338246ffd01e99e40221fa64d9e",
@@ -264,6 +282,42 @@
       ]
     },
     {
+      "sha": "90bdd84ebe984e1f633c819c21e2c83dd1cec557",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/90bdd84ebe984e1f633c819c21e2c83dd1cec557",
+      "authoredAt": "2026-11-27T13:12:11.000+05:30",
+      "committedAt": "2026-12-16T15:18:41.000-05:00",
+      "authorName": "Priya Hosur",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdkfd: bound the APU GTT pool size by KFD's system memory limit",
+      "subsystem": "drm/amdkfd",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "3f0f7c8ddb4b2a0c3ab50b0badb225f268848882",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3f0f7c8ddb4b2a0c3ab50b0badb225f268848882",
+      "authoredAt": "2026-11-27T13:12:11.000+05:30",
+      "committedAt": "2026-12-16T15:17:27.000-05:00",
+      "authorName": "Priya Hosur",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdkfd: bound APU available memory by host available memory",
+      "subsystem": "drm/amdkfd",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "04dcdfc5a636ae63f5674dc03703c2bf7b8b027d",
       "htmlUrl": "https://github.com/torvalds/linux/commit/04dcdfc5a636ae63f5674dc03703c2bf7b8b027d",
       "authoredAt": "2026-11-25T08:04:20.000-08:00",
@@ -318,6 +372,96 @@
       ]
     },
     {
+      "sha": "f8c9e089ed5c8daf78ca92ff0229ea696a29bcbd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f8c9e089ed5c8daf78ca92ff0229ea696a29bcbd",
+      "authoredAt": "2026-11-20T23:39:30.000+09:00",
+      "committedAt": "2026-11-20T14:57:15.000Z",
+      "authorName": "JaeHoon Kim",
+      "committerName": "Mark Brown",
+      "subject": "ASoC: amd: acp: Add ACP70 ACPI flag override for LG gram 15Z95U",
+      "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "4fc210ff1deaa67579b4f36c820a91c0a222e363",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4fc210ff1deaa67579b4f36c820a91c0a222e363",
+      "authoredAt": "2026-11-20T04:03:48.000-08:00",
+      "committedAt": "2026-11-20T18:08:33.000+01:00",
+      "authorName": "chris@kode54.net",
+      "committerName": "Takashi Iwai",
+      "subject": "ALSA: usb-audio: Add quirk flags for Logitech PRO X 2 LIGHTSPEED",
+      "subsystem": "alsa",
+      "assistedBy": [
+        {
+          "raw": "AI",
+          "identity": "AI",
+          "agent": "AI",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "9d30450b6ac8cfc827be3d38f4f5ee86f68687ad",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9d30450b6ac8cfc827be3d38f4f5ee86f68687ad",
+      "authoredAt": "2026-11-20T04:03:47.000-08:00",
+      "committedAt": "2026-11-20T18:08:33.000+01:00",
+      "authorName": "chris@kode54.net",
+      "committerName": "Takashi Iwai",
+      "subject": "ALSA: usb-audio: Ignore trailing whitespace in quirk_flags",
+      "subsystem": "alsa",
+      "assistedBy": [
+        {
+          "raw": "AI",
+          "identity": "AI",
+          "agent": "AI",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4fe38719e6738feaa90486e36b0790dd5d960a96",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4fe38719e6738feaa90486e36b0790dd5d960a96",
+      "authoredAt": "2026-11-20T15:12:49.000+05:30",
+      "committedAt": "2026-11-20T10:57:23.000-05:00",
+      "authorName": "Kiran K",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: btintel_pcie: Fold MAC_INIT into btintel_pcie_get_mac_access()",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "Copilot:Gemini 4 Argon",
+          "identity": "Copilot:Gemini 4 Argon",
+          "agent": "Copilot",
+          "model": "Gemini 4 Argon"
+        }
+      ]
+    },
+    {
+      "sha": "b535edbf51782cc38acc2e7a6f5ff590ab865c27",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b535edbf51782cc38acc2e7a6f5ff590ab865c27",
+      "authoredAt": "2026-11-20T15:12:48.000+05:30",
+      "committedAt": "2026-11-20T10:57:13.000-05:00",
+      "authorName": "Kiran K",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: btintel_pcie: Set only MAC_INIT in btintel_pcie_mac_init()",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "Copilot:Gemini 4 Argon",
+          "identity": "Copilot:Gemini 4 Argon",
+          "agent": "Copilot",
+          "model": "Gemini 4 Argon"
+        }
+      ]
+    },
+    {
       "sha": "fb5289b697c965581104bafdd875b969a1db3e79",
       "htmlUrl": "https://github.com/torvalds/linux/commit/fb5289b697c965581104bafdd875b969a1db3e79",
       "authoredAt": "2026-11-19T11:10:26.000+08:00",
@@ -336,6 +480,42 @@
       ]
     },
     {
+      "sha": "98d30aedb99d8486e1457b823f55c112e1776af4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/98d30aedb99d8486e1457b823f55c112e1776af4",
+      "authoredAt": "2026-11-18T15:32:17.000+01:00",
+      "committedAt": "2026-11-20T14:59:24.000+01:00",
+      "authorName": "Jozef Riha",
+      "committerName": "Jiri Kosina",
+      "subject": "HID: betop: add support for SPEEDLINK TORID",
+      "subsystem": "hid",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "06b6fbe05f5c81654815ec8d864d792a226cbdac",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/06b6fbe05f5c81654815ec8d864d792a226cbdac",
+      "authoredAt": "2026-11-18T09:21:18.000-05:00",
+      "committedAt": "2026-11-18T11:00:16.000-05:00",
+      "authorName": "Nguyen Ngoc Thang",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: L2CAP: Use a reserved ident for L2CAP_LE_CREDITS",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
       "sha": "67b34211a9eb103aba474bc179fab3dd2912f07e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/67b34211a9eb103aba474bc179fab3dd2912f07e",
       "authoredAt": "2026-11-17T15:23:51.000-05:00",
@@ -350,6 +530,42 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "8d3e5e6fe6d0be5634b28788abf5685d571b13a4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8d3e5e6fe6d0be5634b28788abf5685d571b13a4",
+      "authoredAt": "2026-11-17T15:00:12.000-05:00",
+      "committedAt": "2026-11-19T11:22:39.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_core: Don't fail removing a monitor unknown to the controller",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "775eca0c3df2f0272f21ebc8c812ad010fd47243",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/775eca0c3df2f0272f21ebc8c812ad010fd47243",
+      "authoredAt": "2026-11-17T15:00:11.000-05:00",
+      "committedAt": "2026-11-19T11:22:28.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: MSFT: Free the response of the monitor commands",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
         }
       ]
     },
@@ -426,6 +642,42 @@
       ]
     },
     {
+      "sha": "8b456f136a76a29fee8d36934740cb7f7fb5c837",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8b456f136a76a29fee8d36934740cb7f7fb5c837",
+      "authoredAt": "2026-11-16T16:45:26.000+01:00",
+      "committedAt": "2026-11-17T19:09:47.000-03:00",
+      "authorName": "koraynilay",
+      "committerName": "Paulo Alcantara",
+      "subject": "smb: client: fix times assignments in cifs_posix_to_fattr()",
+      "subsystem": "smb",
+      "assistedBy": [
+        {
+          "raw": "Gemini:3.8-flash-high antigravity-cli-1.5.7",
+          "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.7",
+          "agent": "Gemini",
+          "model": "3.8-flash-high antigravity-cli-1.5.7"
+        }
+      ]
+    },
+    {
+      "sha": "7b7139e470ec9e4d9901ba252c2e2bee22f5dbcb",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7b7139e470ec9e4d9901ba252c2e2bee22f5dbcb",
+      "authoredAt": "2026-11-15T18:11:51.000-06:00",
+      "committedAt": "2026-12-09T14:56:55.000-05:00",
+      "authorName": "Claudio Forain",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amd/display: Disallow idle on cursor update during ISM hysteresis",
+      "subsystem": "drm/amd/display",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "0d8f6981f55e28d8fac703bbd0e29bd9496c8b5b",
       "htmlUrl": "https://github.com/torvalds/linux/commit/0d8f6981f55e28d8fac703bbd0e29bd9496c8b5b",
       "authoredAt": "2026-11-13T11:15:44.000-05:00",
@@ -440,6 +692,24 @@
           "identity": "OpenCode:claude-sonnet-5.5",
           "agent": "OpenCode",
           "model": "claude-sonnet-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "6a75ce0866bb1efe67947fc5536a476381d7a9d9",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/6a75ce0866bb1efe67947fc5536a476381d7a9d9",
+      "authoredAt": "2026-11-12T12:16:37.000+01:00",
+      "committedAt": "2026-11-17T13:00:38.000-03:00",
+      "authorName": "koraynilay",
+      "committerName": "Paulo Alcantara",
+      "subject": "smb: client: fix negative timestamps being read from smb",
+      "subsystem": "smb",
+      "assistedBy": [
+        {
+          "raw": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "identity": "Gemini:3.8-flash-high antigravity-cli-1.5.3",
+          "agent": "Gemini",
+          "model": "3.8-flash-high antigravity-cli-1.5.3"
         }
       ]
     },
@@ -552,6 +822,24 @@
       ]
     },
     {
+      "sha": "e3512c7628621f7048a9615d21fd7cf63173c518",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e3512c7628621f7048a9615d21fd7cf63173c518",
+      "authoredAt": "2026-11-11T19:28:56.000-05:00",
+      "committedAt": "2026-11-19T07:08:56.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Helge Deller",
+      "subject": "vgacon: Fall back to the dummy console if mapping VGA memory fails",
+      "subsystem": "vgacon",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "e803eb371559d64f337d3078d5e7749716b39160",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e803eb371559d64f337d3078d5e7749716b39160",
       "authoredAt": "2026-11-11T23:25:34.000+01:00",
@@ -660,6 +948,24 @@
       ]
     },
     {
+      "sha": "ae39eae1ee001c33057fd07bd3b6cea232073f31",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ae39eae1ee001c33057fd07bd3b6cea232073f31",
+      "authoredAt": "2026-11-11T10:46:33.000+08:00",
+      "committedAt": "2026-12-14T09:56:59.000+08:00",
+      "authorName": "Prike Liang",
+      "committerName": "Prike Liang",
+      "subject": "drm/vblank: Stop drm_crtc_wait_one_vblank() when vblank is turned off",
+      "subsystem": "drm/vblank",
+      "assistedBy": [
+        {
+          "raw": "Copilot:claude-opus-5.5",
+          "identity": "Copilot:claude-opus-5.5",
+          "agent": "Copilot",
+          "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
       "sha": "1fa415883c37b02ff17acdd7977ed591d3d389ee",
       "htmlUrl": "https://github.com/torvalds/linux/commit/1fa415883c37b02ff17acdd7977ed591d3d389ee",
       "authoredAt": "2026-11-10T18:27:27.000Z",
@@ -696,6 +1002,24 @@
       ]
     },
     {
+      "sha": "b3a3f241dace3d4a775e1401b53a3f6d304534f0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b3a3f241dace3d4a775e1401b53a3f6d304534f0",
+      "authoredAt": "2026-11-10T21:59:59.000+08:00",
+      "committedAt": "2026-11-19T07:08:56.000+01:00",
+      "authorName": "Yao Yiqi",
+      "committerName": "Helge Deller",
+      "subject": "fbcon: Avoid cancel_delayed_work_sync() in atomic context",
+      "subsystem": "fbcon",
+      "assistedBy": [
+        {
+          "raw": "Opencode:deepseek-v4.1-flash",
+          "identity": "Opencode:deepseek-v4.1-flash",
+          "agent": "Opencode",
+          "model": "deepseek-v4.1-flash"
+        }
+      ]
+    },
+    {
       "sha": "fdec80191ba24cfa4f6f374156efa2dab3828bc1",
       "htmlUrl": "https://github.com/torvalds/linux/commit/fdec80191ba24cfa4f6f374156efa2dab3828bc1",
       "authoredAt": "2026-11-10T09:25:12.000Z",
@@ -728,6 +1052,78 @@
           "identity": "Copilot:claude-opus-5.5",
           "agent": "Copilot",
           "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "7f08b6ef44fa17f1a5ad3926663ddb5abe6ff68a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7f08b6ef44fa17f1a5ad3926663ddb5abe6ff68a",
+      "authoredAt": "2026-11-09T16:32:57.000-05:00",
+      "committedAt": "2026-11-19T11:22:17.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
+      "authoredAt": "2026-11-09T16:32:15.000-05:00",
+      "committedAt": "2026-11-19T11:22:05.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "0434cd10518c1b58ca3f5366341f0b1c469afbca",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0434cd10518c1b58ca3f5366341f0b1c469afbca",
+      "authoredAt": "2026-11-09T16:31:53.000-05:00",
+      "committedAt": "2026-11-19T11:21:54.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: MSFT: Protect the event prefix with hdev->lock",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "7c8dcf322b0d978c80001632c1206d5fe1ee9ba7",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7c8dcf322b0d978c80001632c1206d5fe1ee9ba7",
+      "authoredAt": "2026-11-09T16:31:19.000-05:00",
+      "committedAt": "2026-11-19T11:21:43.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: MGMT: Fix use-after-free in mgmt_powering_down()",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
         }
       ]
     },
@@ -966,42 +1362,6 @@
       ]
     },
     {
-      "sha": "4fdc29eb6730207b4a6f63f81575c7aa5c2a4ff1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4fdc29eb6730207b4a6f63f81575c7aa5c2a4ff1",
-      "authoredAt": "2026-11-06T22:12:32.000-05:00",
-      "committedAt": "2026-11-10T14:34:32.000-05:00",
-      "authorName": "Olga Kornievskaia",
-      "committerName": "Anna Schumaker",
-      "subject": "NFSv4: remember that the server may send CB_NOTIFY_LOCK",
-      "subsystem": "nfsv4",
-      "assistedBy": [
-        {
-          "raw": "Claude Opus 5",
-          "identity": "Claude Opus 5",
-          "agent": "Claude Opus 5",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e8433473eca284bc561373d0a0fff632f76aa594",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e8433473eca284bc561373d0a0fff632f76aa594",
-      "authoredAt": "2026-11-06T22:12:31.000-05:00",
-      "committedAt": "2026-11-10T14:34:32.000-05:00",
-      "authorName": "Olga Kornievskaia",
-      "committerName": "Anna Schumaker",
-      "subject": "NFSv4: wake blocking lock waiters when a delegated lock is released",
-      "subsystem": "nfsv4",
-      "assistedBy": [
-        {
-          "raw": "Claude Opus 5",
-          "identity": "Claude Opus 5",
-          "agent": "Claude Opus 5",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "e8433473eca284bc561373d0a0fff632f76aa594",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e8433473eca284bc561373d0a0fff632f76aa594",
       "authoredAt": "2026-11-06T22:12:31.000-05:00",
@@ -1027,42 +1387,6 @@
       "authorName": "Mikulas Patocka",
       "committerName": "Mikulas Patocka",
       "subject": "dm persistent data: don't leak bufio buffer if find_leaf fails",
-      "subsystem": "dm persistent data",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "b27523a0781aae0b51ac13f29dc65373d14b8434",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b27523a0781aae0b51ac13f29dc65373d14b8434",
-      "authoredAt": "2026-11-06T19:49:33.000+01:00",
-      "committedAt": "2026-11-06T20:38:53.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm persistent data: don't leak bufio buffer if find_leaf fails",
-      "subsystem": "dm persistent data",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "fa887f2ebee7aff97eb87b3365939616ade09774",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fa887f2ebee7aff97eb87b3365939616ade09774",
-      "authoredAt": "2026-11-06T19:48:02.000+01:00",
-      "committedAt": "2026-11-06T20:38:24.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm persistent data: don't ignore writeback errors",
       "subsystem": "dm persistent data",
       "assistedBy": [
         {
@@ -1110,24 +1434,6 @@
       ]
     },
     {
-      "sha": "624d146d97c5fbe7200ef4b2dd5350ecf57d6b79",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/624d146d97c5fbe7200ef4b2dd5350ecf57d6b79",
-      "authoredAt": "2026-11-06T19:46:24.000+01:00",
-      "committedAt": "2026-11-06T20:37:59.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm persistent data: test return value of node_copy",
-      "subsystem": "dm persistent data",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
       "sha": "c557fa19a83efad1e20eb733df821b745a4589ff",
       "htmlUrl": "https://github.com/torvalds/linux/commit/c557fa19a83efad1e20eb733df821b745a4589ff",
       "authoredAt": "2026-11-06T19:44:19.000+01:00",
@@ -1135,42 +1441,6 @@
       "authorName": "Mikulas Patocka",
       "committerName": "Mikulas Patocka",
       "subject": "dm-thin: fix parsing of feature arguments",
-      "subsystem": "dm-thin",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "c557fa19a83efad1e20eb733df821b745a4589ff",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c557fa19a83efad1e20eb733df821b745a4589ff",
-      "authoredAt": "2026-11-06T19:44:19.000+01:00",
-      "committedAt": "2026-11-06T20:37:23.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-thin: fix parsing of feature arguments",
-      "subsystem": "dm-thin",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "dfb95816cf6f2f2660af2ec64c65dc204c60b5e7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/dfb95816cf6f2f2660af2ec64c65dc204c60b5e7",
-      "authoredAt": "2026-11-06T19:43:14.000+01:00",
-      "committedAt": "2026-11-06T20:37:02.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-thin: fix leak if __set_snapshot_details fails",
       "subsystem": "dm-thin",
       "assistedBy": [
         {
@@ -1218,24 +1488,6 @@
       ]
     },
     {
-      "sha": "62ee9c09366cad69410330087d990e469dd92314",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/62ee9c09366cad69410330087d990e469dd92314",
-      "authoredAt": "2026-11-06T19:41:56.000+01:00",
-      "committedAt": "2026-11-06T20:36:34.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-thin: fix data corruption if discard races with regular I/O",
-      "subsystem": "dm-thin",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
       "sha": "421420758be348cb90715bfaa26e1211a12ff1d0",
       "htmlUrl": "https://github.com/torvalds/linux/commit/421420758be348cb90715bfaa26e1211a12ff1d0",
       "authoredAt": "2026-11-06T19:39:54.000+01:00",
@@ -1243,42 +1495,6 @@
       "authorName": "Mikulas Patocka",
       "committerName": "Mikulas Patocka",
       "subject": "dm-cache: fix ending a cursor that never began",
-      "subsystem": "dm-cache",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "421420758be348cb90715bfaa26e1211a12ff1d0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/421420758be348cb90715bfaa26e1211a12ff1d0",
-      "authoredAt": "2026-11-06T19:39:54.000+01:00",
-      "committedAt": "2026-11-06T20:35:30.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-cache: fix ending a cursor that never began",
-      "subsystem": "dm-cache",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "d12afc2f9ed6e14019fed9c02a74ad699915dc85",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d12afc2f9ed6e14019fed9c02a74ad699915dc85",
-      "authoredAt": "2026-11-06T19:38:45.000+01:00",
-      "committedAt": "2026-11-06T20:34:39.000+01:00",
-      "authorName": "Mikulas Patocka",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-cache: fix NULL pointer dereference on open failure",
       "subsystem": "dm-cache",
       "assistedBy": [
         {
@@ -1326,24 +1542,6 @@
       ]
     },
     {
-      "sha": "c1d50a71cdee90a0c68b7a67221d8aae96d14a0c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c1d50a71cdee90a0c68b7a67221d8aae96d14a0c",
-      "authoredAt": "2026-11-06T17:24:57.000Z",
-      "committedAt": "2026-11-06T13:49:56.000-05:00",
-      "authorName": "Kyle Pepper",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: reject invalid LE supervision timeout relationships",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "412a061ebf8ce0d4d49fc7352dba8d641257b3a6",
       "htmlUrl": "https://github.com/torvalds/linux/commit/412a061ebf8ce0d4d49fc7352dba8d641257b3a6",
       "authoredAt": "2026-11-07T00:08:17.000+08:00",
@@ -1358,42 +1556,6 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "412a061ebf8ce0d4d49fc7352dba8d641257b3a6",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/412a061ebf8ce0d4d49fc7352dba8d641257b3a6",
-      "authoredAt": "2026-11-07T00:08:17.000+08:00",
-      "committedAt": "2026-11-09T19:55:10.000Z",
-      "authorName": "Zachary Huang",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: es9356: fix the capture gain dB scale",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1dc13e623eadcc10ce836bdad40c1a7eaa558de6",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1dc13e623eadcc10ce836bdad40c1a7eaa558de6",
-      "authoredAt": "2026-11-06T06:56:33.000+01:00",
-      "committedAt": "2026-11-19T10:28:07.000-05:00",
-      "authorName": "Stjepan Poljak",
-      "committerName": "Michael S. Tsirkin",
-      "subject": "virtio_ring: return an error pointer from vring_create_virtqueue()",
-      "subsystem": "virtio_ring",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -1434,24 +1596,6 @@
       ]
     },
     {
-      "sha": "ad3fc05c7e65009355effeea06aa629a687acef2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ad3fc05c7e65009355effeea06aa629a687acef2",
-      "authoredAt": "2026-11-05T20:19:45.000Z",
-      "committedAt": "2026-11-13T17:12:34.000Z",
-      "authorName": "Uladzislau Zhauniarovich",
-      "committerName": "Catalin Marinas",
-      "subject": "arm64: suspend: Only track cpuidle context for idle tasks",
-      "subsystem": "arm64",
-      "assistedBy": [
-        {
-          "raw": "Gemini:gemini-3.8-flash Gemini:gemini-3.1-pro-preview syzbot",
-          "identity": "Gemini:gemini-3.8-flash Gemini:gemini-3.1-pro-preview syzbot",
-          "agent": "Gemini",
-          "model": "gemini-3.8-flash Gemini:gemini-3.1-pro-preview syzbot"
-        }
-      ]
-    },
-    {
       "sha": "c4965effbe15f837a8089e79c0fc17ab19363cce",
       "htmlUrl": "https://github.com/torvalds/linux/commit/c4965effbe15f837a8089e79c0fc17ab19363cce",
       "authoredAt": "2026-11-04T17:15:42.000+08:00",
@@ -1466,42 +1610,6 @@
           "identity": "ZCode:GLM-4",
           "agent": "ZCode",
           "model": "GLM-4"
-        }
-      ]
-    },
-    {
-      "sha": "c4965effbe15f837a8089e79c0fc17ab19363cce",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c4965effbe15f837a8089e79c0fc17ab19363cce",
-      "authoredAt": "2026-11-04T17:15:42.000+08:00",
-      "committedAt": "2026-11-05T20:21:18.000+01:00",
-      "authorName": "Yaohan Li",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm: avoid double-dropping the zone reset submission reference",
-      "subsystem": "dm",
-      "assistedBy": [
-        {
-          "raw": "ZCode:GLM-4",
-          "identity": "ZCode:GLM-4",
-          "agent": "ZCode",
-          "model": "GLM-4"
-        }
-      ]
-    },
-    {
-      "sha": "7e899fe007d2ffc753e6aa5bc8f2ae0a802b9e07",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7e899fe007d2ffc753e6aa5bc8f2ae0a802b9e07",
-      "authoredAt": "2026-11-04T02:53:45.000Z",
-      "committedAt": "2026-11-06T10:40:16.000+01:00",
-      "authorName": "Wentao Liang",
-      "committerName": "Bartosz Golaszewski",
-      "subject": "gpio: keep the chip reference when deferred setup fails",
-      "subsystem": "gpio",
-      "assistedBy": [
-        {
-          "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
-          "identity": "DeepSeek-V4.1-Flash and OpenAI Codex",
-          "agent": "DeepSeek-V4.1-Flash and OpenAI Codex",
-          "model": ""
         }
       ]
     },
@@ -1596,24 +1704,6 @@
       ]
     },
     {
-      "sha": "58e81bb7de5aac8ec5e4aa21d401e7dafbd4058b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/58e81bb7de5aac8ec5e4aa21d401e7dafbd4058b",
-      "authoredAt": "2026-11-03T17:16:50.000+01:00",
-      "committedAt": "2026-11-10T09:19:09.000+01:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Vlastimil Babka (SUSE)",
-      "subject": "mm/memory_hotplug: resize zones under their seqlock",
-      "subsystem": "mm/memory_hotplug",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "213268869301f747d19ca00a391757a6cf2d4fa8",
       "htmlUrl": "https://github.com/torvalds/linux/commit/213268869301f747d19ca00a391757a6cf2d4fa8",
       "authoredAt": "2026-11-03T17:16:49.000+01:00",
@@ -1621,42 +1711,6 @@
       "authorName": "Josef Bacik",
       "committerName": "Vlastimil Babka (SUSE)",
       "subject": "mm: page_isolation: do not take slab pages for free",
-      "subsystem": "mm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "213268869301f747d19ca00a391757a6cf2d4fa8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/213268869301f747d19ca00a391757a6cf2d4fa8",
-      "authoredAt": "2026-11-03T17:16:49.000+01:00",
-      "committedAt": "2026-11-10T09:18:49.000+01:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Vlastimil Babka (SUSE)",
-      "subject": "mm: page_isolation: do not take slab pages for free",
-      "subsystem": "mm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c028ecdf15131a2ab70d78a76657b81c00fa240d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c028ecdf15131a2ab70d78a76657b81c00fa240d",
-      "authoredAt": "2026-11-03T17:16:48.000+01:00",
-      "committedAt": "2026-11-05T10:58:52.000+01:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Vlastimil Babka (SUSE)",
-      "subject": "mm: page_frag: refill the cache for large fragments",
       "subsystem": "mm",
       "assistedBy": [
         {
@@ -1704,42 +1758,6 @@
       ]
     },
     {
-      "sha": "aae6b83fe47ed8bff9195efbe1d191ec52e5436e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/aae6b83fe47ed8bff9195efbe1d191ec52e5436e",
-      "authoredAt": "2026-11-03T17:16:47.000+01:00",
-      "committedAt": "2026-11-05T10:58:52.000+01:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Vlastimil Babka (SUSE)",
-      "subject": "mm/page_alloc: clear ->private of deferred free pages",
-      "subsystem": "mm/page_alloc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ae28ba98f55a2f30fed57371899b8cecd7cbde64",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ae28ba98f55a2f30fed57371899b8cecd7cbde64",
-      "authoredAt": "2026-11-03T07:03:36.000-08:00",
-      "committedAt": "2026-11-11T18:22:07.000+01:00",
-      "authorName": "Angel J",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: hda/realtek: Fix the Dell XPS 8940 headset microphone",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "Codex (GPT-6.1 Sol)",
-          "identity": "Codex (GPT-6.1 Sol)",
-          "agent": "Codex (GPT-6.1 Sol)",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "ae28ba98f55a2f30fed57371899b8cecd7cbde64",
       "htmlUrl": "https://github.com/torvalds/linux/commit/ae28ba98f55a2f30fed57371899b8cecd7cbde64",
       "authoredAt": "2026-11-03T07:03:36.000-08:00",
@@ -1766,42 +1784,6 @@
       "committerName": "Peter Zijlstra",
       "subject": "perf/hw_breakpoint: Clear stop state in hw_breakpoint_add()",
       "subsystem": "perf/hw_breakpoint",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6bea5e29daf123a78ae58cb5926023f4705f396f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6bea5e29daf123a78ae58cb5926023f4705f396f",
-      "authoredAt": "2026-11-03T13:07:53.000Z",
-      "committedAt": "2026-11-06T11:45:14.000+01:00",
-      "authorName": "Paolo Bertinetti",
-      "committerName": "Peter Zijlstra",
-      "subject": "perf/hw_breakpoint: Clear stop state in hw_breakpoint_add()",
-      "subsystem": "perf/hw_breakpoint",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fb3f6b21b04f1e8b8982e90e9bf62db9f0dcb5e4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fb3f6b21b04f1e8b8982e90e9bf62db9f0dcb5e4",
-      "authoredAt": "2026-11-03T13:07:48.000Z",
-      "committedAt": "2026-11-06T11:45:14.000+01:00",
-      "authorName": "Paolo Bertinetti",
-      "committerName": "Peter Zijlstra",
-      "subject": "tracing/perf: Clear stop state in perf_trace_add()",
-      "subsystem": "tracing/perf",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -1848,24 +1830,6 @@
       ]
     },
     {
-      "sha": "895dc0eaa2779ff46a0b2a20b5ce9eb0b1125cb2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/895dc0eaa2779ff46a0b2a20b5ce9eb0b1125cb2",
-      "authoredAt": "2026-11-03T12:16:39.000+01:00",
-      "committedAt": "2026-11-03T13:25:08.000+01:00",
-      "authorName": "Jiri Slaby (SUSE)",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "tty: fix misapplied compat_ptr() in tty_compat_ioctl()",
-      "subsystem": "tty",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "0353b51965883cf70dad162908e07395f242000f",
       "htmlUrl": "https://github.com/torvalds/linux/commit/0353b51965883cf70dad162908e07395f242000f",
       "authoredAt": "2026-11-03T12:16:37.000+01:00",
@@ -1874,42 +1838,6 @@
       "committerName": "Greg Kroah-Hartman",
       "subject": "serial: 8250_exar: check priv->gpio properly",
       "subsystem": "serial",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0353b51965883cf70dad162908e07395f242000f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0353b51965883cf70dad162908e07395f242000f",
-      "authoredAt": "2026-11-03T12:16:37.000+01:00",
-      "committedAt": "2026-11-03T13:25:08.000+01:00",
-      "authorName": "Jiri Slaby (SUSE)",
-      "committerName": "Greg Kroah-Hartman",
-      "subject": "serial: 8250_exar: check priv->gpio properly",
-      "subsystem": "serial",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f20d30ff369de1f995546d11888d2b70b089afa4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f20d30ff369de1f995546d11888d2b70b089afa4",
-      "authoredAt": "2026-11-03T10:54:40.000Z",
-      "committedAt": "2026-11-19T10:28:07.000-05:00",
-      "authorName": "Aamir Ahmed",
-      "committerName": "Michael S. Tsirkin",
-      "subject": "vhost: Run TIF_NOTIFY_RESUME work in the vhost_task loop",
-      "subsystem": "vhost",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -1952,42 +1880,6 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "875a7161fe1574205293c36f7bbd0815023e48a1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/875a7161fe1574205293c36f7bbd0815023e48a1",
-      "authoredAt": "2026-11-02T20:21:51.000Z",
-      "committedAt": "2026-11-05T15:44:00.000+01:00",
-      "authorName": "Sinan Polat",
-      "committerName": "Mikulas Patocka",
-      "subject": "dm-integrity: don't recalculate with HMAC because of a dirty bitmap",
-      "subsystem": "dm-integrity",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "60b10121db602a43ada3dbc39792bbf93d25991b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/60b10121db602a43ada3dbc39792bbf93d25991b",
-      "authoredAt": "2026-11-02T09:00:00.000-08:00",
-      "committedAt": "2026-11-02T17:09:03.000-05:00",
-      "authorName": "Kevin Dewald",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: MGMT: Fix discovery stuck after a failed Stop Discovery",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5.5",
-          "identity": "Claude:claude-opus-5.5",
-          "agent": "Claude",
-          "model": "claude-opus-5.5"
         }
       ]
     },
