@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T22:50:10.007Z",
+  "generatedAt": "2026-12-19T02:14:28.137Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 930,
-    "totalSubsystems": 256,
-    "totalAuthors": 291,
+    "totalCommits": 928,
+    "totalSubsystems": 258,
+    "totalAuthors": 292,
     "totalAgents": 90
   },
   "commits": [
@@ -272,6 +272,42 @@
       "committerName": "Greg Kroah-Hartman",
       "subject": "usb: core: Add quirk for HyperX Cloud III S Wireless dongle",
       "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "90bdd84ebe984e1f633c819c21e2c83dd1cec557",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/90bdd84ebe984e1f633c819c21e2c83dd1cec557",
+      "authoredAt": "2026-11-27T13:12:11.000+05:30",
+      "committedAt": "2026-12-16T15:18:41.000-05:00",
+      "authorName": "Priya Hosur",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdkfd: bound the APU GTT pool size by KFD's system memory limit",
+      "subsystem": "drm/amdkfd",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "3f0f7c8ddb4b2a0c3ab50b0badb225f268848882",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3f0f7c8ddb4b2a0c3ab50b0badb225f268848882",
+      "authoredAt": "2026-11-27T13:12:11.000+05:30",
+      "committedAt": "2026-12-16T15:17:27.000-05:00",
+      "authorName": "Priya Hosur",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdkfd: bound APU available memory by host available memory",
+      "subsystem": "drm/amdkfd",
       "assistedBy": [
         {
           "raw": "Claude:claude-opus-5-5",
@@ -908,6 +944,24 @@
           "identity": "Claude:claude-opus-5",
           "agent": "Claude",
           "model": "claude-opus-5"
+        }
+      ]
+    },
+    {
+      "sha": "ae39eae1ee001c33057fd07bd3b6cea232073f31",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ae39eae1ee001c33057fd07bd3b6cea232073f31",
+      "authoredAt": "2026-11-11T10:46:33.000+08:00",
+      "committedAt": "2026-12-14T09:56:59.000+08:00",
+      "authorName": "Prike Liang",
+      "committerName": "Prike Liang",
+      "subject": "drm/vblank: Stop drm_crtc_wait_one_vblank() when vblank is turned off",
+      "subsystem": "drm/vblank",
+      "assistedBy": [
+        {
+          "raw": "Copilot:claude-opus-5.5",
+          "identity": "Copilot:claude-opus-5.5",
+          "agent": "Copilot",
+          "model": "claude-opus-5.5"
         }
       ]
     },
@@ -16681,96 +16735,6 @@
       "authorName": "Darrick J. Wong",
       "committerName": "Carlos Maiolino",
       "subject": "xfs: always zero the whole shortform header when zeroing attr fork",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e98643f794d0d7a7fde8b29276d74e09fa0d5d19",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e98643f794d0d7a7fde8b29276d74e09fa0d5d19",
-      "authoredAt": "2026-10-04T22:57:38.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: init inode number for tracepoint",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "20c5a56bc4f2329872d21561e4a2d4b8576004c9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/20c5a56bc4f2329872d21561e4a2d4b8576004c9",
-      "authoredAt": "2026-10-04T22:57:22.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: don't allow sm_agno for non-group metadir path checking",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1e7337a3ecebab1bb2ba02187d88b94e5146e4f0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1e7337a3ecebab1bb2ba02187d88b94e5146e4f0",
-      "authoredAt": "2026-10-04T22:57:07.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: don't try to scrub self-referential dirent in metapath checker",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e5bde75a816b3549942f4b09a8bf09006b7ea9de",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e5bde75a816b3549942f4b09a8bf09006b7ea9de",
-      "authoredAt": "2026-10-04T22:56:51.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: propagate errors while checking null siblings",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "71cb13685e72a3c5d118732559c727a0c9090b7f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/71cb13685e72a3c5d118732559c727a0c9090b7f",
-      "authoredAt": "2026-10-04T22:56:35.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: always reset incore attr fork buffer when resetting fork",
       "subsystem": "xfs",
       "assistedBy": [
         {
