@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:26:10.563Z",
+  "generatedAt": "2026-12-20T22:26:31.924Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
@@ -7,7 +7,7 @@
   "stats": {
     "totalCommits": 927,
     "totalSubsystems": 258,
-    "totalAuthors": 292,
+    "totalAuthors": 293,
     "totalAgents": 90
   },
   "commits": [
@@ -74,6 +74,24 @@
       "committerName": "Mark Brown",
       "subject": "ASoC: tas2783-sdw: restore the stereo split when no SDCA function data",
       "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7cb86c0b112283708100a53a900e3955ab36a419",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7cb86c0b112283708100a53a900e3955ab36a419",
+      "authoredAt": "2026-12-03T17:15:27.000+01:00",
+      "committedAt": "2026-12-04T14:48:47.000+01:00",
+      "authorName": "Christian Borntraeger",
+      "committerName": "Christian Borntraeger",
+      "subject": "KVM: s390: vsie: Drop shadow gmaps when a memslot is deleted or moved",
+      "subsystem": "kvm",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -16705,24 +16723,6 @@
           "raw": "LLM",
           "identity": "LLM",
           "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "41ee987f53785b9443388a756912b1a0fe3c9592",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/41ee987f53785b9443388a756912b1a0fe3c9592",
-      "authoredAt": "2026-10-04T22:58:25.000-07:00",
-      "committedAt": "2026-10-08T12:33:45.000+02:00",
-      "authorName": "Darrick J. Wong",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: always forget cached ACLs if the attr fork swap succeeds",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LOLLM # finding obvious bugs",
-          "identity": "LOLLM # finding obvious bugs",
-          "agent": "LOLLM # finding obvious bugs",
           "model": ""
         }
       ]
