@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T08:58:41.591Z",
+  "generatedAt": "2026-12-21T19:00:56.211Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 927,
-    "totalSubsystems": 258,
-    "totalAuthors": 293,
-    "totalAgents": 90
+    "totalCommits": 925,
+    "totalSubsystems": 257,
+    "totalAuthors": 294,
+    "totalAgents": 91
   },
   "commits": [
     {
@@ -7662,6 +7662,42 @@
       ]
     },
     {
+      "sha": "fa68f88e6dfa8868c816bde8f289e54efc20ab96",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fa68f88e6dfa8868c816bde8f289e54efc20ab96",
+      "authoredAt": "2026-10-14T14:40:17.000+01:00",
+      "committedAt": "2026-11-05T07:34:48.000+01:00",
+      "authorName": "Julian Braha",
+      "committerName": "Nicolas Schier",
+      "subject": "kconfig: error on reverse range",
+      "subsystem": "kconfig",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "cff211742d534bcf90071a794cf353a8de862e3e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cff211742d534bcf90071a794cf353a8de862e3e",
+      "authoredAt": "2026-10-14T14:40:16.000+01:00",
+      "committedAt": "2026-11-05T07:34:40.000+01:00",
+      "authorName": "Julian Braha",
+      "committerName": "Nicolas Schier",
+      "subject": "kconfig: add prop_err function to simplify property error handling",
+      "subsystem": "kconfig",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "440ca8a4b69f40088065b9e05ef11373292a254e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/440ca8a4b69f40088065b9e05ef11373292a254e",
       "authoredAt": "2026-10-14T06:36:32.000-07:00",
@@ -12456,6 +12492,24 @@
       ]
     },
     {
+      "sha": "fa88726397ab4bbba2d3c466f0941510a11eb9d0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fa88726397ab4bbba2d3c466f0941510a11eb9d0",
+      "authoredAt": "2026-10-08T11:45:28.000-05:00",
+      "committedAt": "2026-11-05T07:32:59.000+01:00",
+      "authorName": "Leizhen Zhang",
+      "committerName": "Nicolas Schier",
+      "subject": "kconfig: fix dangling check_top after an unexpected recursive dependency",
+      "subsystem": "kconfig",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5 ASan UBSan libFuzzer",
+          "identity": "Claude:claude-opus-5-5 ASan UBSan libFuzzer",
+          "agent": "Claude",
+          "model": "claude-opus-5-5 ASan UBSan libFuzzer"
+        }
+      ]
+    },
+    {
       "sha": "52f26261e27dbdb7c6dea75d8f1a92ea805b2c58",
       "htmlUrl": "https://github.com/torvalds/linux/commit/52f26261e27dbdb7c6dea75d8f1a92ea805b2c58",
       "authoredAt": "2026-10-08T11:45:21.000-05:00",
@@ -12470,6 +12524,24 @@
           "identity": "Claude:claude-opus-5-5 libFuzzer",
           "agent": "Claude",
           "model": "claude-opus-5-5 libFuzzer"
+        }
+      ]
+    },
+    {
+      "sha": "3910d22df6845ed40aa01f4869655e0442ca2e5b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3910d22df6845ed40aa01f4869655e0442ca2e5b",
+      "authoredAt": "2026-10-08T11:45:04.000-05:00",
+      "committedAt": "2026-11-05T07:14:18.000+01:00",
+      "authorName": "Leizhen Zhang",
+      "committerName": "Nicolas Schier",
+      "subject": "kconfig: fix use-after-free when a variable refers to itself",
+      "subsystem": "kconfig",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5 ASan UBSan libFuzzer",
+          "identity": "Claude:claude-opus-5-5 ASan UBSan libFuzzer",
+          "agent": "Claude",
+          "model": "claude-opus-5-5 ASan UBSan libFuzzer"
         }
       ]
     },
@@ -16616,114 +16688,6 @@
           "identity": "GitHubCopilot:claude-opus-5",
           "agent": "GitHubCopilot",
           "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "1bcfad2871a578b46549ad0d8ffbc8672dd615c5",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1bcfad2871a578b46549ad0d8ffbc8672dd615c5",
-      "authoredAt": "2026-10-05T11:44:56.000+03:00",
-      "committedAt": "2026-10-05T15:28:53.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211_hwsim: nan: prepare for more configurable NAN settings",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "37c7e192b3c5529e7852ea906f6c3d56ce475116",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/37c7e192b3c5529e7852ea906f6c3d56ce475116",
-      "authoredAt": "2026-10-05T11:44:55.000+03:00",
-      "committedAt": "2026-10-05T15:28:53.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211_hwsim: nan: use ieee80211_is_nan_beacon() helper",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "ee0ea8cebd11781c4ae5ea5d050fb15ad12887c9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ee0ea8cebd11781c4ae5ea5d050fb15ad12887c9",
-      "authoredAt": "2026-10-05T11:44:54.000+03:00",
-      "committedAt": "2026-10-05T15:28:53.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: ieee80211: add NAN service ID list attribute definitions",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "b39e4172f4261a923928f89b5c97507b27e72fad",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b39e4172f4261a923928f89b5c97507b27e72fad",
-      "authoredAt": "2026-10-05T11:44:52.000+03:00",
-      "committedAt": "2026-10-05T15:28:53.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211: nan: allow Rx registration for NAN beacons",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "e32d80293a0e1a160d5e5101daa8c82148c07510",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e32d80293a0e1a160d5e5101daa8c82148c07510",
-      "authoredAt": "2026-10-05T15:50:31.000+08:00",
-      "committedAt": "2026-10-05T13:10:47.000-04:00",
-      "authorName": "Chengfeng Ye",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: ISO: Serialize concurrent connect calls",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "GPT-6 Astra",
-          "identity": "GPT-6 Astra",
-          "agent": "GPT-6 Astra",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e87fd0513792a5cf90f502399faa9e19439747e6",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e87fd0513792a5cf90f502399faa9e19439747e6",
-      "authoredAt": "2026-10-05T08:41:31.000+02:00",
-      "committedAt": "2026-10-28T14:58:14.000+01:00",
-      "authorName": "Karl Mehltretter",
-      "committerName": "Christian König",
-      "subject": "dma-buf: keep the DMA flags in the DMABUF_DEBUG copy",
-      "subsystem": "dma-buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
         }
       ]
     }
