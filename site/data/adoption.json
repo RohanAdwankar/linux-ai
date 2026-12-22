@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-21T19:00:56.211Z",
+  "generatedAt": "2026-12-22T01:28:30.549Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 925,
+    "totalCommits": 921,
     "totalSubsystems": 257,
-    "totalAuthors": 294,
-    "totalAgents": 91
+    "totalAuthors": 291,
+    "totalAgents": 90
   },
   "commits": [
     {
@@ -74,24 +74,6 @@
       "committerName": "Mark Brown",
       "subject": "ASoC: tas2783-sdw: restore the stereo split when no SDCA function data",
       "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "7cb86c0b112283708100a53a900e3955ab36a419",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7cb86c0b112283708100a53a900e3955ab36a419",
-      "authoredAt": "2026-12-03T17:15:27.000+01:00",
-      "committedAt": "2026-12-04T14:48:47.000+01:00",
-      "authorName": "Christian Borntraeger",
-      "committerName": "Christian Borntraeger",
-      "subject": "KVM: s390: vsie: Drop shadow gmaps when a memslot is deleted or moved",
-      "subsystem": "kvm",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -1038,6 +1020,24 @@
       ]
     },
     {
+      "sha": "b3a3f241dace3d4a775e1401b53a3f6d304534f0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b3a3f241dace3d4a775e1401b53a3f6d304534f0",
+      "authoredAt": "2026-11-10T21:59:59.000+08:00",
+      "committedAt": "2026-11-19T07:08:56.000+01:00",
+      "authorName": "Yao Yiqi",
+      "committerName": "Helge Deller",
+      "subject": "fbcon: Avoid cancel_delayed_work_sync() in atomic context",
+      "subsystem": "fbcon",
+      "assistedBy": [
+        {
+          "raw": "Opencode:deepseek-v4.1-flash",
+          "identity": "Opencode:deepseek-v4.1-flash",
+          "agent": "Opencode",
+          "model": "deepseek-v4.1-flash"
+        }
+      ]
+    },
+    {
       "sha": "fdec80191ba24cfa4f6f374156efa2dab3828bc1",
       "htmlUrl": "https://github.com/torvalds/linux/commit/fdec80191ba24cfa4f6f374156efa2dab3828bc1",
       "authoredAt": "2026-11-10T09:25:12.000Z",
@@ -1052,6 +1052,42 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "fdec80191ba24cfa4f6f374156efa2dab3828bc1",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fdec80191ba24cfa4f6f374156efa2dab3828bc1",
+      "authoredAt": "2026-11-10T09:25:12.000Z",
+      "committedAt": "2026-11-19T08:42:08.000+01:00",
+      "authorName": "Sewook Seo",
+      "committerName": "Steffen Klassert",
+      "subject": "xfrm: check inner family via skb_dst for small_ipv6 DF clearing",
+      "subsystem": "xfrm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "bd2ea9d0787584209eda39332b40a3cf0f8d6865",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bd2ea9d0787584209eda39332b40a3cf0f8d6865",
+      "authoredAt": "2026-11-10T13:56:26.000+08:00",
+      "committedAt": "2026-11-18T01:49:01.000-05:00",
+      "authorName": "Prike Liang",
+      "committerName": "Alex Deucher",
+      "subject": "drm/amdgpu: keep reading the vblank counter in IRQ context during reset",
+      "subsystem": "drm/amdgpu",
+      "assistedBy": [
+        {
+          "raw": "Copilot:claude-opus-5.5",
+          "identity": "Copilot:claude-opus-5.5",
+          "agent": "Copilot",
+          "model": "claude-opus-5.5"
         }
       ]
     },
@@ -1092,6 +1128,24 @@
       ]
     },
     {
+      "sha": "7f08b6ef44fa17f1a5ad3926663ddb5abe6ff68a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7f08b6ef44fa17f1a5ad3926663ddb5abe6ff68a",
+      "authoredAt": "2026-11-09T16:32:57.000-05:00",
+      "committedAt": "2026-11-19T11:22:17.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_core: Hold hdev->lock when removing advertisement monitors",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
       "sha": "b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
       "htmlUrl": "https://github.com/torvalds/linux/commit/b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
       "authoredAt": "2026-11-09T16:32:15.000-05:00",
@@ -1099,6 +1153,42 @@
       "authorName": "Luiz Augusto von Dentz",
       "committerName": "Luiz Augusto von Dentz",
       "subject": "Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b49abf5f92ea0e03ebc0fe41ce4af87b094fe9b5",
+      "authoredAt": "2026-11-09T16:32:15.000-05:00",
+      "committedAt": "2026-11-19T11:22:05.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_debugfs: Fix racy toggling of debugfs controlled flags",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "OpenCode:claude-fable-5.2",
+          "identity": "OpenCode:claude-fable-5.2",
+          "agent": "OpenCode",
+          "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "0434cd10518c1b58ca3f5366341f0b1c469afbca",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0434cd10518c1b58ca3f5366341f0b1c469afbca",
+      "authoredAt": "2026-11-09T16:31:53.000-05:00",
+      "committedAt": "2026-11-19T11:21:54.000-05:00",
+      "authorName": "Luiz Augusto von Dentz",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: MSFT: Protect the event prefix with hdev->lock",
       "subsystem": "bluetooth",
       "assistedBy": [
         {
@@ -1596,6 +1686,186 @@
       ]
     },
     {
+      "sha": "c4f828adcfffa366f9307e3e10cda6df07e2de27",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c4f828adcfffa366f9307e3e10cda6df07e2de27",
+      "authoredAt": "2026-11-05T23:30:33.000-05:00",
+      "committedAt": "2026-11-27T17:04:11.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: honor exclude_user and exclude_kernel for ProfileMe events",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "1a85b0489528c0b8b4d9a720c961568544bc0be0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1a85b0489528c0b8b4d9a720c961568544bc0be0",
+      "authoredAt": "2026-11-05T23:30:32.000-05:00",
+      "committedAt": "2026-11-27T17:04:11.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: sample only retired instructions for precise events",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "d04db666ad34695a74707fd2bcf2da4f497031e0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d04db666ad34695a74707fd2bcf2da4f497031e0",
+      "authoredAt": "2026-11-05T23:30:31.000-05:00",
+      "committedAt": "2026-11-27T17:04:11.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: add ProfileMe sample filters",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "8c7f6c82a9b8ba27e2ced3a5d69c68df5ce0d7ba",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8c7f6c82a9b8ba27e2ced3a5d69c68df5ce0d7ba",
+      "authoredAt": "2026-11-05T23:30:30.000-05:00",
+      "committedAt": "2026-11-27T17:04:10.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: report the data source of ProfileMe memory accesses",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "2c9df9bb66508252e1b31c15291c22de691b27f3",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2c9df9bb66508252e1b31c15291c22de691b27f3",
+      "authoredAt": "2026-11-05T23:30:29.000-05:00",
+      "committedAt": "2026-11-27T17:04:10.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: report the ProfileMe window count as the sample weight",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "5274cc93efe31ce37fcb7e7dd43ca6573a18eb78",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5274cc93efe31ce37fcb7e7dd43ca6573a18eb78",
+      "authoredAt": "2026-11-05T23:30:26.000-05:00",
+      "committedAt": "2026-11-27T17:04:10.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: implement ProfileMe sampling",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "d0977f7324838e81d0797f95fa36dd70b0c377a0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d0977f7324838e81d0797f95fa36dd70b0c377a0",
+      "authoredAt": "2026-11-05T23:30:25.000-05:00",
+      "committedAt": "2026-11-27T17:04:10.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: ignore overflow interrupts the counter does not account for",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "cdc29f81c0fb0bf20dc6d639332b5cf482382975",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cdc29f81c0fb0bf20dc6d639332b5cf482382975",
+      "authoredAt": "2026-11-05T23:30:24.000-05:00",
+      "committedAt": "2026-11-27T17:04:10.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: do not report user registers from the entry code",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "7274080ebb509b0724d61035983e5cef1449b01a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7274080ebb509b0724d61035983e5cef1449b01a",
+      "authoredAt": "2026-11-05T23:30:23.000-05:00",
+      "committedAt": "2026-11-27T17:04:09.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: clear PERF_HES_UPTODATE when an event starts counting",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "2e22fbf48d4528ac189f99f3730ea64cdf02fe5b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2e22fbf48d4528ac189f99f3730ea64cdf02fe5b",
+      "authoredAt": "2026-11-05T23:30:20.000-05:00",
+      "committedAt": "2026-11-27T17:04:09.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "alpha/perf: do not update an event that has no counter in alpha_pmu_del()",
+      "subsystem": "alpha/perf",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "ad3fc05c7e65009355effeea06aa629a687acef2",
       "htmlUrl": "https://github.com/torvalds/linux/commit/ad3fc05c7e65009355effeea06aa629a687acef2",
       "authoredAt": "2026-11-05T20:19:45.000Z",
@@ -1610,6 +1880,24 @@
           "identity": "Gemini:gemini-3.8-flash Gemini:gemini-3.1-pro-preview syzbot",
           "agent": "Gemini",
           "model": "gemini-3.8-flash Gemini:gemini-3.1-pro-preview syzbot"
+        }
+      ]
+    },
+    {
+      "sha": "4933fd77bb1afab4900fd59a96725f45fe5d891d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4933fd77bb1afab4900fd59a96725f45fe5d891d",
+      "authoredAt": "2026-11-04T13:53:58.000-05:00",
+      "committedAt": "2026-11-27T17:04:14.000+01:00",
+      "authorName": "Matt Turner",
+      "committerName": "Magnus Lindholm",
+      "subject": "perf alpha: Add perf mem support",
+      "subsystem": "perf alpha",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -2474,6 +2762,24 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7167b9a676af5aead284fb63d431faf7903317fa",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7167b9a676af5aead284fb63d431faf7903317fa",
+      "authoredAt": "2026-10-27T11:37:01.000-04:00",
+      "committedAt": "2026-11-14T04:49:03.000+09:00",
+      "authorName": "Vineeth Pillai",
+      "committerName": "Chanwoo Choi",
+      "subject": "PM / devfreq: Use trace_call__##name() at guarded tracepoint call sites",
+      "subsystem": "pm / devfreq",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-sonnet-4-6",
+          "identity": "Claude:claude-sonnet-4-6",
+          "agent": "Claude",
+          "model": "claude-sonnet-4-6"
         }
       ]
     },
@@ -4206,6 +4512,24 @@
       ]
     },
     {
+      "sha": "21fdf3035bc1a04ddaa6b112d4b1d3c03ded622a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/21fdf3035bc1a04ddaa6b112d4b1d3c03ded622a",
+      "authoredAt": "2026-10-20T07:50:29.000Z",
+      "committedAt": "2026-10-20T08:18:00.000-10:00",
+      "authorName": "Michal Blaszczyk",
+      "committerName": "Tejun Heo",
+      "subject": "selftests/sched_ext: Add class_switch_stall test",
+      "subsystem": "selftests/sched_ext",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "d34a818a331f7e270fa9dc3db3d96f6a0d4fa7ab",
       "htmlUrl": "https://github.com/torvalds/linux/commit/d34a818a331f7e270fa9dc3db3d96f6a0d4fa7ab",
       "authoredAt": "2026-10-20T08:38:53.000+01:00",
@@ -4980,6 +5304,24 @@
       ]
     },
     {
+      "sha": "e5c438c92dff7a9385c0a083a7568c671ceb1a9e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e5c438c92dff7a9385c0a083a7568c671ceb1a9e",
+      "authoredAt": "2026-10-17T12:24:53.000-06:00",
+      "committedAt": "2026-11-27T17:10:35.000Z",
+      "authorName": "Abdalla Eldoumani",
+      "committerName": "Will Deacon",
+      "subject": "kselftest/arm64: Report test failures in vec-syscfg's exit status",
+      "subsystem": "kselftest/arm64",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "3382beeda2e115f9f9a76019f294f328b7e75756",
       "htmlUrl": "https://github.com/torvalds/linux/commit/3382beeda2e115f9f9a76019f294f328b7e75756",
       "authoredAt": "2026-10-17T13:40:07.000-04:00",
@@ -5222,6 +5564,24 @@
       "committerName": "Keith Busch",
       "subject": "nvmet-rdma: reject short connection requests",
       "subsystem": "nvmet-rdma",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "1e050a2339f610f3dba0533119cf2207d0a868f2",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1e050a2339f610f3dba0533119cf2207d0a868f2",
+      "authoredAt": "2026-10-16T17:18:56.000Z",
+      "committedAt": "2026-12-08T13:49:31.000-08:00",
+      "authorName": "Priya Bala Govindasamy",
+      "committerName": "Boqun Feng",
+      "subject": "rust: sync: Make `GlobalLockedBy::as_ref` unavailable if T is not Sync",
+      "subsystem": "rust",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -6546,6 +6906,24 @@
       ]
     },
     {
+      "sha": "d60a5fc09092a79cbfc293226facc0e32f7f23b5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d60a5fc09092a79cbfc293226facc0e32f7f23b5",
+      "authoredAt": "2026-10-15T14:13:04.000-04:00",
+      "committedAt": "2026-12-11T10:17:50.000+01:00",
+      "authorName": "Zi Yan",
+      "committerName": "Alexander Gordeev",
+      "subject": "s390/mm: Always clear _SEGMENT_ENTRY_READ in pmdp_invalidate()",
+      "subsystem": "s390/mm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "8e9bd28236e633238a7773c9dd809bd87a4db1c2",
       "htmlUrl": "https://github.com/torvalds/linux/commit/8e9bd28236e633238a7773c9dd809bd87a4db1c2",
       "authoredAt": "2026-10-15T20:17:59.000+03:00",
@@ -7760,6 +8138,24 @@
       "committerName": "Keith Busch",
       "subject": "nvme: make the DH-HMAC-CHAP secret attributes readable by root only",
       "subsystem": "nvme",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "ddb295763e25062636b81caf4dcad61f924e5618",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ddb295763e25062636b81caf4dcad61f924e5618",
+      "authoredAt": "2026-10-14T13:06:51.000+02:00",
+      "committedAt": "2026-11-25T13:43:42.000+05:30",
+      "authorName": "Bernhard M. Wiedemann",
+      "committerName": "Madhavan Srinivasan",
+      "subject": "powerpc: Restore all registers after a traced syscall again",
+      "subsystem": "powerpc",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -16220,474 +16616,6 @@
           "identity": "OpenCode:claude-opus-5.5",
           "agent": "OpenCode",
           "model": "claude-opus-5.5"
-        }
-      ]
-    },
-    {
-      "sha": "e3f8dfafd7d6ef905afd6603b0b57984abd0677b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e3f8dfafd7d6ef905afd6603b0b57984abd0677b",
-      "authoredAt": "2026-10-05T08:57:02.000-07:00",
-      "committedAt": "2026-10-11T21:57:30.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "docs: core-api: Document the seq_buf API",
-      "subsystem": "docs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9ac219976ecfd0ad9c54050ed14f1da5d197cb69",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9ac219976ecfd0ad9c54050ed14f1da5d197cb69",
-      "authoredAt": "2026-10-05T08:57:01.000-07:00",
-      "committedAt": "2026-10-11T21:57:30.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "nvdimm: ndtest: Return the string length from flags_show()",
-      "subsystem": "nvdimm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "63ae65caa98a20191c182b5c9c5d8505c9800584",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/63ae65caa98a20191c182b5c9c5d8505c9800584",
-      "authoredAt": "2026-10-05T08:57:00.000-07:00",
-      "committedAt": "2026-10-11T21:57:30.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "powerpc/papr_scm: Return the string length from the sysfs show functions",
-      "subsystem": "powerpc/papr_scm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "61ef3f1490f879ddffe39a8f1a1bf1ae1e60fc23",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/61ef3f1490f879ddffe39a8f1a1bf1ae1e60fc23",
-      "authoredAt": "2026-10-05T08:56:59.000-07:00",
-      "committedAt": "2026-10-11T21:57:30.000-07:00",
-      "authorName": "Bill Wendling",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Add seq_buf_init_append()",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c8cd1725d259b31b5bfa362696985deb8c9a8039",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c8cd1725d259b31b5bfa362696985deb8c9a8039",
-      "authoredAt": "2026-10-05T08:56:58.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "bpf: Remove dead newline stripping from format_disasm_line()",
-      "subsystem": "bpf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "88c652df02ccf9e7644c012f8375fec24d848be3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/88c652df02ccf9e7644c012f8375fec24d848be3",
-      "authoredAt": "2026-10-05T08:56:57.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Add seq_buf_terminate()",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8d1478bfd63be0f065defd1066d2fa294f419ae2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8d1478bfd63be0f065defd1066d2fa294f419ae2",
-      "authoredAt": "2026-10-05T08:56:56.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Add seq_buf_strlen()",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ea5666e56723e9ac7094ff9849cf154dcb0e436e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ea5666e56723e9ac7094ff9849cf154dcb0e436e",
-      "authoredAt": "2026-10-05T08:56:55.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Clear what a writer did not claim when a seq_buf overflows",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "505a4aeea2c98ab9b09bc157e81e19cc0d4bf9cb",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/505a4aeea2c98ab9b09bc157e81e19cc0d4bf9cb",
-      "authoredAt": "2026-10-05T08:56:54.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Copy what fits when seq_buf_puts() and seq_buf_putmem() overflow",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "cc9d25b451196e1cdbea5891902cb65b03da1226",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/cc9d25b451196e1cdbea5891902cb65b03da1226",
-      "authoredAt": "2026-10-05T08:56:53.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "scsi: lpfc: Print rx monitor records straight into the seq_buf",
-      "subsystem": "scsi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b7e688b5635a0888613f4d620eeb7440e2f23a7e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b7e688b5635a0888613f4d620eeb7440e2f23a7e",
-      "authoredAt": "2026-10-05T08:56:52.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Do not pop from an overflowed seq_buf",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a09fb764832dd7dbb9ccc38a9830f7294889c8ae",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a09fb764832dd7dbb9ccc38a9830f7294889c8ae",
-      "authoredAt": "2026-10-05T08:56:51.000-07:00",
-      "committedAt": "2026-10-11T21:57:29.000-07:00",
-      "authorName": "Kees Cook",
-      "committerName": "Kees Cook",
-      "subject": "seq_buf: Do not print an empty line from an overflowed seq_buf_do_printk()",
-      "subsystem": "seq_buf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0ad48c88a2ed3b58164fa771977868503b0abac3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0ad48c88a2ed3b58164fa771977868503b0abac3",
-      "authoredAt": "2026-10-05T11:15:02.000-04:00",
-      "committedAt": "2026-10-14T14:38:20.000-04:00",
-      "authorName": "Luiz Augusto von Dentz",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: MGMT: Fix advertising instances with Global Advertising",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "OpenCode:claude-opus-5.5",
-          "identity": "OpenCode:claude-opus-5.5",
-          "agent": "OpenCode",
-          "model": "claude-opus-5.5"
-        }
-      ]
-    },
-    {
-      "sha": "581cf67cb6f66eabc6bcd7f61dd64b2559270507",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/581cf67cb6f66eabc6bcd7f61dd64b2559270507",
-      "authoredAt": "2026-10-05T14:41:55.000+02:00",
-      "committedAt": "2026-10-12T16:53:39.000-05:00",
-      "authorName": "Niklas Cassel",
-      "committerName": "Bjorn Helgaas",
-      "subject": "PCI: Update saved Max Payload Size in pcie_set_mps()",
-      "subsystem": "pci",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a644af916cf14daba9a4fd6413565c7bd34b5bdc",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a644af916cf14daba9a4fd6413565c7bd34b5bdc",
-      "authoredAt": "2026-10-05T08:01:18.000-04:00",
-      "committedAt": "2026-10-06T10:21:57.000+02:00",
-      "authorName": "Brian Foster",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: incorporate increased AGFL min requirement for minleft allocs",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "831f4c28b5dca287422613fe1c1bf4ff1ad13cd1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/831f4c28b5dca287422613fe1c1bf4ff1ad13cd1",
-      "authoredAt": "2026-10-05T08:01:17.000-04:00",
-      "committedAt": "2026-10-06T10:21:57.000+02:00",
-      "authorName": "Brian Foster",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: calculate AGFL max to support multiple-alloc transactions",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ad4c2c4630b743c6a3bc1198faaadffd35c94268",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ad4c2c4630b743c6a3bc1198faaadffd35c94268",
-      "authoredAt": "2026-10-05T08:01:16.000-04:00",
-      "committedAt": "2026-10-06T10:21:57.000+02:00",
-      "authorName": "Brian Foster",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: support additional levels in the agfl minimum calculation",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a9a984a1e6ea1314a3285402fec9cf8e9ef0e355",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a9a984a1e6ea1314a3285402fec9cf8e9ef0e355",
-      "authoredAt": "2026-10-05T08:01:15.000-04:00",
-      "committedAt": "2026-10-06T10:21:57.000+02:00",
-      "authorName": "Brian Foster",
-      "committerName": "Carlos Maiolino",
-      "subject": "xfs: set minleft correctly for sparse chunk errortag allocation",
-      "subsystem": "xfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4bdb88eb5496cb09902b9778ca7f4628c43b0d77",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4bdb88eb5496cb09902b9778ca7f4628c43b0d77",
-      "authoredAt": "2026-10-05T05:37:14.000-04:00",
-      "committedAt": "2026-10-09T11:41:33.000+02:00",
-      "authorName": "Frank Li",
-      "committerName": "Vinod Koul",
-      "subject": "dmaengine: add dmaengine_prep_dma_(pq|pq_val|interrupt|xor)() API",
-      "subsystem": "dmaengine",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "cc459ecd9388d96dc20404b157f5a4eedb66c355",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/cc459ecd9388d96dc20404b157f5a4eedb66c355",
-      "authoredAt": "2026-10-05T17:32:36.000+08:00",
-      "committedAt": "2026-10-13T13:51:28.000+02:00",
-      "authorName": "Yiwei Lin",
-      "committerName": "Peter Zijlstra",
-      "subject": "rbtree_test: Use rb_add_augmented_cached() for the cached augmented test",
-      "subsystem": "rbtree_test",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "cd047867ee5fc7c47cf9461c8a59c7117de9f680",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/cd047867ee5fc7c47cf9461c8a59c7117de9f680",
-      "authoredAt": "2026-10-05T17:32:35.000+08:00",
-      "committedAt": "2026-10-13T13:51:27.000+02:00",
-      "authorName": "Yiwei Lin",
-      "committerName": "Peter Zijlstra",
-      "subject": "rbtree: Update augmented data on the way down in rb_add_augmented_cached()",
-      "subsystem": "rbtree",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c2c620f4345c50006af90c37fd104fed8e9dea14",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c2c620f4345c50006af90c37fd104fed8e9dea14",
-      "authoredAt": "2026-10-05T17:32:34.000+08:00",
-      "committedAt": "2026-10-13T13:51:27.000+02:00",
-      "authorName": "Peter Zijlstra (Intel)",
-      "committerName": "Peter Zijlstra",
-      "subject": "rbtree: Declare augmented callbacks per field with RB_AUG()",
-      "subsystem": "rbtree",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9fc91ae6852aa6e63c08b6093634cfcc85021b4e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9fc91ae6852aa6e63c08b6093634cfcc85021b4e",
-      "authoredAt": "2026-10-05T17:32:33.000+08:00",
-      "committedAt": "2026-10-13T13:51:27.000+02:00",
-      "authorName": "Yiwei Lin",
-      "committerName": "Peter Zijlstra",
-      "subject": "rbtree_test: Use rb_add() and rb_add_cached() for the basic tests",
-      "subsystem": "rbtree_test",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c8dd1aa0274d8ad3df82ec1b064065f410ce99ed",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c8dd1aa0274d8ad3df82ec1b064065f410ce99ed",
-      "authoredAt": "2026-10-05T03:57:29.000-05:00",
-      "committedAt": "2026-10-07T12:11:14.000+02:00",
-      "authorName": "Leizhen Zhang",
-      "committerName": "Nathan Chancellor",
-      "subject": "gen_init_cpio: stop parsing on lines with a missing argument list",
-      "subsystem": "gen_init_cpio",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5 ASan UBSan",
-          "identity": "Claude:claude-opus-5-5 ASan UBSan",
-          "agent": "Claude",
-          "model": "claude-opus-5-5 ASan UBSan"
-        }
-      ]
-    },
-    {
-      "sha": "51741226b2087a261d99ce5af805246f75d14ab8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/51741226b2087a261d99ce5af805246f75d14ab8",
-      "authoredAt": "2026-10-05T11:44:58.000+03:00",
-      "committedAt": "2026-10-05T15:28:54.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211_hwsim: add NAN Instant Communication support",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "24356be4c609155422d11d652880b7a1613a3cb0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/24356be4c609155422d11d652880b7a1613a3cb0",
-      "authoredAt": "2026-10-05T11:44:57.000+03:00",
-      "committedAt": "2026-10-05T15:28:54.000+02:00",
-      "authorName": "Ilan Peer",
-      "committerName": "Johannes Berg",
-      "subject": "wifi: mac80211_hwsim: nan: Handle more of the NAN configuration",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "GitHubCopilot:claude-opus-5",
-          "identity": "GitHubCopilot:claude-opus-5",
-          "agent": "GitHubCopilot",
-          "model": "claude-opus-5"
         }
       ]
     }
