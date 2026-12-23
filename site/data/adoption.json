@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T17:21:46.603Z",
+  "generatedAt": "2026-12-23T22:59:59.262Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 797,
-    "totalSubsystems": 219,
-    "totalAuthors": 251,
-    "totalAgents": 79
+    "totalCommits": 795,
+    "totalSubsystems": 224,
+    "totalAuthors": 254,
+    "totalAgents": 77
   },
   "commits": [
     {
@@ -440,6 +440,42 @@
           "identity": "OpenCode:claude-opus-5.5",
           "agent": "OpenCode",
           "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "886df0f6456f8287c801c21f688171715022ddf5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/886df0f6456f8287c801c21f688171715022ddf5",
+      "authoredAt": "2026-12-08T13:20:11.000-08:00",
+      "committedAt": "2026-12-15T08:58:35.000-05:00",
+      "authorName": "Song Liu",
+      "committerName": "Steven Rostedt",
+      "subject": "ftrace: Make function_graph_enter() and related helpers __always_inline",
+      "subsystem": "ftrace",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5",
+          "identity": "Claude:claude-opus-5",
+          "agent": "Claude",
+          "model": "claude-opus-5"
+        }
+      ]
+    },
+    {
+      "sha": "2b3a649a56baf9ebadf50003d14c0bdaec63e353",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2b3a649a56baf9ebadf50003d14c0bdaec63e353",
+      "authoredAt": "2026-12-08T13:20:09.000-08:00",
+      "committedAt": "2026-12-15T08:57:19.000-05:00",
+      "authorName": "Song Liu",
+      "committerName": "Steven Rostedt",
+      "subject": "tracing: Make the tracing_gen_ctx helpers __always_inline",
+      "subsystem": "tracing",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5",
+          "identity": "Claude:claude-opus-5",
+          "agent": "Claude",
+          "model": "claude-opus-5"
         }
       ]
     },
@@ -1362,6 +1398,60 @@
       ]
     },
     {
+      "sha": "ddbc383fddf8bd27e9e49401ce775f5ec80b8fbe",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ddbc383fddf8bd27e9e49401ce775f5ec80b8fbe",
+      "authoredAt": "2026-12-04T03:18:03.000+08:00",
+      "committedAt": "2026-12-10T17:13:18.000+01:00",
+      "authorName": "Ming-Hung Tsai",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm: freeze the devices list of a complete table",
+      "subsystem": "dm",
+      "assistedBy": [
+        {
+          "raw": "Claude Code:claude-opus-5-5",
+          "identity": "Claude Code:claude-opus-5-5",
+          "agent": "Claude Code",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "114ffaf534a6ea7d9a49921f17520d7cd4d0a92c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/114ffaf534a6ea7d9a49921f17520d7cd4d0a92c",
+      "authoredAt": "2026-12-04T03:18:02.000+08:00",
+      "committedAt": "2026-12-10T17:11:47.000+01:00",
+      "authorName": "Ming-Hung Tsai",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm: keep one dm_dev_internal per device and mode",
+      "subsystem": "dm",
+      "assistedBy": [
+        {
+          "raw": "Claude Code:claude-opus-5-5",
+          "identity": "Claude Code:claude-opus-5-5",
+          "agent": "Claude Code",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "238a7cfbddec3a0bca85737f618c3e7f58675cd6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/238a7cfbddec3a0bca85737f618c3e7f58675cd6",
+      "authoredAt": "2026-12-04T03:18:01.000+08:00",
+      "committedAt": "2026-12-10T16:58:22.000+01:00",
+      "authorName": "Ming-Hung Tsai",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm: build the table's device set in dm_table_complete()",
+      "subsystem": "dm",
+      "assistedBy": [
+        {
+          "raw": "Claude Code:claude-opus-5-5",
+          "identity": "Claude Code:claude-opus-5-5",
+          "agent": "Claude Code",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "683a8aa7362c3f582dae07ffc7ffe2cfe8c6c845",
       "htmlUrl": "https://github.com/torvalds/linux/commit/683a8aa7362c3f582dae07ffc7ffe2cfe8c6c845",
       "authoredAt": "2026-12-03T12:26:12.000-05:00",
@@ -1980,6 +2070,42 @@
       ]
     },
     {
+      "sha": "7b5be9494f4a7f5c3463ebb199f48ac17f3ce521",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7b5be9494f4a7f5c3463ebb199f48ac17f3ce521",
+      "authoredAt": "2026-11-30T11:17:00.000+08:00",
+      "committedAt": "2026-11-30T13:38:37.000+01:00",
+      "authorName": "Ruiqiang Hao",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm-pcache: print a re-loadable \"data_crc\" option in the table status",
+      "subsystem": "dm-pcache",
+      "assistedBy": [
+        {
+          "raw": "Hermes: Deepseek v4",
+          "identity": "Hermes: Deepseek v4",
+          "agent": "Hermes",
+          "model": " Deepseek v4"
+        }
+      ]
+    },
+    {
+      "sha": "c1c66a836e06cbda11844f37db31dcd235476a25",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c1c66a836e06cbda11844f37db31dcd235476a25",
+      "authoredAt": "2026-11-29T12:37:38.000-05:00",
+      "committedAt": "2026-11-30T11:03:18.000-05:00",
+      "authorName": "Trond Myklebust",
+      "committerName": "Trond Myklebust",
+      "subject": "SUNRPC: Handle short record fragments",
+      "subsystem": "sunrpc",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
       "sha": "bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
       "htmlUrl": "https://github.com/torvalds/linux/commit/bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
       "authoredAt": "2026-11-29T14:26:59.000+01:00",
@@ -2484,6 +2610,42 @@
       ]
     },
     {
+      "sha": "ab950e8c7e52b8b834ac20151828146faf143792",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ab950e8c7e52b8b834ac20151828146faf143792",
+      "authoredAt": "2026-11-23T22:00:08.000+01:00",
+      "committedAt": "2026-11-30T16:01:25.000+01:00",
+      "authorName": "Mikulas Patocka",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm persistent data: use the \"end\" value in sm_ll_find_common_free_block",
+      "subsystem": "dm persistent data",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5",
+          "identity": "Claude:claude-opus-5",
+          "agent": "Claude",
+          "model": "claude-opus-5"
+        }
+      ]
+    },
+    {
+      "sha": "7d27bc05b8ad2b0932a6781c9ecb6a0e05de81f5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7d27bc05b8ad2b0932a6781c9ecb6a0e05de81f5",
+      "authoredAt": "2026-11-23T21:54:49.000+01:00",
+      "committedAt": "2026-11-30T16:12:18.000+01:00",
+      "authorName": "Mikulas Patocka",
+      "committerName": "Mikulas Patocka",
+      "subject": "dm persistent data: fix invalid calls to vt->inc and vt->dec",
+      "subsystem": "dm persistent data",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5",
+          "identity": "Claude:claude-opus-5",
+          "agent": "Claude",
+          "model": "claude-opus-5"
+        }
+      ]
+    },
+    {
       "sha": "c68fd850e226fc93a41d92cdf8dcc397766cc079",
       "htmlUrl": "https://github.com/torvalds/linux/commit/c68fd850e226fc93a41d92cdf8dcc397766cc079",
       "authoredAt": "2026-11-23T14:09:54.000+02:00",
@@ -2916,6 +3078,24 @@
       ]
     },
     {
+      "sha": "fa8d19ebed4025ba376b92db81593532d03aa683",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fa8d19ebed4025ba376b92db81593532d03aa683",
+      "authoredAt": "2026-11-18T07:51:35.000-05:00",
+      "committedAt": "2026-11-30T11:03:20.000-05:00",
+      "authorName": "Abhinandan Ekande",
+      "committerName": "Trond Myklebust",
+      "subject": "NFS: only fall back to the legacy read path when fscache is absent",
+      "subsystem": "nfs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "67b34211a9eb103aba474bc179fab3dd2912f07e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/67b34211a9eb103aba474bc179fab3dd2912f07e",
       "authoredAt": "2026-11-17T15:23:51.000-05:00",
@@ -3254,6 +3434,42 @@
           "identity": "OpenCode:claude-sonnet-5.5",
           "agent": "OpenCode",
           "model": "claude-sonnet-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "b4a9f99ba5c44028c376f137685211076b6b9978",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b4a9f99ba5c44028c376f137685211076b6b9978",
+      "authoredAt": "2026-11-12T14:42:24.000-05:00",
+      "committedAt": "2026-11-30T11:03:21.000-05:00",
+      "authorName": "Olga Kornievskaia",
+      "committerName": "Trond Myklebust",
+      "subject": "pNFS: trace the NFS_LAYOUT_DRAIN wait in pnfs_update_layout()",
+      "subsystem": "pnfs",
+      "assistedBy": [
+        {
+          "raw": "Claude Opus 5",
+          "identity": "Claude Opus 5",
+          "agent": "Claude Opus 5",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "da03b89d10b07c3bd8133692ba339e7b5642310d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/da03b89d10b07c3bd8133692ba339e7b5642310d",
+      "authoredAt": "2026-11-12T14:42:23.000-05:00",
+      "committedAt": "2026-11-30T11:03:21.000-05:00",
+      "authorName": "Olga Kornievskaia",
+      "committerName": "Trond Myklebust",
+      "subject": "pNFS: don't set NFS_LAYOUT_DRAIN when there is nothing to drain",
+      "subsystem": "pnfs",
+      "assistedBy": [
+        {
+          "raw": "Claude Opus 5",
+          "identity": "Claude Opus 5",
+          "agent": "Claude Opus 5",
+          "model": ""
         }
       ]
     },
@@ -4758,6 +4974,60 @@
       ]
     },
     {
+      "sha": "59378b2f8acf7bc48a933c86fcbe2f1d24cd41ee",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/59378b2f8acf7bc48a933c86fcbe2f1d24cd41ee",
+      "authoredAt": "2026-11-05T09:33:52.000+01:00",
+      "committedAt": "2026-11-09T18:46:38.000-08:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Namhyung Kim",
+      "subject": "perf tools: initialize and destroy error list in test__pmu_config_helpers()",
+      "subsystem": "perf tools",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "ee8f08d46253b0479f48446f17b328aba2548af8",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ee8f08d46253b0479f48446f17b328aba2548af8",
+      "authoredAt": "2026-11-05T09:33:51.000+01:00",
+      "committedAt": "2026-11-09T18:46:38.000-08:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Namhyung Kim",
+      "subject": "perf tools: do not call list_for_each_entry_safe() on uninitalized list",
+      "subsystem": "perf tools",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "9d7f641db546077f5d96beb2a9d25ebe5b421979",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9d7f641db546077f5d96beb2a9d25ebe5b421979",
+      "authoredAt": "2026-11-05T09:33:50.000+01:00",
+      "committedAt": "2026-11-09T18:46:38.000-08:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Namhyung Kim",
+      "subject": "perf tools: do not call zfree() on uninitialized pointer",
+      "subsystem": "perf tools",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "4933fd77bb1afab4900fd59a96725f45fe5d891d",
       "htmlUrl": "https://github.com/torvalds/linux/commit/4933fd77bb1afab4900fd59a96725f45fe5d891d",
       "authoredAt": "2026-11-04T13:53:58.000-05:00",
@@ -5090,6 +5360,42 @@
       "committerName": "Stefan Schmidt",
       "subject": "ieee802154: drop the extra phy reference in del_iface",
       "subsystem": "ieee802154",
+      "assistedBy": [
+        {
+          "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "identity": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "agent": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "5f8b860463120c3224057d6f892159cdfe82ffb2",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5f8b860463120c3224057d6f892159cdfe82ffb2",
+      "authoredAt": "2026-11-04T02:15:50.000Z",
+      "committedAt": "2026-11-30T11:03:20.000-05:00",
+      "authorName": "Wentao Liang",
+      "committerName": "Trond Myklebust",
+      "subject": "nfs: release the state owner reference in __nfs42_ssc_open()",
+      "subsystem": "nfs",
+      "assistedBy": [
+        {
+          "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "identity": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "agent": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "d5be134f98156b2b57d4810805b829f09e67b10c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d5be134f98156b2b57d4810805b829f09e67b10c",
+      "authoredAt": "2026-11-04T02:15:40.000Z",
+      "committedAt": "2026-11-30T11:03:19.000-05:00",
+      "authorName": "Wentao Liang",
+      "committerName": "Trond Myklebust",
+      "subject": "lockd: drop the host reference if the reclaimer cannot be started",
+      "subsystem": "lockd",
       "assistedBy": [
         {
           "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
@@ -5834,6 +6140,24 @@
           "identity": "Claude:claude-opus-5.5",
           "agent": "Claude",
           "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "1e443753bfddcd9d34bfb672be26245c4deca2d0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1e443753bfddcd9d34bfb672be26245c4deca2d0",
+      "authoredAt": "2026-11-02T16:50:13.000+08:00",
+      "committedAt": "2026-11-26T07:29:24.000-05:00",
+      "authorName": "Cao Ruichuang",
+      "committerName": "Steven Rostedt",
+      "subject": "tracing: Export live module tracepoint strings in printk_formats",
+      "subsystem": "tracing",
+      "assistedBy": [
+        {
+          "raw": "LLM (GPT-6.1-Sol)",
+          "identity": "LLM (GPT-6.1-Sol)",
+          "agent": "LLM (GPT-6.1-Sol)",
+          "model": ""
         }
       ]
     },
@@ -6800,6 +7124,42 @@
       "committerName": "Ilpo Järvinen",
       "subject": "platform: arm64: drop the vacuous THERMAL dependency from EC_ASUS_GLYMUR",
       "subsystem": "platform",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "2138148bf44fd84d3e0a863f0e8cb3627cdcc606",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2138148bf44fd84d3e0a863f0e8cb3627cdcc606",
+      "authoredAt": "2026-10-29T02:37:17.000+01:00",
+      "committedAt": "2026-11-12T08:33:06.000-07:00",
+      "authorName": "Karl Mehltretter",
+      "committerName": "Jonathan Corbet",
+      "subject": "docs/zh_CN: PCI: Update the pci_device_id header reference",
+      "subsystem": "docs/zh_cn",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "f49d912a9d1e2a831bfc6120a715fdb9372b251b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f49d912a9d1e2a831bfc6120a715fdb9372b251b",
+      "authoredAt": "2026-10-29T02:37:16.000+01:00",
+      "committedAt": "2026-11-12T08:33:06.000-07:00",
+      "authorName": "Uwe Kleine-König (The Capable Hub)",
+      "committerName": "Jonathan Corbet",
+      "subject": "Documentation: Update after split of <linux/mod_devicetable.h>",
+      "subsystem": "documentation",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -8700,6 +9060,24 @@
       ]
     },
     {
+      "sha": "e4e9258fb16a203f753ecf0bdb1cc25b571d63a6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e4e9258fb16a203f753ecf0bdb1cc25b571d63a6",
+      "authoredAt": "2026-10-22T12:46:29.000+09:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Hyunsol Mun",
+      "committerName": "Chuck Lever",
+      "subject": "svcrdma: silently discard undersized messages",
+      "subsystem": "svcrdma",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "5def91015ba7b59de62a81384572da7281b8a033",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5def91015ba7b59de62a81384572da7281b8a033",
       "authoredAt": "2026-10-22T10:26:22.000+08:00",
@@ -9002,6 +9380,42 @@
           "identity": "Claude:claude-opus-5",
           "agent": "Claude",
           "model": "claude-opus-5"
+        }
+      ]
+    },
+    {
+      "sha": "b24d65da95759ee5638c255f378843252eafcdca",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b24d65da95759ee5638c255f378843252eafcdca",
+      "authoredAt": "2026-10-21T10:56:19.000+08:00",
+      "committedAt": "2026-11-10T14:22:23.000-08:00",
+      "authorName": "Hang Zhengyang",
+      "committerName": "Namhyung Kim",
+      "subject": "perf timechart: Fail IO recording when no syscall tracepoint is available",
+      "subsystem": "perf timechart",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4f463251d78b415f6f4275c2e8402c864089436e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4f463251d78b415f6f4275c2e8402c864089436e",
+      "authoredAt": "2026-10-21T11:37:15.000+09:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Hyunsol Mun",
+      "committerName": "Chuck Lever",
+      "subject": "nfsd: truncate LISTXATTRS replies on error",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -9560,6 +9974,24 @@
           "identity": "opencode:deepseek-v4",
           "agent": "opencode",
           "model": "deepseek-v4"
+        }
+      ]
+    },
+    {
+      "sha": "64a97a9778098a9a5d160a143e33351685cb8666",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/64a97a9778098a9a5d160a143e33351685cb8666",
+      "authoredAt": "2026-10-19T23:25:05.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Mike Snitzer",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: add tracing for how direct-mode READ and WRITE are serviced",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -10256,6 +10688,42 @@
       "committerName": "Miguel Ojeda",
       "subject": "objtool/rust: add one more `noreturn` Rust function for Rust 1.101.0",
       "subsystem": "objtool/rust",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "a1c3b14c28ebfa79dd56e2743c2fbad0c02a7146",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a1c3b14c28ebfa79dd56e2743c2fbad0c02a7146",
+      "authoredAt": "2026-10-18T09:14:52.000+01:00",
+      "committedAt": "2026-11-12T23:43:07.000-08:00",
+      "authorName": "Lalit Maganti",
+      "committerName": "Namhyung Kim",
+      "subject": "perf python: Set up callchain parameters for sessions",
+      "subsystem": "perf python",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "2b824bad149dd5e70b15a35db355db130c0e7df4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2b824bad149dd5e70b15a35db355db130c0e7df4",
+      "authoredAt": "2026-10-18T08:45:28.000+01:00",
+      "committedAt": "2026-12-08T22:54:51.000-08:00",
+      "authorName": "Lalit Maganti",
+      "committerName": "Namhyung Kim",
+      "subject": "perf python: Accept events larger than union perf_event",
+      "subsystem": "perf python",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -11544,6 +12012,96 @@
       ]
     },
     {
+      "sha": "3f35598ccbe18a6a4e615d81dbbe22ff55e98409",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3f35598ccbe18a6a4e615d81dbbe22ff55e98409",
+      "authoredAt": "2026-10-15T19:33:05.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Mike Snitzer",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: persist a synchronous direct-mode WRITE once, after all of its segments",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "364bf2c7472a3383db38311c48998a28ad83705d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/364bf2c7472a3383db38311c48998a28ad83705d",
+      "authoredAt": "2026-10-15T19:33:04.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Mike Snitzer",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: do not use direct I/O for a READ smaller than its alignment",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "00241ea4a1062d8b6c0772911203a37f4b40f453",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/00241ea4a1062d8b6c0772911203a37f4b40f453",
+      "authoredAt": "2026-10-15T19:33:03.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Jonathan Flynn",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: add direct_misaligned_dontcache debugfs knob",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "905d023efd65599f98fae3f98f19f1d4bfd06ac4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/905d023efd65599f98fae3f98f19f1d4bfd06ac4",
+      "authoredAt": "2026-10-15T19:33:02.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Mike Snitzer",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: only split a direct-mode WRITE for a worthwhile direct middle",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "f5d905b9bed368a49d2407e8c02f8f247535323a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f5d905b9bed368a49d2407e8c02f8f247535323a",
+      "authoredAt": "2026-10-15T19:33:01.000-04:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Mike Snitzer",
+      "committerName": "Chuck Lever",
+      "subject": "NFSD: mark the direct middle of a split WRITE IOCB_DONTCACHE as well",
+      "subsystem": "nfsd",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
       "htmlUrl": "https://github.com/torvalds/linux/commit/6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
       "authoredAt": "2026-10-15T23:47:36.000+02:00",
@@ -12822,6 +13380,24 @@
       ]
     },
     {
+      "sha": "eae743b6d79c4c1c580d042427a247d1a0cb582c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/eae743b6d79c4c1c580d042427a247d1a0cb582c",
+      "authoredAt": "2026-10-15T22:58:32.000+09:00",
+      "committedAt": "2026-12-13T21:13:25.000-05:00",
+      "authorName": "Jiwoong Wi",
+      "committerName": "Chuck Lever",
+      "subject": "svcrdma: account for inline bytes in Read chunk page budget",
+      "subsystem": "svcrdma",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "e4c7c401c6b9174c0c893084fdaa6a84bd2520d7",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e4c7c401c6b9174c0c893084fdaa6a84bd2520d7",
       "authoredAt": "2026-10-15T14:55:56.000+02:00",
@@ -13771,618 +14347,6 @@
           "raw": "LLM",
           "identity": "LLM",
           "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "bbca7c312ab25efd0024eb87545c51a76ab2ea39",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/bbca7c312ab25efd0024eb87545c51a76ab2ea39",
-      "authoredAt": "2026-10-14T08:02:57.000-04:00",
-      "committedAt": "2026-10-14T07:19:18.000-07:00",
-      "authorName": "Martin Belanger",
-      "committerName": "Keith Busch",
-      "subject": "nvme: make the DH-HMAC-CHAP secret attributes readable by root only",
-      "subsystem": "nvme",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ddb295763e25062636b81caf4dcad61f924e5618",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ddb295763e25062636b81caf4dcad61f924e5618",
-      "authoredAt": "2026-10-14T13:06:51.000+02:00",
-      "committedAt": "2026-11-25T13:43:42.000+05:30",
-      "authorName": "Bernhard M. Wiedemann",
-      "committerName": "Madhavan Srinivasan",
-      "subject": "powerpc: Restore all registers after a traced syscall again",
-      "subsystem": "powerpc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ad28d2f607d1792c04531f2c5fd9ac0bf5bdcc9c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ad28d2f607d1792c04531f2c5fd9ac0bf5bdcc9c",
-      "authoredAt": "2026-10-14T18:52:33.000+08:00",
-      "committedAt": "2026-10-14T14:53:22.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: pcm: Serialize and check HW_REFINE ioctls",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "5bc00022b24f8a7bc6630609e9fd93dd977a87d3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/5bc00022b24f8a7bc6630609e9fd93dd977a87d3",
-      "authoredAt": "2026-10-14T12:09:07.000+02:00",
-      "committedAt": "2026-10-16T09:51:24.000+02:00",
-      "authorName": "Piotr Piórkowski",
-      "committerName": "Piotr Piórkowski",
-      "subject": "drm/xe/pf: Explicitly use shareable GuC IDs for VFs provisioning",
-      "subsystem": "drm/xe/pf",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-5-sonnet",
-          "identity": "Claude:claude-5-sonnet",
-          "agent": "Claude",
-          "model": "claude-5-sonnet"
-        }
-      ]
-    },
-    {
-      "sha": "6fd225a3678948f69baa1d8c114817bf792ddfc9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6fd225a3678948f69baa1d8c114817bf792ddfc9",
-      "authoredAt": "2026-10-14T12:09:06.000+02:00",
-      "committedAt": "2026-10-16T09:51:24.000+02:00",
-      "authorName": "Piotr Piórkowski",
-      "committerName": "Piotr Piórkowski",
-      "subject": "drm/xe/guc: Start use explicitly usable GuC IDs for for submission",
-      "subsystem": "drm/xe/guc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-5-sonnet",
-          "identity": "Claude:claude-5-sonnet",
-          "agent": "Claude",
-          "model": "claude-5-sonnet"
-        }
-      ]
-    },
-    {
-      "sha": "561677a7756e6df31e75fbcf9647556a4b3a9403",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/561677a7756e6df31e75fbcf9647556a4b3a9403",
-      "authoredAt": "2026-10-14T12:09:05.000+02:00",
-      "committedAt": "2026-10-16T09:51:24.000+02:00",
-      "authorName": "Piotr Piórkowski",
-      "committerName": "Piotr Piórkowski",
-      "subject": "drm/xe/kunit: Extend GuC ID manager split-pool coverage",
-      "subsystem": "drm/xe/kunit",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-5-sonnet",
-          "identity": "Claude:claude-5-sonnet",
-          "agent": "Claude",
-          "model": "claude-5-sonnet"
-        }
-      ]
-    },
-    {
-      "sha": "00b881e6b8d7aa889f12caf73bcb4973b3c922de",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/00b881e6b8d7aa889f12caf73bcb4973b3c922de",
-      "authoredAt": "2026-10-14T12:09:04.000+02:00",
-      "committedAt": "2026-10-16T09:51:24.000+02:00",
-      "authorName": "Piotr Piórkowski",
-      "committerName": "Piotr Piórkowski",
-      "subject": "drm/xe/guc: Split GuC ID manager into usable and shareable pools",
-      "subsystem": "drm/xe/guc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-5-sonnet",
-          "identity": "Claude:claude-5-sonnet",
-          "agent": "Claude",
-          "model": "claude-5-sonnet"
-        }
-      ]
-    },
-    {
-      "sha": "4fb975471717c953f912776bb60301add1ffae11",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4fb975471717c953f912776bb60301add1ffae11",
-      "authoredAt": "2026-10-14T16:55:40.000+07:00",
-      "committedAt": "2026-10-24T01:56:40.000-07:00",
-      "authorName": "Ngoc Quy",
-      "committerName": "Andrew Morton",
-      "subject": "fs/proc/task_mmu: pin mm_users in do_pagemap_scan()",
-      "subsystem": "fs/proc/task_mmu",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "2225ab306575e424b3dad2ee1be2521c89249d15",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2225ab306575e424b3dad2ee1be2521c89249d15",
-      "authoredAt": "2026-10-14T04:19:44.000-04:00",
-      "committedAt": "2026-10-15T16:45:21.000-03:00",
-      "authorName": "Zikang Gao",
-      "committerName": "Paulo Alcantara",
-      "subject": "smb: client: do not pass a NULL buf to is_oplock_break()",
-      "subsystem": "smb",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fac0883d95dccbd903a80bb58792bffb330e370c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fac0883d95dccbd903a80bb58792bffb330e370c",
-      "authoredAt": "2026-10-14T16:17:07.000+08:00",
-      "committedAt": "2026-11-04T10:51:03.000-05:00",
-      "authorName": "Wayne Lin",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amdgpu: add DCN36 OPTC RSMU underflow registers",
-      "subsystem": "drm/amdgpu",
-      "assistedBy": [
-        {
-          "raw": "Cursor:Grok 4.7",
-          "identity": "Cursor:Grok 4.7",
-          "agent": "Cursor",
-          "model": "Grok 4.7"
-        }
-      ]
-    },
-    {
-      "sha": "09c1dd5c119276c43b381fd9cea36a9fea07da93",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/09c1dd5c119276c43b381fd9cea36a9fea07da93",
-      "authoredAt": "2026-10-14T08:45:26.000+02:00",
-      "committedAt": "2026-11-20T13:22:56.000+01:00",
-      "authorName": "Frieder Schrempf",
-      "committerName": "Michael Walle",
-      "subject": "mtd: spinand: Do not re-enable continuous reads vetoed during variant selection",
-      "subsystem": "mtd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "22d50113078dfbeff0d005d64fd9cc680249831c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/22d50113078dfbeff0d005d64fd9cc680249831c",
-      "authoredAt": "2026-10-14T15:32:40.000+09:00",
-      "committedAt": "2026-10-14T14:27:06.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8510: Fix definition of ADC Inversion Switch control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "8c299077c787c151c5c88928467d8e8d85cebdb7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8c299077c787c151c5c88928467d8e8d85cebdb7",
-      "authoredAt": "2026-10-14T15:32:39.000+09:00",
-      "committedAt": "2026-10-14T14:27:06.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8750: Fix definition of ALC Capture NG Type control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "96d30816a9a4fa6b3cc470f82d0f53e8a6425ab9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/96d30816a9a4fa6b3cc470f82d0f53e8a6425ab9",
-      "authoredAt": "2026-10-14T15:32:38.000+09:00",
-      "committedAt": "2026-10-14T14:27:06.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm5100: Fix definition of EQ3 Band 1 Volume control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "121963197200ca89050f05a704f53c281702ec16",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/121963197200ca89050f05a704f53c281702ec16",
-      "authoredAt": "2026-10-14T15:32:37.000+09:00",
-      "committedAt": "2026-10-14T14:27:06.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8737: Fix definition of zero cross switches",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "22bfcedd3febd6acc63ecf8bfd9638210e4b9a5e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/22bfcedd3febd6acc63ecf8bfd9638210e4b9a5e",
-      "authoredAt": "2026-10-14T15:32:36.000+09:00",
-      "committedAt": "2026-10-14T14:27:05.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm_hubs: Fix definition of MIXINR to MIXOUTR volume control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "71911bf5bb3fe97da2124d17fc1dd3dbb9379e03",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/71911bf5bb3fe97da2124d17fc1dd3dbb9379e03",
-      "authoredAt": "2026-10-14T15:32:35.000+09:00",
-      "committedAt": "2026-10-14T14:27:05.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8955: Fix definition of Treble Cutoff control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "291d81d628f3453026b029507a26b856056e4fdc",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/291d81d628f3453026b029507a26b856056e4fdc",
-      "authoredAt": "2026-10-14T15:32:34.000+09:00",
-      "committedAt": "2026-10-14T14:27:05.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8994: Fix definition of WM8958 noise gate hold time controls",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "a747ec6e12cf7a71e42567a479af18b930890d9d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a747ec6e12cf7a71e42567a479af18b930890d9d",
-      "authoredAt": "2026-10-14T15:32:33.000+09:00",
-      "committedAt": "2026-10-14T14:27:05.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8985: Fix definition of ADC 128x Oversampling control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "c1af9e2272f025ff75be76e03413074d5e7801c9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c1af9e2272f025ff75be76e03413074d5e7801c9",
-      "authoredAt": "2026-10-14T15:32:32.000+09:00",
-      "committedAt": "2026-10-14T14:27:04.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8983: Fix definition of ADC 128x Oversampling control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "fee722db39c2a1f18c944f747271fd1e131910a6",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fee722db39c2a1f18c944f747271fd1e131910a6",
-      "authoredAt": "2026-10-14T15:32:31.000+09:00",
-      "committedAt": "2026-10-14T14:27:04.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8991: Fix definition of LOMIX AINLMUX Bypass Volume control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "2dfecdc25d4937a36675c0c36ee0addc99e1e7f9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2dfecdc25d4937a36675c0c36ee0addc99e1e7f9",
-      "authoredAt": "2026-10-14T15:32:30.000+09:00",
-      "committedAt": "2026-10-14T14:27:04.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8991: Fix definition of right input PGA controls",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "75e0b607e3456c9eb15dfb783984f814a89cbcaf",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/75e0b607e3456c9eb15dfb783984f814a89cbcaf",
-      "authoredAt": "2026-10-14T15:32:29.000+09:00",
-      "committedAt": "2026-10-14T14:27:04.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8990: Fix definition of LOMIX AINLMUX Bypass Volume control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "5bd6d05197affaf5a2d7fae0e06e7373fd839b7c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/5bd6d05197affaf5a2d7fae0e06e7373fd839b7c",
-      "authoredAt": "2026-10-14T15:32:28.000+09:00",
-      "committedAt": "2026-10-14T14:27:03.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: wm8990: Fix definition of right input PGA controls",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "47b393b997aee31942114ef1d793f2ae6d72b766",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/47b393b997aee31942114ef1d793f2ae6d72b766",
-      "authoredAt": "2026-10-14T08:46:15.000+03:00",
-      "committedAt": "2026-10-20T10:41:40.000+02:00",
-      "authorName": "Anton Danilov",
-      "committerName": "Paolo Abeni",
-      "subject": "tun: use pskb_may_pull_reason() and remove SKB_DROP_REASON_HDR_TRUNC",
-      "subsystem": "tun",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "397464709a204da9b8dc3b01d6ea42539d951cd2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/397464709a204da9b8dc3b01d6ea42539d951cd2",
-      "authoredAt": "2026-10-14T05:16:20.000Z",
-      "committedAt": "2026-10-14T14:38:29.000-04:00",
-      "authorName": "Kyle Pepper",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: hci_sync: scan unfiltered for host-resolved RPAs",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "OpenCode:gpt-6.1-sol",
-          "identity": "OpenCode:gpt-6.1-sol",
-          "agent": "OpenCode",
-          "model": "gpt-6.1-sol"
-        }
-      ]
-    },
-    {
-      "sha": "ab669ac2bc418a3ef1a1541ea6e1ef5dc8c87a3f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ab669ac2bc418a3ef1a1541ea6e1ef5dc8c87a3f",
-      "authoredAt": "2026-10-14T12:06:52.000+08:00",
-      "committedAt": "2026-10-14T08:55:18.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: seq: oss: Prevent duplicate MIDI device teardown",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d6e4158d92936987d963040c8ae2657a328459b8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d6e4158d92936987d963040c8ae2657a328459b8",
-      "authoredAt": "2026-10-14T12:02:50.000+08:00",
-      "committedAt": "2026-10-14T08:15:53.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: emux: Guard the OSS argument during port initialization",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6215cf3ff5b0ff1ca5ab66b79021f9e28b02eae1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6215cf3ff5b0ff1ca5ab66b79021f9e28b02eae1",
-      "authoredAt": "2026-10-14T11:59:49.000+08:00",
-      "committedAt": "2026-10-14T08:14:46.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: vmaster: Serialize hook registration with control callbacks",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8c714a074074af7ae59233c1fa6ef9d7aa710462",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8c714a074074af7ae59233c1fa6ef9d7aa710462",
-      "authoredAt": "2026-10-14T11:47:15.000+08:00",
-      "committedAt": "2026-10-20T22:29:56.000-07:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Andrew Morton",
-      "subject": "ocfs2: pin refcount trees before dropping the lookup lock",
-      "subsystem": "ocfs2",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1dd1f005026d52642b994d63baa16b0b31f3b14f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1dd1f005026d52642b994d63baa16b0b31f3b14f",
-      "authoredAt": "2026-10-14T11:43:40.000+08:00",
-      "committedAt": "2026-10-20T22:29:56.000-07:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Andrew Morton",
-      "subject": "ocfs2: cancel quota sync work before freeing quota info",
-      "subsystem": "ocfs2",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d9dd3f68d6bec1f66381f4ef9ff1741818daae83",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d9dd3f68d6bec1f66381f4ef9ff1741818daae83",
-      "authoredAt": "2026-10-14T11:24:52.000+08:00",
-      "committedAt": "2026-11-02T22:43:29.000Z",
-      "authorName": "Pengpeng Hou",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: rt5677: restore safe state after resume errors",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "gpt 5",
-          "identity": "gpt 5",
-          "agent": "gpt 5",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "de80fa166b956872d2776768dd6c4f3d58de784d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/de80fa166b956872d2776768dd6c4f3d58de784d",
-      "authoredAt": "2026-10-14T11:24:51.000+08:00",
-      "committedAt": "2026-11-02T22:43:29.000Z",
-      "authorName": "Pengpeng Hou",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: rt5640: restore safe state after resume errors",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "gpt 5",
-          "identity": "gpt 5",
-          "agent": "gpt 5",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "947f7c8b9728977b0e3b58dce8750e897427b1bb",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/947f7c8b9728977b0e3b58dce8750e897427b1bb",
-      "authoredAt": "2026-10-14T11:24:50.000+08:00",
-      "committedAt": "2026-11-02T22:43:29.000Z",
-      "authorName": "Pengpeng Hou",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: wm8978: restore safe state after resume errors",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "gpt 5",
-          "identity": "gpt 5",
-          "agent": "gpt 5",
           "model": ""
         }
       ]
