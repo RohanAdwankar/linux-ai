@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-23T22:59:59.262Z",
+  "generatedAt": "2026-12-24T03:18:53.981Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 795,
-    "totalSubsystems": 224,
+    "totalCommits": 781,
+    "totalSubsystems": 221,
     "totalAuthors": 254,
     "totalAgents": 77
   },
@@ -26,6 +26,42 @@
           "identity": "Claude:claude-opus-4-8",
           "agent": "Claude",
           "model": "claude-opus-4-8"
+        }
+      ]
+    },
+    {
+      "sha": "c89681387b2f31856c0988bc807a78d03e45c19a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c89681387b2f31856c0988bc807a78d03e45c19a",
+      "authoredAt": "2026-12-18T11:03:53.000+08:00",
+      "committedAt": "2026-12-18T13:44:44.000+01:00",
+      "authorName": "Xincheng Wang",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: deallocate cmap after unregistering framebuffer",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "cc2cee89988edd7093cffaf729da75f9e38629d7",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cc2cee89988edd7093cffaf729da75f9e38629d7",
+      "authoredAt": "2026-12-18T11:03:41.000+08:00",
+      "committedAt": "2026-12-18T13:44:44.000+01:00",
+      "authorName": "Xincheng Wang",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: fix slab-out-of-bounds read in hw_bitblt_{1,2}()",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -222,6 +258,24 @@
       ]
     },
     {
+      "sha": "6a2bf82d9143a219769b077111cf948a151c3f2d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/6a2bf82d9143a219769b077111cf948a151c3f2d",
+      "authoredAt": "2026-12-14T17:05:38.000+01:00",
+      "committedAt": "2026-12-17T11:17:04.000-07:00",
+      "authorName": "Tomás Senart",
+      "committerName": "Jens Axboe",
+      "subject": "io_uring/waitid: don't copy siginfo on cancellation",
+      "subsystem": "io_uring/waitid",
+      "assistedBy": [
+        {
+          "raw": "Perfloop",
+          "identity": "Perfloop",
+          "agent": "Perfloop",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "e346c6ba7017ff255f8d12f974fec11eee767afa",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e346c6ba7017ff255f8d12f974fec11eee767afa",
       "authoredAt": "2026-12-14T07:26:47.000-04:00",
@@ -348,6 +402,24 @@
       ]
     },
     {
+      "sha": "ff8eb9f4842f2fc8d676fe62f797c80d4b0776da",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ff8eb9f4842f2fc8d676fe62f797c80d4b0776da",
+      "authoredAt": "2026-12-11T20:23:32.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: add low-level display modes for IGA1",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "1346a42179b6a5528a42d34ca2c349d17a62b551",
       "htmlUrl": "https://github.com/torvalds/linux/commit/1346a42179b6a5528a42d34ca2c349d17a62b551",
       "authoredAt": "2026-12-11T15:46:51.000+01:00",
@@ -379,6 +451,204 @@
           "raw": "LLM sparse",
           "identity": "LLM sparse",
           "agent": "LLM sparse",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "c397faea131164d37c54e639fe651c1f13a88074",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c397faea131164d37c54e639fe651c1f13a88074",
+      "authoredAt": "2026-12-10T09:39:29.000+05:30",
+      "committedAt": "2026-12-19T00:51:32.000+02:00",
+      "authorName": "Yogesh Gaur",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc/wcl: Put the NPU in D3 during suspend",
+      "subsystem": "platform/x86/intel/pmc/wcl",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "1580e4cd3454b4d8bb4606dc1e18c9b404a0c4cd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1580e4cd3454b4d8bb4606dc1e18c9b404a0c4cd",
+      "authoredAt": "2026-12-10T09:39:28.000+05:30",
+      "committedAt": "2026-12-19T00:51:30.000+02:00",
+      "authorName": "Yogesh Gaur",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc/nvl: Put the NPU in D3 during suspend",
+      "subsystem": "platform/x86/intel/pmc/nvl",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "8eafc9469e8063afde5b5246b3b247ab0aa68a47",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8eafc9469e8063afde5b5246b3b247ab0aa68a47",
+      "authoredAt": "2026-12-10T09:39:27.000+05:30",
+      "committedAt": "2026-12-19T00:51:28.000+02:00",
+      "authorName": "Yogesh Gaur",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc/lnl: Put devices in D3 during suspend",
+      "subsystem": "platform/x86/intel/pmc/lnl",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "03fd08f9ba6666ac2d2e27f33a47157a986de4de",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/03fd08f9ba6666ac2d2e27f33a47157a986de4de",
+      "authoredAt": "2026-12-10T09:39:26.000+05:30",
+      "committedAt": "2026-12-19T00:51:27.000+02:00",
+      "authorName": "Yogesh Gaur",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc/arl: Put devices in D3 during suspend",
+      "subsystem": "platform/x86/intel/pmc/arl",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "9ace8c97b7c4a4d7388604052883dcbb1ca1e050",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9ace8c97b7c4a4d7388604052883dcbb1ca1e050",
+      "authoredAt": "2026-12-10T09:39:25.000+05:30",
+      "committedAt": "2026-12-19T00:51:25.000+02:00",
+      "authorName": "Yogesh Gaur",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc/mtl: Put devices in D3 during suspend",
+      "subsystem": "platform/x86/intel/pmc/mtl",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "63ac695055656ee2f7b8fb3eac45b904c1d90c25",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/63ac695055656ee2f7b8fb3eac45b904c1d90c25",
+      "authoredAt": "2026-12-10T03:38:46.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: synchronize external and internal modelines",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "05c3bec3353e0e86aa3b432202990611580c9226",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/05c3bec3353e0e86aa3b432202990611580c9226",
+      "authoredAt": "2026-12-10T03:38:34.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: fix some display mode entries",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "40754408623ec9ee6469406e04879e2b8df3b7e4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/40754408623ec9ee6469406e04879e2b8df3b7e4",
+      "authoredAt": "2026-12-10T03:38:27.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: fix cursor position and size on low-res modes",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "df4d4940db22921dbc165122a27d477b9eb4c280",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/df4d4940db22921dbc165122a27d477b9eb4c280",
+      "authoredAt": "2026-12-10T03:38:20.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: fix broken depth selection",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "40a58cf56255d11149319bfbda49ae05b598500f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/40a58cf56255d11149319bfbda49ae05b598500f",
+      "authoredAt": "2026-12-10T03:38:02.000+01:00",
+      "committedAt": "2026-12-15T17:39:35.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: support low clock rates",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "503f88cbe00f601ec344f2eb5b77c0c733de04e2",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/503f88cbe00f601ec344f2eb5b77c0c733de04e2",
+      "authoredAt": "2026-12-10T03:37:51.000+01:00",
+      "committedAt": "2026-12-15T17:39:35.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: add doublescan support",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
           "model": ""
         }
       ]
@@ -440,6 +710,42 @@
           "identity": "OpenCode:claude-opus-5.5",
           "agent": "OpenCode",
           "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "e9edb5b5a1ee8ec39eee75cfcddbfda2b94025a8",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e9edb5b5a1ee8ec39eee75cfcddbfda2b94025a8",
+      "authoredAt": "2026-12-09T06:18:34.000+01:00",
+      "committedAt": "2026-12-15T17:39:36.000+01:00",
+      "authorName": "Johann Klammer",
+      "committerName": "Helge Deller",
+      "subject": "fbdev: viafb: fix an off-by-one in horizontal blanking register",
+      "subsystem": "fbdev",
+      "assistedBy": [
+        {
+          "raw": "Gemini 4 Hydrogen",
+          "identity": "Gemini 4 Hydrogen",
+          "agent": "Gemini 4 Hydrogen",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "cd1b82afe094f00f3aa101c46fe7798dfd748725",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cd1b82afe094f00f3aa101c46fe7798dfd748725",
+      "authoredAt": "2026-12-08T22:38:10.000+01:00",
+      "committedAt": "2026-12-10T14:25:08.000+02:00",
+      "authorName": "Angel Lindo",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/intel/pmc: Add Sunrise Point-H support",
+      "subsystem": "platform/x86/intel/pmc",
+      "assistedBy": [
+        {
+          "raw": "claude-opus-5-5",
+          "identity": "claude-opus-5-5",
+          "agent": "claude-opus-5-5",
+          "model": ""
         }
       ]
     },
@@ -1776,6 +2082,24 @@
       ]
     },
     {
+      "sha": "0e92ebf638820c3d41cd7ec0182d768b71495f55",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0e92ebf638820c3d41cd7ec0182d768b71495f55",
+      "authoredAt": "2026-12-02T01:02:21.000+05:30",
+      "committedAt": "2026-12-04T19:44:55.000+02:00",
+      "authorName": "Akshaj Tiwari",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86: hp-wmi: Add Victus 16-r1xxx board 8C9A support",
+      "subsystem": "platform/x86",
+      "assistedBy": [
+        {
+          "raw": "claude-opus-5-5",
+          "identity": "claude-opus-5-5",
+          "agent": "claude-opus-5-5",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "5220f0200df3e258c546145d26c73933fdf50fcd",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5220f0200df3e258c546145d26c73933fdf50fcd",
       "authoredAt": "2026-12-01T13:14:19.000Z",
@@ -2606,6 +2930,60 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "d3a1f0d7735a1d062cf2c04ee36458fc8813d666",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d3a1f0d7735a1d062cf2c04ee36458fc8813d666",
+      "authoredAt": "2026-11-24T10:49:33.000+08:00",
+      "committedAt": "2026-12-10T19:20:21.000+01:00",
+      "authorName": "Yu Peng",
+      "committerName": "Helge Deller",
+      "subject": "vgacon: Update CRTC start address when turning scrollback off",
+      "subsystem": "vgacon",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "b3ae138cc49f452192c231a2e457abf27a972f86",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b3ae138cc49f452192c231a2e457abf27a972f86",
+      "authoredAt": "2026-11-24T10:48:11.000+08:00",
+      "committedAt": "2026-12-10T19:20:21.000+01:00",
+      "authorName": "Yu Peng",
+      "committerName": "Helge Deller",
+      "subject": "vgacon: Switch to screenbuf on direct VESA blanking",
+      "subsystem": "vgacon",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "c4db8bd6b6df3f916c4127572617ac6bb668aa03",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c4db8bd6b6df3f916c4127572617ac6bb668aa03",
+      "authoredAt": "2026-11-24T10:48:10.000+08:00",
+      "committedAt": "2026-12-10T19:20:21.000+01:00",
+      "authorName": "Yu Peng",
+      "committerName": "Helge Deller",
+      "subject": "vt: Skip hardware scrolling while blanked",
+      "subsystem": "vt",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -4104,6 +4482,42 @@
       ]
     },
     {
+      "sha": "a6d590ba95ef827e142857d60aadaa9380b69793",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a6d590ba95ef827e142857d60aadaa9380b69793",
+      "authoredAt": "2026-11-09T21:22:48.000Z",
+      "committedAt": "2026-11-10T14:29:19.000-08:00",
+      "authorName": "Alejandro Jimenez",
+      "committerName": "Sean Christopherson",
+      "subject": "KVM: selftests: Test exact vCPU ID matching for aliased xAPIC IDs",
+      "subsystem": "kvm",
+      "assistedBy": [
+        {
+          "raw": "Codex:gpt-6-astra",
+          "identity": "Codex:gpt-6-astra",
+          "agent": "Codex",
+          "model": "gpt-6-astra"
+        }
+      ]
+    },
+    {
+      "sha": "a64b916ef22f448400fc56622fae462b5be318e1",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a64b916ef22f448400fc56622fae462b5be318e1",
+      "authoredAt": "2026-11-09T21:22:47.000Z",
+      "committedAt": "2026-11-10T14:29:19.000-08:00",
+      "authorName": "Alejandro Jimenez",
+      "committerName": "Sean Christopherson",
+      "subject": "KVM: x86: Prefer exact vCPU ID matches for physical APIC map aliases",
+      "subsystem": "kvm",
+      "assistedBy": [
+        {
+          "raw": "Codex:gpt-6-astra",
+          "identity": "Codex:gpt-6-astra",
+          "agent": "Codex",
+          "model": "gpt-6-astra"
+        }
+      ]
+    },
+    {
       "sha": "cb3251457da29ac1118f130bf45ac696421594a8",
       "htmlUrl": "https://github.com/torvalds/linux/commit/cb3251457da29ac1118f130bf45ac696421594a8",
       "authoredAt": "2026-11-09T16:16:36.000-05:00",
@@ -5024,6 +5438,42 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "f4f1f56dc4e71a3403704888d581c1b8fbc41b83",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f4f1f56dc4e71a3403704888d581c1b8fbc41b83",
+      "authoredAt": "2026-11-05T09:18:34.000+01:00",
+      "committedAt": "2026-12-01T11:11:15.000+01:00",
+      "authorName": "Enric Balletbo i Serra",
+      "committerName": "Daniel Lezcano",
+      "subject": "clocksource/drivers/nxp-stm: Arm the compare channel from the state callbacks",
+      "subsystem": "clocksource/drivers/nxp-stm",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-4-6",
+          "identity": "Claude:claude-opus-4-6",
+          "agent": "Claude",
+          "model": "claude-opus-4-6"
+        }
+      ]
+    },
+    {
+      "sha": "73cf416dfa871feb9621564eae62315482e836ba",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/73cf416dfa871feb9621564eae62315482e836ba",
+      "authoredAt": "2026-11-05T09:18:33.000+01:00",
+      "committedAt": "2026-12-01T11:11:07.000+01:00",
+      "authorName": "Enric Balletbo i Serra",
+      "committerName": "Daniel Lezcano",
+      "subject": "clocksource/drivers/nxp-stm: Fix overshoot detection in set_next_event",
+      "subsystem": "clocksource/drivers/nxp-stm",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-4-6",
+          "identity": "Claude:claude-opus-4-6",
+          "agent": "Claude",
+          "model": "claude-opus-4-6"
         }
       ]
     },
@@ -6162,6 +6612,24 @@
       ]
     },
     {
+      "sha": "9b5a2d0e91c806dae2001c029c77c4228223c2dd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9b5a2d0e91c806dae2001c029c77c4228223c2dd",
+      "authoredAt": "2026-11-01T16:24:44.000-03:00",
+      "committedAt": "2026-11-19T16:48:12.000+02:00",
+      "authorName": "Pedro Caldeira",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86: acer-wmi: Keep Bluetooth powered on Aspire E5-573",
+      "subsystem": "platform/x86",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "8aed8b66751e006589b6a9474af757d1ba04a857",
       "htmlUrl": "https://github.com/torvalds/linux/commit/8aed8b66751e006589b6a9474af757d1ba04a857",
       "authoredAt": "2026-11-02T01:44:04.000+09:00",
@@ -6500,6 +6968,24 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "052ced271b8266a9052a4c6123271ce2bd3c1b27",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/052ced271b8266a9052a4c6123271ce2bd3c1b27",
+      "authoredAt": "2026-10-30T00:24:33.000+01:00",
+      "committedAt": "2026-11-19T17:06:42.000+02:00",
+      "authorName": "Carlos Baiget Orts",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86/amd/pmc: Add LG Ultra PC 16U70Q to quirks list",
+      "subsystem": "platform/x86/amd/pmc",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -10086,6 +10572,24 @@
       ]
     },
     {
+      "sha": "9fd3e7a61c7540183534f3865bfd81b3d00c11a0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9fd3e7a61c7540183534f3865bfd81b3d00c11a0",
+      "authoredAt": "2026-10-19T17:24:32.000+01:00",
+      "committedAt": "2026-12-03T09:07:38.000-08:00",
+      "authorName": "David Woodhouse",
+      "committerName": "Sean Christopherson",
+      "subject": "KVM: x86/xen: Don't block memslot updates while halted in SCHEDOP_poll",
+      "subsystem": "kvm",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "faaf8b406c5178fc54662c91e7ce687c0c4cb4be",
       "htmlUrl": "https://github.com/torvalds/linux/commit/faaf8b406c5178fc54662c91e7ce687c0c4cb4be",
       "authoredAt": "2026-10-19T18:11:44.000+02:00",
@@ -12102,6 +12606,42 @@
       ]
     },
     {
+      "sha": "add870b1dad46c60f48bb3e6cd39594fad966ed0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/add870b1dad46c60f48bb3e6cd39594fad966ed0",
+      "authoredAt": "2026-10-16T00:10:55.000+02:00",
+      "committedAt": "2026-12-14T15:25:17.000+02:00",
+      "authorName": "Seyed Mohammad Mahdi Hosseini",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86: asus-nb-wmi: Ignore Windows key lock event 0x4F",
+      "subsystem": "platform/x86",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "9c93ef470d296eaa108af47800919083e7313e7f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9c93ef470d296eaa108af47800919083e7313e7f",
+      "authoredAt": "2026-10-16T00:10:54.000+02:00",
+      "committedAt": "2026-12-14T15:25:14.000+02:00",
+      "authorName": "Seyed Mohammad Mahdi Hosseini",
+      "committerName": "Ilpo Järvinen",
+      "subject": "platform/x86: asus-nb-wmi: Ignore unknown event 0xE5",
+      "subsystem": "platform/x86",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
       "htmlUrl": "https://github.com/torvalds/linux/commit/6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
       "authoredAt": "2026-10-15T23:47:36.000+02:00",
@@ -13556,798 +14096,6 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "60dd16ae10f286cb9cce5b6027b2d5ee869637af",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/60dd16ae10f286cb9cce5b6027b2d5ee869637af",
-      "authoredAt": "2026-10-15T11:57:11.000+02:00",
-      "committedAt": "2026-10-20T09:46:59.000-04:00",
-      "authorName": "Maciej Kucharek",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amdgpu: reset SI ASIC on MacBookPros with VRAM at 0",
-      "subsystem": "drm/amdgpu",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "7a2609bcb8b223443696e8cddd7ab91831e015eb",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7a2609bcb8b223443696e8cddd7ab91831e015eb",
-      "authoredAt": "2026-10-15T11:40:49.000+02:00",
-      "committedAt": "2026-11-03T07:32:13.000-05:00",
-      "authorName": "Eugenio Pérez",
-      "committerName": "Michael S. Tsirkin",
-      "subject": "MAINTAINERS: add missing virtio/vdpa/vduse/vhost headers",
-      "subsystem": "maintainers",
-      "assistedBy": [
-        {
-          "raw": "claude-sonnet 4.6",
-          "identity": "claude-sonnet 4.6",
-          "agent": "claude-sonnet 4.6",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "db3a9dddab5f34fd3e6fd23271db37e56e75d27d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/db3a9dddab5f34fd3e6fd23271db37e56e75d27d",
-      "authoredAt": "2026-10-15T10:55:30.000+02:00",
-      "committedAt": "2026-10-20T16:58:28.000+03:00",
-      "authorName": "Konrad Dybcio",
-      "committerName": "Ilpo Järvinen",
-      "subject": "platform: arm64: Add a driver for the EC found on ASUS Glymur machines",
-      "subsystem": "platform",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2854f9025d4ef6c4566f71e52d7f496d9a0f5737",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2854f9025d4ef6c4566f71e52d7f496d9a0f5737",
-      "authoredAt": "2026-10-15T08:36:37.000Z",
-      "committedAt": "2026-10-18T07:32:23.000-04:00",
-      "authorName": "Deep Shah",
-      "committerName": "Leon Romanovsky",
-      "subject": "RDMA/uverbs: Fix DMABUF use-after-free during ufile cleanup",
-      "subsystem": "rdma/uverbs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4a953ee228f5544a3e5515eed88bf09d1a5adb94",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4a953ee228f5544a3e5515eed88bf09d1a5adb94",
-      "authoredAt": "2026-10-15T08:36:36.000Z",
-      "committedAt": "2026-10-18T07:32:23.000-04:00",
-      "authorName": "Deep Shah",
-      "committerName": "Leon Romanovsky",
-      "subject": "RDMA/uverbs: Fix uobject leak in DMABUF release",
-      "subsystem": "rdma/uverbs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "076d7e989cb69f6ded7d60f2a080eb909930061b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/076d7e989cb69f6ded7d60f2a080eb909930061b",
-      "authoredAt": "2026-10-15T10:19:35.000+02:00",
-      "committedAt": "2026-10-16T09:32:02.000-06:00",
-      "authorName": "Andrea Parri",
-      "committerName": "Alex Williamson",
-      "subject": "vfio/nvgrace-gpu: Drop the usemem length check in open_device",
-      "subsystem": "vfio/nvgrace-gpu",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9c48b994b66d7b585698f9aaee8ff559a7755c0a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9c48b994b66d7b585698f9aaee8ff559a7755c0a",
-      "authoredAt": "2026-10-15T10:19:34.000+02:00",
-      "committedAt": "2026-10-16T09:32:02.000-06:00",
-      "authorName": "Andrea Parri",
-      "committerName": "Alex Williamson",
-      "subject": "vfio/nvgrace-gpu: Use a core-only open_device in fallback mode",
-      "subsystem": "vfio/nvgrace-gpu",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ec636599b10ac01f29f5ef41b015f9b0bc7f6b1f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ec636599b10ac01f29f5ef41b015f9b0bc7f6b1f",
-      "authoredAt": "2026-10-15T10:17:16.000+02:00",
-      "committedAt": "2026-10-20T15:24:20.000+02:00",
-      "authorName": "Andrea Parri",
-      "committerName": "Paolo Abeni",
-      "subject": "rtnetlink: comment the RCU waits in unregister paths",
-      "subsystem": "rtnetlink",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0dd554733ae8ae74651ac3842fe020d7839772f3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0dd554733ae8ae74651ac3842fe020d7839772f3",
-      "authoredAt": "2026-10-15T12:44:32.000+05:30",
-      "committedAt": "2026-10-15T10:22:25.000-04:00",
-      "authorName": "Karthik Poosa",
-      "committerName": "Rodrigo Vivi",
-      "subject": "drm/xe/hwmon: Simplify temperature channels config",
-      "subsystem": "drm/xe/hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "24ec15d646179a255f314e404343bf8e3200c9c0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/24ec15d646179a255f314e404343bf8e3200c9c0",
-      "authoredAt": "2026-10-15T12:44:29.000+05:30",
-      "committedAt": "2026-10-15T10:22:25.000-04:00",
-      "authorName": "Karthik Poosa",
-      "committerName": "Rodrigo Vivi",
-      "subject": "drm/xe/hwmon: Decode CRI temperature registers as IEEE-754",
-      "subsystem": "drm/xe/hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "87ce4876e3f500e8982675af9363041005568dcd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/87ce4876e3f500e8982675af9363041005568dcd",
-      "authoredAt": "2026-10-15T12:44:26.000+05:30",
-      "committedAt": "2026-10-15T10:22:24.000-04:00",
-      "authorName": "Karthik Poosa",
-      "committerName": "Rodrigo Vivi",
-      "subject": "drm/xe/hwmon: Cache temperature availability to reduce probe time",
-      "subsystem": "drm/xe/hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0d4033d899609df88b2b7f8a4d1a0f275f289670",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0d4033d899609df88b2b7f8a4d1a0f275f289670",
-      "authoredAt": "2026-10-15T12:44:25.000+05:30",
-      "committedAt": "2026-10-15T10:22:24.000-04:00",
-      "authorName": "Karthik Poosa",
-      "committerName": "Rodrigo Vivi",
-      "subject": "drm/xe/hwmon: Consolidate temperature sensor availability checks",
-      "subsystem": "drm/xe/hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f0ecc305442f20a6df2575943e9897825d80cc5d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f0ecc305442f20a6df2575943e9897825d80cc5d",
-      "authoredAt": "2026-10-14T22:51:10.000-04:00",
-      "committedAt": "2026-10-15T15:54:10.000+01:00",
-      "authorName": "Myeonghun Pak",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: rt5645: Shut down the button timer on removal",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ae4710d689c86029f6bea51fc444616c266190ce",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ae4710d689c86029f6bea51fc444616c266190ce",
-      "authoredAt": "2026-10-15T01:15:42.000+03:00",
-      "committedAt": "2026-10-15T15:51:42.000+03:00",
-      "authorName": "Mert Erdoğan",
-      "committerName": "Ilpo Järvinen",
-      "subject": "platform/x86: hp-wmi: Add Victus 16-e0xxx board 88EE support",
-      "subsystem": "platform/x86",
-      "assistedBy": [
-        {
-          "raw": "claude-opus-5-5",
-          "identity": "claude-opus-5-5",
-          "agent": "claude-opus-5-5",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "42ae226dee4e506bec95f497421b3235a66a4341",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/42ae226dee4e506bec95f497421b3235a66a4341",
-      "authoredAt": "2026-10-15T01:15:41.000+03:00",
-      "committedAt": "2026-10-15T15:51:39.000+03:00",
-      "authorName": "Mert Erdoğan",
-      "committerName": "Ilpo Järvinen",
-      "subject": "platform/x86: hp-wmi: Add Victus 16-d1xxx board 8A26 support",
-      "subsystem": "platform/x86",
-      "assistedBy": [
-        {
-          "raw": "claude-opus-5-5",
-          "identity": "claude-opus-5-5",
-          "agent": "claude-opus-5-5",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ff2d72f2bf4734e93bfc1b70e1e5626c2710bdcd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ff2d72f2bf4734e93bfc1b70e1e5626c2710bdcd",
-      "authoredAt": "2026-10-14T20:34:22.000Z",
-      "committedAt": "2026-10-15T23:17:16.000-07:00",
-      "authorName": "Vladimir Kukharenko",
-      "committerName": "Eric Biggers",
-      "subject": "lib/crypto: mips/chacha: Handle lengths of 2 GiB or more",
-      "subsystem": "lib/crypto",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f92159895b96078fbe54f059cd8e93fe3deb34f0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f92159895b96078fbe54f059cd8e93fe3deb34f0",
-      "authoredAt": "2026-10-14T20:34:21.000Z",
-      "committedAt": "2026-10-15T23:17:16.000-07:00",
-      "authorName": "Vladimir Kukharenko",
-      "committerName": "Eric Biggers",
-      "subject": "lib/crypto: arm/chacha: Handle lengths of 2 GiB or more in scalar code",
-      "subsystem": "lib/crypto",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2285346afc99d2439f7f031c9d7f30cf045a3815",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2285346afc99d2439f7f031c9d7f30cf045a3815",
-      "authoredAt": "2026-10-14T17:37:20.000Z",
-      "committedAt": "2026-10-20T11:52:47.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "net: kunit: test netmem, page_pool, and skb frag refcounting",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "447f58db3505df87096d872ebc116e650f6a22ef",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/447f58db3505df87096d872ebc116e650f6a22ef",
-      "authoredAt": "2026-10-14T17:37:19.000Z",
-      "committedAt": "2026-10-20T11:52:46.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "net: skbuff: use skb_frag_ref() in skb_try_coalesce()",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "1f6f88105e1da95954bca63475796ee09afd8ba1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1f6f88105e1da95954bca63475796ee09afd8ba1",
-      "authoredAt": "2026-10-14T17:37:18.000Z",
-      "committedAt": "2026-10-20T11:52:46.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "net: skbuff: replace __skb_frag_ref() with symmetric skb_netmem_ref()",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4d688084070e72d66090f3bb739218278d3e889b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4d688084070e72d66090f3bb739218278d3e889b",
-      "authoredAt": "2026-10-14T17:37:17.000Z",
-      "committedAt": "2026-10-20T11:52:46.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "net: skbuff: replace skb_page_unref() and __skb_frag_unref() with skb_netmem_unref()",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "729a47b803b5c95659e32d9014ba10c727995d1c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/729a47b803b5c95659e32d9014ba10c727995d1c",
-      "authoredAt": "2026-10-14T17:37:16.000Z",
-      "committedAt": "2026-10-20T11:52:46.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "net: skbuff: add napi_pp_get_page() and use it in tcp_recvmsg_dmabuf()",
-      "subsystem": "net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a868720467d974a81b6f0521cf21eca16b7eaea3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a868720467d974a81b6f0521cf21eca16b7eaea3",
-      "authoredAt": "2026-10-14T17:37:15.000Z",
-      "committedAt": "2026-10-20T11:52:46.000+02:00",
-      "authorName": "Mina Almasry",
-      "committerName": "Paolo Abeni",
-      "subject": "netmem: rename __get/__put_netmem() to get/put_net_iov()",
-      "subsystem": "netmem",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6d06041c838e2658d4d1cb9bd7bc3efa0587a28a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6d06041c838e2658d4d1cb9bd7bc3efa0587a28a",
-      "authoredAt": "2026-10-14T18:11:42.000+01:00",
-      "committedAt": "2026-10-24T01:56:32.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: separate scanning a PTE table from collapsing it",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a2d1c9ea7613f346a8ea215f0419af15b2912cbd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a2d1c9ea7613f346a8ea215f0419af15b2912cbd",
-      "authoredAt": "2026-10-14T18:11:41.000+01:00",
-      "committedAt": "2026-10-24T01:56:32.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: call collapse_file() from collapse_single_pmd()",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e7c4148ad1517f33ce01d27e47ce94f9c6c52ff7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e7c4148ad1517f33ce01d27e47ce94f9c6c52ff7",
-      "authoredAt": "2026-10-14T18:11:40.000+01:00",
-      "committedAt": "2026-10-24T01:56:31.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: name the per-table scan reset for what it resets",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d5dd87dbd60b86cafdda2ec2065341625dd3a429",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d5dd87dbd60b86cafdda2ec2065341625dd3a429",
-      "authoredAt": "2026-10-14T18:11:39.000+01:00",
-      "committedAt": "2026-10-24T01:56:31.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: drop the collapse_possible() wrapper",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "446065057621345d12ad9bb468a0b9ae5e88284d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/446065057621345d12ad9bb468a0b9ae5e88284d",
-      "authoredAt": "2026-10-14T18:11:38.000+01:00",
-      "committedAt": "2026-10-24T01:56:31.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: state what a collapse may do in the policy",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "81f8bfda35004f544f65d3d150540b512f9b68c3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/81f8bfda35004f544f65d3d150540b512f9b68c3",
-      "authoredAt": "2026-10-14T18:11:37.000+01:00",
-      "committedAt": "2026-10-24T01:56:30.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/collapse: add collapse.h for the collapse interface",
-      "subsystem": "mm/collapse",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d950ec79fcbb000459b46820e8f7ed69b58a6dc3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d950ec79fcbb000459b46820e8f7ed69b58a6dc3",
-      "authoredAt": "2026-10-14T18:11:36.000+01:00",
-      "committedAt": "2026-10-24T01:56:30.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/khugepaged: rename mthp_present_ptes bitmap to eligible_ptes",
-      "subsystem": "mm/khugepaged",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "47cda827a05f3dc1e1c05646db7acd430f2cc6d5",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/47cda827a05f3dc1e1c05646db7acd430f2cc6d5",
-      "authoredAt": "2026-10-14T18:11:35.000+01:00",
-      "committedAt": "2026-10-24T01:56:30.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/khugepaged: count collapses where khugepaged makes them",
-      "subsystem": "mm/khugepaged",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b83970d6962d12f0d5a625baafddaa44456bec28",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b83970d6962d12f0d5a625baafddaa44456bec28",
-      "authoredAt": "2026-10-14T18:11:34.000+01:00",
-      "committedAt": "2026-10-24T01:56:30.000-07:00",
-      "authorName": "Kiryl Shutsemau (Meta)",
-      "committerName": "Andrew Morton",
-      "subject": "mm/khugepaged: drop redundant mm_struct pin in madvise_collapse()",
-      "subsystem": "mm/khugepaged",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2f201770cd4a3e3178c53c977aab172085f3d2d4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2f201770cd4a3e3178c53c977aab172085f3d2d4",
-      "authoredAt": "2026-10-14T10:11:01.000-07:00",
-      "committedAt": "2026-10-14T10:13:01.000-07:00",
-      "authorName": "Dmitry Torokhov",
-      "committerName": "Dmitry Torokhov",
-      "subject": "Input: maplecontrol - emit EV_SYN report after reporting events",
-      "subsystem": "input",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "894e4e6084924cfd590968d45fad20908e02ddae",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/894e4e6084924cfd590968d45fad20908e02ddae",
-      "authoredAt": "2026-10-14T19:05:36.000+02:00",
-      "committedAt": "2026-11-03T07:11:23.000-07:00",
-      "authorName": "Krystian Kaniewski",
-      "committerName": "Jens Axboe",
-      "subject": "blk-mq: fix out-of-bounds read in blk_mq_free_rqs",
-      "subsystem": "blk-mq",
-      "assistedBy": [
-        {
-          "raw": "Gemini:gemini-3.5-flash Gemini:gemini-3.1-pro-preview syzbot",
-          "identity": "Gemini:gemini-3.5-flash Gemini:gemini-3.1-pro-preview syzbot",
-          "agent": "Gemini",
-          "model": "gemini-3.5-flash Gemini:gemini-3.1-pro-preview syzbot"
-        }
-      ]
-    },
-    {
-      "sha": "222d04cf55bc5b4b63602454014619c78deda89a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/222d04cf55bc5b4b63602454014619c78deda89a",
-      "authoredAt": "2026-10-14T19:27:02.000+03:00",
-      "committedAt": "2026-10-15T16:53:46.000+01:00",
-      "authorName": "Vladyslav Tymoshchuk",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: qcom: q6asm-dai: wrap the position of a full ring to 0",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "0337b8129cf676b8eb767b2a1f312955760a5460",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0337b8129cf676b8eb767b2a1f312955760a5460",
-      "authoredAt": "2026-10-14T19:27:01.000+03:00",
-      "committedAt": "2026-10-15T16:53:45.000+01:00",
-      "authorName": "Vladyslav Tymoshchuk",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: qcom: q6apm: reset the hw pointer with the fragment queue",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "0ea3e0b196f9dcc17b40ac881a6efef06459975b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0ea3e0b196f9dcc17b40ac881a6efef06459975b",
-      "authoredAt": "2026-10-14T19:27:00.000+03:00",
-      "committedAt": "2026-10-15T16:53:45.000+01:00",
-      "authorName": "Vladyslav Tymoshchuk",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: qcom: q6apm-dai: wrap the position of a full ring to 0",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "d412cb45872099b3eb98e4f27bfecb8a425cfdfc",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d412cb45872099b3eb98e4f27bfecb8a425cfdfc",
-      "authoredAt": "2026-10-14T11:42:06.000-03:00",
-      "committedAt": "2026-11-24T08:49:54.000Z",
-      "authorName": "Cristian Papa",
-      "committerName": "Felix Fietkau",
-      "subject": "wifi: mt76: mt76x02: keep stations registered during watchdog recovery",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fa68f88e6dfa8868c816bde8f289e54efc20ab96",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fa68f88e6dfa8868c816bde8f289e54efc20ab96",
-      "authoredAt": "2026-10-14T14:40:17.000+01:00",
-      "committedAt": "2026-11-05T07:34:48.000+01:00",
-      "authorName": "Julian Braha",
-      "committerName": "Nicolas Schier",
-      "subject": "kconfig: error on reverse range",
-      "subsystem": "kconfig",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "cff211742d534bcf90071a794cf353a8de862e3e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/cff211742d534bcf90071a794cf353a8de862e3e",
-      "authoredAt": "2026-10-14T14:40:16.000+01:00",
-      "committedAt": "2026-11-05T07:34:40.000+01:00",
-      "authorName": "Julian Braha",
-      "committerName": "Nicolas Schier",
-      "subject": "kconfig: add prop_err function to simplify property error handling",
-      "subsystem": "kconfig",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "440ca8a4b69f40088065b9e05ef11373292a254e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/440ca8a4b69f40088065b9e05ef11373292a254e",
-      "authoredAt": "2026-10-14T06:36:32.000-07:00",
-      "committedAt": "2026-10-14T21:16:12.000-03:00",
-      "authorName": "Nirmoy Das",
-      "committerName": "Jason Gunthorpe",
-      "subject": "iommufd: Fix event queue release use-after-free",
-      "subsystem": "iommufd",
-      "assistedBy": [
-        {
-          "raw": "LLM, Specula",
-          "identity": "LLM, Specula",
-          "agent": "LLM, Specula",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "28f3d169f162ca7e803c5a1f7e1bb55bdc915d1c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/28f3d169f162ca7e803c5a1f7e1bb55bdc915d1c",
-      "authoredAt": "2026-10-14T15:33:56.000+02:00",
-      "committedAt": "2026-10-20T11:48:57.000-04:00",
-      "authorName": "Luigi Lauro",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amdgpu: require _PR3 for BOCO",
-      "subsystem": "drm/amdgpu",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "1a039805354a44aab7abb2a6e685212d48b17a5e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/1a039805354a44aab7abb2a6e685212d48b17a5e",
-      "authoredAt": "2026-10-14T15:33:56.000+02:00",
-      "committedAt": "2026-10-20T09:46:51.000-04:00",
-      "authorName": "Luigi Lauro",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amdgpu: require _PR3 for BOCO",
-      "subsystem": "drm/amdgpu",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "3ae91e3079b1504ef162b2884454d5f1421f4eb9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3ae91e3079b1504ef162b2884454d5f1421f4eb9",
-      "authoredAt": "2026-10-14T09:13:58.000-04:00",
-      "committedAt": "2026-10-24T01:56:33.000-07:00",
-      "authorName": "Nickolai Zeldovich",
-      "committerName": "Andrew Morton",
-      "subject": "mm/mlock: use a long for the page count in mlock_fixup()",
-      "subsystem": "mm/mlock",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
         }
       ]
     }
