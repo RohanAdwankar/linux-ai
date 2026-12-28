@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T08:12:01.070Z",
+  "generatedAt": "2026-12-28T19:05:49.121Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 781,
+    "totalCommits": 784,
     "totalSubsystems": 221,
-    "totalAuthors": 255,
-    "totalAgents": 77
+    "totalAuthors": 254,
+    "totalAgents": 76
   },
   "commits": [
     {
@@ -168,24 +168,6 @@
       ]
     },
     {
-      "sha": "75b9be0105222db3fdaa80f16d1dd37c221e1979",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/75b9be0105222db3fdaa80f16d1dd37c221e1979",
-      "authoredAt": "2026-12-17T00:13:18.000+09:00",
-      "committedAt": "2026-12-17T17:54:45.000+09:00",
-      "authorName": "Tianyi Chen",
-      "committerName": "Masami Hiramatsu (Google)",
-      "subject": "docs: tracing: Explain how uprobes handle file replacement",
-      "subsystem": "docs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "5d353714fb45847a841faf7b95bc21eec347249f",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5d353714fb45847a841faf7b95bc21eec347249f",
       "authoredAt": "2026-12-16T23:33:41.000+09:00",
@@ -254,24 +236,6 @@
           "identity": "OpenCode:gpt-6.3-astra",
           "agent": "OpenCode",
           "model": "gpt-6.3-astra"
-        }
-      ]
-    },
-    {
-      "sha": "6a2bf82d9143a219769b077111cf948a151c3f2d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6a2bf82d9143a219769b077111cf948a151c3f2d",
-      "authoredAt": "2026-12-14T17:05:38.000+01:00",
-      "committedAt": "2026-12-17T11:17:04.000-07:00",
-      "authorName": "Tomás Senart",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/waitid: don't copy siginfo on cancellation",
-      "subsystem": "io_uring/waitid",
-      "assistedBy": [
-        {
-          "raw": "Perfloop",
-          "identity": "Perfloop",
-          "agent": "Perfloop",
-          "model": ""
         }
       ]
     },
@@ -876,24 +840,6 @@
       ]
     },
     {
-      "sha": "29993a4d8c8d0338246ffd01e99e40221fa64d9e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/29993a4d8c8d0338246ffd01e99e40221fa64d9e",
-      "authoredAt": "2026-12-07T19:51:32.000Z",
-      "committedAt": "2026-12-08T16:40:03.000Z",
-      "authorName": "Lee Mann",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: tas2783-sdw: only split the stereo stream when the amps share a link",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "5ddc0b2fff32c945a8f0233d23539e458ceff63c",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5ddc0b2fff32c945a8f0233d23539e458ceff63c",
       "authoredAt": "2026-12-07T21:51:28.000+02:00",
@@ -1092,6 +1038,24 @@
       ]
     },
     {
+      "sha": "a8230428bbbec9cd42df94a09cb93ee1862da437",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a8230428bbbec9cd42df94a09cb93ee1862da437",
+      "authoredAt": "2026-12-07T15:12:37.000+01:00",
+      "committedAt": "2026-12-08T10:50:53.000+05:30",
+      "authorName": "Renzo Davoli",
+      "committerName": "Madhavan Srinivasan",
+      "subject": "powerpc/syscall: Return the preset value of skipped syscalls",
+      "subsystem": "powerpc/syscall",
+      "assistedBy": [
+        {
+          "raw": "claude-opus-5-5",
+          "identity": "claude-opus-5-5",
+          "agent": "claude-opus-5-5",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "e1d5b0fb8985e74f992857a2f95274f2c38f690e",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e1d5b0fb8985e74f992857a2f95274f2c38f690e",
       "authoredAt": "2026-12-07T15:12:36.000+01:00",
@@ -1106,6 +1070,42 @@
           "identity": "claude-opus-5-5",
           "agent": "claude-opus-5-5",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "e1d5b0fb8985e74f992857a2f95274f2c38f690e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e1d5b0fb8985e74f992857a2f95274f2c38f690e",
+      "authoredAt": "2026-12-07T15:12:36.000+01:00",
+      "committedAt": "2026-12-08T10:50:53.000+05:30",
+      "authorName": "Renzo Davoli",
+      "committerName": "Madhavan Srinivasan",
+      "subject": "powerpc/syscall: Remove TIF_SYSCALL_RET",
+      "subsystem": "powerpc/syscall",
+      "assistedBy": [
+        {
+          "raw": "claude-opus-5-5",
+          "identity": "claude-opus-5-5",
+          "agent": "claude-opus-5-5",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "c9fdb9f077d11e31e4639d941be4122cd474f9dd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c9fdb9f077d11e31e4639d941be4122cd474f9dd",
+      "authoredAt": "2026-12-07T05:08:02.000Z",
+      "committedAt": "2026-12-09T12:11:08.000-05:00",
+      "authorName": "Jeremy Dean Clifton",
+      "committerName": "Luiz Augusto von Dentz",
+      "subject": "Bluetooth: hci_event: Ignore BR/EDR-only events for non-ACL links",
+      "subsystem": "bluetooth",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -1146,6 +1146,24 @@
       ]
     },
     {
+      "sha": "d38c042e6ea3e15a5388f074188e998a62801988",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d38c042e6ea3e15a5388f074188e998a62801988",
+      "authoredAt": "2026-12-06T17:55:18.000+02:00",
+      "committedAt": "2026-12-17T11:17:10.000+02:00",
+      "authorName": "Miri Korenblit",
+      "committerName": "Miri Korenblit",
+      "subject": "wifi: iwlwifi: mld: stop supporting RFH_QUEUE_CONFIG_CMD version 2",
+      "subsystem": "wifi",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
       "htmlUrl": "https://github.com/torvalds/linux/commit/64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
       "authoredAt": "2026-12-06T17:55:17.000+02:00",
@@ -1153,6 +1171,42 @@
       "authorName": "Miri Korenblit",
       "committerName": "Miri Korenblit",
       "subject": "wifi: iwlwifi: mld: stop supporting PER_PLATFORM_ANT_GAIN_CMD version 7",
+      "subsystem": "wifi",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
+      "authoredAt": "2026-12-06T17:55:17.000+02:00",
+      "committedAt": "2026-12-17T11:17:10.000+02:00",
+      "authorName": "Miri Korenblit",
+      "committerName": "Miri Korenblit",
+      "subject": "wifi: iwlwifi: mld: stop supporting PER_PLATFORM_ANT_GAIN_CMD version 7",
+      "subsystem": "wifi",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "2b702707477c4b60fea843f6ca73593e6f96fc6c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2b702707477c4b60fea843f6ca73593e6f96fc6c",
+      "authoredAt": "2026-12-06T17:55:16.000+02:00",
+      "committedAt": "2026-12-17T11:17:09.000+02:00",
+      "authorName": "Miri Korenblit",
+      "committerName": "Miri Korenblit",
+      "subject": "wifi: iwlwifi: mld: stop supporting PER_CHAIN_LIMIT_OFFSET_CMD version 5",
       "subsystem": "wifi",
       "assistedBy": [
         {
