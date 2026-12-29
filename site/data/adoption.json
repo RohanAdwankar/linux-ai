@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T19:05:49.121Z",
+  "generatedAt": "2026-12-29T02:26:36.082Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 784,
-    "totalSubsystems": 221,
-    "totalAuthors": 254,
-    "totalAgents": 76
+    "totalCommits": 772,
+    "totalSubsystems": 209,
+    "totalAuthors": 263,
+    "totalAgents": 81
   },
   "commits": [
     {
@@ -168,6 +168,24 @@
       ]
     },
     {
+      "sha": "75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/75b9be0105222db3fdaa80f16d1dd37c221e1979",
+      "authoredAt": "2026-12-17T00:13:18.000+09:00",
+      "committedAt": "2026-12-17T17:54:45.000+09:00",
+      "authorName": "Tianyi Chen",
+      "committerName": "Masami Hiramatsu (Google)",
+      "subject": "docs: tracing: Explain how uprobes handle file replacement",
+      "subsystem": "docs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "5d353714fb45847a841faf7b95bc21eec347249f",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5d353714fb45847a841faf7b95bc21eec347249f",
       "authoredAt": "2026-12-16T23:33:41.000+09:00",
@@ -194,6 +212,456 @@
       "committerName": "Takashi Iwai",
       "subject": "ALSA: emux: register only the hwdep device in snd_emux_init_hwdep()",
       "subsystem": "alsa",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "058bd97c012b94ddd5e8d8473d0f0763d6627969",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/058bd97c012b94ddd5e8d8473d0f0763d6627969",
+      "authoredAt": "2026-12-16T09:27:21.000+01:00",
+      "committedAt": "2026-12-16T09:34:30.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "s390/fs3270: Use guard()s",
+      "subsystem": "s390/fs3270",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7d108870ba8c85844c43d4eb0908e06de5fbd764",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7d108870ba8c85844c43d4eb0908e06de5fbd764",
+      "authoredAt": "2026-12-16T09:27:20.000+01:00",
+      "committedAt": "2026-12-16T09:34:30.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: txx9: use guard()s",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "49e94733e7d561c8d63821b3f077848e42dff096",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/49e94733e7d561c8d63821b3f077848e42dff096",
+      "authoredAt": "2026-12-16T09:27:19.000+01:00",
+      "committedAt": "2026-12-16T09:34:30.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: lantiq: use guard()s",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4961c026ff8de1d780880c4f22231089b46d4209",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4961c026ff8de1d780880c4f22231089b46d4209",
+      "authoredAt": "2026-12-16T09:27:18.000+01:00",
+      "committedAt": "2026-12-16T09:34:30.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: kgdboc: use guard()s",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "e719c272f4cc1f93b670aa2962748fdfcb28e00e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e719c272f4cc1f93b670aa2962748fdfcb28e00e",
+      "authoredAt": "2026-12-16T09:27:17.000+01:00",
+      "committedAt": "2026-12-16T09:34:30.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: 8250_pci1xxxx: use guard()s",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "15b917a8ccb312c036577ff28240bc617ef73e79",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/15b917a8ccb312c036577ff28240bc617ef73e79",
+      "authoredAt": "2026-12-16T09:27:16.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: 8250: use guard()s in do_serial8250_{get,set}_rxtrig()",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "5c1fcbb7d2577b56d122c7a257fcbc862beeffff",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5c1fcbb7d2577b56d122c7a257fcbc862beeffff",
+      "authoredAt": "2026-12-16T09:27:15.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: vt_ioctl: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "99669716a2375c10c096f768b8eee77dbe502943",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/99669716a2375c10c096f768b8eee77dbe502943",
+      "authoredAt": "2026-12-16T09:27:14.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_ldisc: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7367b11183a1e44aa5043ad0cb2f58efb75d639d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7367b11183a1e44aa5043ad0cb2f58efb75d639d",
+      "authoredAt": "2026-12-16T09:27:13.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_jobctrl: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "5eb3be861c8725c8fbf3c3a885ff15dc0b8c7453",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5eb3be861c8725c8fbf3c3a885ff15dc0b8c7453",
+      "authoredAt": "2026-12-16T09:27:12.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_io: simplify __tty_fasync()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4802afb17747e48a034cb92d7b2d1c6b9dc08944",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4802afb17747e48a034cb92d7b2d1c6b9dc08944",
+      "authoredAt": "2026-12-16T09:27:11.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_io: use guard() in tty_kopen()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "fc80aff6ecfb67474d7cacf5161bfb478276d050",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/fc80aff6ecfb67474d7cacf5161bfb478276d050",
+      "authoredAt": "2026-12-16T09:27:10.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_io: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "64c10c66fc08e00c3b4bd0f6188f7438b6faca00",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/64c10c66fc08e00c3b4bd0f6188f7438b6faca00",
+      "authoredAt": "2026-12-16T09:27:09.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_buffer: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7d44c2f7fa1c4f66728fdaaaf0e597d98da97a55",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7d44c2f7fa1c4f66728fdaaaf0e597d98da97a55",
+      "authoredAt": "2026-12-16T09:27:08.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: hvc: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "5775533bd1f8bc1af8610391edfd18ad4ede6701",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/5775533bd1f8bc1af8610391edfd18ad4ede6701",
+      "authoredAt": "2026-12-16T09:27:07.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: audit: use guard()s",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "185368ac28bae933464a426f75c17516498ed801",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/185368ac28bae933464a426f75c17516498ed801",
+      "authoredAt": "2026-12-16T09:27:06.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "selinux: use guard()s in flush_unauthorized_files()",
+      "subsystem": "selinux",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "9c830e64bf9497d1163f86e209615991fb9af367",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9c830e64bf9497d1163f86e209615991fb9af367",
+      "authoredAt": "2026-12-16T09:27:05.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "apparmor: use guard()s in revalidate_tty()",
+      "subsystem": "apparmor",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "0bd4b29c4a0160bff416b3ec3fc1cc2ba0ac66c3",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0bd4b29c4a0160bff416b3ec3fc1cc2ba0ac66c3",
+      "authoredAt": "2026-12-16T09:27:04.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: serdev: use guard()s in ttyport_open()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "bf8249fae11c21772d0bc0272265e349d05cdaf3",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bf8249fae11c21772d0bc0272265e349d05cdaf3",
+      "authoredAt": "2026-12-16T09:27:03.000+01:00",
+      "committedAt": "2026-12-16T09:34:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: introduce tty_current guard",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "0f63a26bcca581f0f1cdbf61ff0cde7d49fccf38",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0f63a26bcca581f0f1cdbf61ff0cde7d49fccf38",
+      "authoredAt": "2026-12-15T09:06:40.000+01:00",
+      "committedAt": "2026-12-15T11:27:18.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: vt_ioctl: use list_for_each_entry()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "498ec8d0b5e06f17af21a177c9844680560b8c63",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/498ec8d0b5e06f17af21a177c9844680560b8c63",
+      "authoredAt": "2026-12-15T09:06:04.000+01:00",
+      "committedAt": "2026-12-15T11:27:34.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: make tty_lock_ref() & co. private, drop tty_lock_interruptible_ref()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "d2fa8b78af692a7216bd08c554237eeef6a2cbd9",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d2fa8b78af692a7216bd08c554237eeef6a2cbd9",
+      "authoredAt": "2026-12-15T09:06:03.000+01:00",
+      "committedAt": "2026-12-15T11:27:34.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: use tty_lock() where no reference is needed",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "a147f302200b5c7833cc2e803f35173284b434f6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a147f302200b5c7833cc2e803f35173284b434f6",
+      "authoredAt": "2026-12-15T09:06:02.000+01:00",
+      "committedAt": "2026-12-15T11:27:34.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: introduce tty_lock() & co. without a reference, add a guard",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "2927ee109eabd7b3d774f3bfa4a0e7996bdad11b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/2927ee109eabd7b3d774f3bfa4a0e7996bdad11b",
+      "authoredAt": "2026-12-15T09:06:01.000+01:00",
+      "committedAt": "2026-12-15T11:27:33.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: rename tty_lock() & co. to tty_lock_ref() & co.",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "bf1e634c3d20f12cce2062c62f971cd19762e3e2",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bf1e634c3d20f12cce2062c62f971cd19762e3e2",
+      "authoredAt": "2026-12-15T09:06:00.000+01:00",
+      "committedAt": "2026-12-15T11:27:33.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: introduce and use tty_kopen_finish()",
+      "subsystem": "tty",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -236,6 +704,24 @@
           "identity": "OpenCode:gpt-6.3-astra",
           "agent": "OpenCode",
           "model": "gpt-6.3-astra"
+        }
+      ]
+    },
+    {
+      "sha": "6a2bf82d9143a219769b077111cf948a151c3f2d",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/6a2bf82d9143a219769b077111cf948a151c3f2d",
+      "authoredAt": "2026-12-14T17:05:38.000+01:00",
+      "committedAt": "2026-12-17T11:17:04.000-07:00",
+      "authorName": "Tomás Senart",
+      "committerName": "Jens Axboe",
+      "subject": "io_uring/waitid: don't copy siginfo on cancellation",
+      "subsystem": "io_uring/waitid",
+      "assistedBy": [
+        {
+          "raw": "Perfloop",
+          "identity": "Perfloop",
+          "agent": "Perfloop",
+          "model": ""
         }
       ]
     },
@@ -366,6 +852,24 @@
       ]
     },
     {
+      "sha": "0cf5e2f5d3e4d9f353883f210124e0615c069a30",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/0cf5e2f5d3e4d9f353883f210124e0615c069a30",
+      "authoredAt": "2026-12-12T04:14:25.000-05:00",
+      "committedAt": "2026-12-17T16:05:40.000+01:00",
+      "authorName": "Seungjin Bae",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: typec: ucsi: Use the Swap to DFP/UFP bits for the data role capability",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "ff8eb9f4842f2fc8d676fe62f797c80d4b0776da",
       "htmlUrl": "https://github.com/torvalds/linux/commit/ff8eb9f4842f2fc8d676fe62f797c80d4b0776da",
       "authoredAt": "2026-12-11T20:23:32.000+01:00",
@@ -397,6 +901,132 @@
           "raw": "LLM",
           "identity": "LLM",
           "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "9fad79584d4dfea535eb3c43a83d2ed639a6537f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9fad79584d4dfea535eb3c43a83d2ed639a6537f",
+      "authoredAt": "2026-12-11T10:03:26.000+01:00",
+      "committedAt": "2026-12-11T11:47:53.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: introduce and use tty_close()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "63f10bce655c6aac9d7a69217ec6b663f6b80497",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/63f10bce655c6aac9d7a69217ec6b663f6b80497",
+      "authoredAt": "2026-12-11T10:03:25.000+01:00",
+      "committedAt": "2026-12-11T11:47:34.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: amiserial: eliminate tty_lock()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "549c884464817cec3c09e6074325b92fbb2d565e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/549c884464817cec3c09e6074325b92fbb2d565e",
+      "authoredAt": "2026-12-11T10:03:24.000+01:00",
+      "committedAt": "2026-12-11T11:47:31.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: speakup: do not call tty_ldisc_flush() in spk_ttyio_release()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "b00642e8c9e52a9f4cc272ab1381d565a8ec6e55",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/b00642e8c9e52a9f4cc272ab1381d565a8ec6e55",
+      "authoredAt": "2026-12-11T10:03:23.000+01:00",
+      "committedAt": "2026-12-11T11:47:29.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: tty_mutex: drop unneeded includes",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "1b892b7051192f4de9a493337b118ee71c5f6c32",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1b892b7051192f4de9a493337b118ee71c5f6c32",
+      "authoredAt": "2026-12-11T10:03:22.000+01:00",
+      "committedAt": "2026-12-11T11:47:27.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: speakup: release the tty if opening it fails",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "8681c5f8dec36186a8c23d257854cc0fd152b969",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8681c5f8dec36186a8c23d257854cc0fd152b969",
+      "authoredAt": "2026-12-11T10:03:21.000+01:00",
+      "committedAt": "2026-12-11T11:47:24.000+01:00",
+      "authorName": "Jiri Slaby (SUSE)",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: amiserial: do not start up a hung up port in set_serial_info()",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "09c061d1b2b6e85cfc6d0abfb771d7b744a6de7c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/09c061d1b2b6e85cfc6d0abfb771d7b744a6de7c",
+      "authoredAt": "2026-12-10T21:32:19.000Z",
+      "committedAt": "2026-12-14T18:37:39.000Z",
+      "authorName": "Kelvin Zhang",
+      "committerName": "Jaegeuk Kim",
+      "subject": "f2fs: cache: mark cached block allocations as __GFP_RECLAIMABLE",
+      "subsystem": "f2fs",
+      "assistedBy": [
+        {
+          "raw": "Gemini",
+          "identity": "Gemini",
+          "agent": "Gemini",
           "model": ""
         }
       ]
@@ -840,6 +1470,24 @@
       ]
     },
     {
+      "sha": "29993a4d8c8d0338246ffd01e99e40221fa64d9e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/29993a4d8c8d0338246ffd01e99e40221fa64d9e",
+      "authoredAt": "2026-12-07T19:51:32.000Z",
+      "committedAt": "2026-12-08T16:40:03.000Z",
+      "authorName": "Lee Mann",
+      "committerName": "Mark Brown",
+      "subject": "ASoC: tas2783-sdw: only split the stereo stream when the amps share a link",
+      "subsystem": "asoc",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "5ddc0b2fff32c945a8f0233d23539e458ceff63c",
       "htmlUrl": "https://github.com/torvalds/linux/commit/5ddc0b2fff32c945a8f0233d23539e458ceff63c",
       "authoredAt": "2026-12-07T21:51:28.000+02:00",
@@ -1020,19 +1668,37 @@
       ]
     },
     {
-      "sha": "a8230428bbbec9cd42df94a09cb93ee1862da437",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a8230428bbbec9cd42df94a09cb93ee1862da437",
-      "authoredAt": "2026-12-07T15:12:37.000+01:00",
-      "committedAt": "2026-12-08T10:50:53.000+05:30",
-      "authorName": "Renzo Davoli",
-      "committerName": "Madhavan Srinivasan",
-      "subject": "powerpc/syscall: Return the preset value of skipped syscalls",
-      "subsystem": "powerpc/syscall",
+      "sha": "9e849380e3f87393d956ea59a0896576daf2aff6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9e849380e3f87393d956ea59a0896576daf2aff6",
+      "authoredAt": "2026-12-07T16:22:17.000+01:00",
+      "committedAt": "2026-12-11T15:37:33.000+01:00",
+      "authorName": "Lorenzo Ferrari",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: musb: mediatek: Release the usb_phy before unregistering it",
+      "subsystem": "usb",
       "assistedBy": [
         {
-          "raw": "claude-opus-5-5",
-          "identity": "claude-opus-5-5",
-          "agent": "claude-opus-5-5",
+          "raw": "Claude Opus 5.5 <noreply@anthropic.com>",
+          "identity": "Claude Opus 5.5 <noreply@anthropic.com>",
+          "agent": "Claude Opus 5.5 <noreply@anthropic.com>",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "ca685ee747275524d9d3f3b7d7153a5c36a43254",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ca685ee747275524d9d3f3b7d7153a5c36a43254",
+      "authoredAt": "2026-12-07T14:12:54.000Z",
+      "committedAt": "2026-12-14T18:37:39.000Z",
+      "authorName": "Jan Prusakowski",
+      "committerName": "Jaegeuk Kim",
+      "subject": "f2fs: compress: avoid sleeping in atomic context in f2fs_decompress_cluster()",
+      "subsystem": "f2fs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
           "model": ""
         }
       ]
@@ -1074,38 +1740,20 @@
       ]
     },
     {
-      "sha": "e1d5b0fb8985e74f992857a2f95274f2c38f690e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e1d5b0fb8985e74f992857a2f95274f2c38f690e",
-      "authoredAt": "2026-12-07T15:12:36.000+01:00",
-      "committedAt": "2026-12-08T10:50:53.000+05:30",
-      "authorName": "Renzo Davoli",
-      "committerName": "Madhavan Srinivasan",
-      "subject": "powerpc/syscall: Remove TIF_SYSCALL_RET",
-      "subsystem": "powerpc/syscall",
+      "sha": "898434385bb2a702e0dece358617feb8a0277ee5",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/898434385bb2a702e0dece358617feb8a0277ee5",
+      "authoredAt": "2026-12-07T07:11:05.000Z",
+      "committedAt": "2026-12-10T16:26:58.000Z",
+      "authorName": "Wentao Liang",
+      "committerName": "Jaegeuk Kim",
+      "subject": "f2fs: log the inline-data inode before dropping its reference",
+      "subsystem": "f2fs",
       "assistedBy": [
         {
-          "raw": "claude-opus-5-5",
-          "identity": "claude-opus-5-5",
-          "agent": "claude-opus-5-5",
+          "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "identity": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "agent": "DeepSeek-V4.1-Flash and OpenAI Codex",
           "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c9fdb9f077d11e31e4639d941be4122cd474f9dd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c9fdb9f077d11e31e4639d941be4122cd474f9dd",
-      "authoredAt": "2026-12-07T05:08:02.000Z",
-      "committedAt": "2026-12-09T12:11:08.000-05:00",
-      "authorName": "Jeremy Dean Clifton",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: hci_event: Ignore BR/EDR-only events for non-ACL links",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -1146,24 +1794,6 @@
       ]
     },
     {
-      "sha": "d38c042e6ea3e15a5388f074188e998a62801988",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d38c042e6ea3e15a5388f074188e998a62801988",
-      "authoredAt": "2026-12-06T17:55:18.000+02:00",
-      "committedAt": "2026-12-17T11:17:10.000+02:00",
-      "authorName": "Miri Korenblit",
-      "committerName": "Miri Korenblit",
-      "subject": "wifi: iwlwifi: mld: stop supporting RFH_QUEUE_CONFIG_CMD version 2",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
       "sha": "64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
       "htmlUrl": "https://github.com/torvalds/linux/commit/64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
       "authoredAt": "2026-12-06T17:55:17.000+02:00",
@@ -1171,42 +1801,6 @@
       "authorName": "Miri Korenblit",
       "committerName": "Miri Korenblit",
       "subject": "wifi: iwlwifi: mld: stop supporting PER_PLATFORM_ANT_GAIN_CMD version 7",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/64f98fa54a0ebae6bb0ea55fb94eedf8784c4875",
-      "authoredAt": "2026-12-06T17:55:17.000+02:00",
-      "committedAt": "2026-12-17T11:17:10.000+02:00",
-      "authorName": "Miri Korenblit",
-      "committerName": "Miri Korenblit",
-      "subject": "wifi: iwlwifi: mld: stop supporting PER_PLATFORM_ANT_GAIN_CMD version 7",
-      "subsystem": "wifi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "2b702707477c4b60fea843f6ca73593e6f96fc6c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2b702707477c4b60fea843f6ca73593e6f96fc6c",
-      "authoredAt": "2026-12-06T17:55:16.000+02:00",
-      "committedAt": "2026-12-17T11:17:09.000+02:00",
-      "authorName": "Miri Korenblit",
-      "committerName": "Miri Korenblit",
-      "subject": "wifi: iwlwifi: mld: stop supporting PER_CHAIN_LIMIT_OFFSET_CMD version 5",
       "subsystem": "wifi",
       "assistedBy": [
         {
@@ -1902,6 +2496,24 @@
       ]
     },
     {
+      "sha": "36621eb90166c5b9a128de8f4c0741c531442d17",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/36621eb90166c5b9a128de8f4c0741c531442d17",
+      "authoredAt": "2026-12-03T09:20:08.000+09:00",
+      "committedAt": "2026-12-03T22:02:36.000+01:00",
+      "authorName": "Jaegyun Lee",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: gadget: f_printer: take dev->lock on copy_from_user() failure",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "ZCode:GLM-5.4",
+          "identity": "ZCode:GLM-5.4",
+          "agent": "ZCode",
+          "model": "GLM-5.4"
+        }
+      ]
+    },
+    {
       "sha": "e9d9699e23504269824e7dbb9272576ced3d3b64",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e9d9699e23504269824e7dbb9272576ced3d3b64",
       "authoredAt": "2026-12-02T19:35:03.000Z",
@@ -2484,6 +3096,60 @@
       ]
     },
     {
+      "sha": "28bda34195b0d43e8402ba2704942151c84a5b10",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/28bda34195b0d43e8402ba2704942151c84a5b10",
+      "authoredAt": "2026-11-29T23:02:09.000+09:00",
+      "committedAt": "2026-12-03T23:10:23.000+01:00",
+      "authorName": "Jaegyun Lee",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: gadget: midi2: do not repeat a MIDI 1.0 message at a request boundary",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "ZCode:GLM-5.4",
+          "identity": "ZCode:GLM-5.4",
+          "agent": "ZCode",
+          "model": "GLM-5.4"
+        }
+      ]
+    },
+    {
+      "sha": "9a91856260ef875dd36f103634ef699de3624bae",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/9a91856260ef875dd36f103634ef699de3624bae",
+      "authoredAt": "2026-11-29T22:36:09.000+09:00",
+      "committedAt": "2026-12-03T22:02:02.000+01:00",
+      "authorName": "Jaegyun Lee",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: gadget: f_ncm: check pending NTB tailroom before appending",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "ZCode:GLM-5.4",
+          "identity": "ZCode:GLM-5.4",
+          "agent": "ZCode",
+          "model": "GLM-5.4"
+        }
+      ]
+    },
+    {
+      "sha": "8664af31e097ab04673e97bfa69812cab835c6bc",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/8664af31e097ab04673e97bfa69812cab835c6bc",
+      "authoredAt": "2026-11-29T22:36:08.000+09:00",
+      "committedAt": "2026-12-03T22:01:44.000+01:00",
+      "authorName": "Jaegyun Lee",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: gadget: f_ncm: drop datagrams larger than the NTB",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "ZCode:GLM-5.4",
+          "identity": "ZCode:GLM-5.4",
+          "agent": "ZCode",
+          "model": "GLM-5.4"
+        }
+      ]
+    },
+    {
       "sha": "bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
       "htmlUrl": "https://github.com/torvalds/linux/commit/bccbcbf4de77fc35b4aed0ff2740d1be24b5d79a",
       "authoredAt": "2026-11-29T14:26:59.000+01:00",
@@ -2880,6 +3546,24 @@
       ]
     },
     {
+      "sha": "e158c76742fa35c770eb7348c91d62cc46c23e8a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e158c76742fa35c770eb7348c91d62cc46c23e8a",
+      "authoredAt": "2026-11-27T00:52:48.000-06:00",
+      "committedAt": "2026-12-07T15:15:10.000+01:00",
+      "authorName": "Anh Nguyen Hoang",
+      "committerName": "Helge Deller",
+      "subject": "parisc: pci-dma: Handle allocation failures in arch_dma_alloc()",
+      "subsystem": "parisc",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-fable-5-2",
+          "identity": "Claude:claude-fable-5-2",
+          "agent": "Claude",
+          "model": "claude-fable-5-2"
+        }
+      ]
+    },
+    {
       "sha": "f012b9f95d822249819a8118475784f289d20746",
       "htmlUrl": "https://github.com/torvalds/linux/commit/f012b9f95d822249819a8118475784f289d20746",
       "authoredAt": "2026-11-27T05:46:33.000Z",
@@ -2948,6 +3632,24 @@
           "identity": "OpenCode:claude-fable-5.2",
           "agent": "OpenCode",
           "model": "claude-fable-5.2"
+        }
+      ]
+    },
+    {
+      "sha": "287c2557cdf3a59886c8c9e1790abca366c9096e",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/287c2557cdf3a59886c8c9e1790abca366c9096e",
+      "authoredAt": "2026-11-25T20:52:35.000+01:00",
+      "committedAt": "2026-12-22T22:08:09.000+01:00",
+      "authorName": "Benjamin Cabé",
+      "committerName": "Andi Shyti",
+      "subject": "i2c: tiny-usb: add Zephyr Project VID/PID pair",
+      "subsystem": "i2c",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5",
+          "identity": "Claude:claude-opus-5",
+          "agent": "Claude",
+          "model": "claude-opus-5"
         }
       ]
     },
@@ -3398,6 +4100,24 @@
           "identity": "Claude Opus 5.5",
           "agent": "Claude Opus 5.5",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "cdb314275ffb4797acbaf632a578b19d07363793",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cdb314275ffb4797acbaf632a578b19d07363793",
+      "authoredAt": "2026-11-19T11:53:56.000+01:00",
+      "committedAt": "2026-11-23T12:36:42.000+01:00",
+      "authorName": "Konstantin Komarov",
+      "committerName": "Konstantin Komarov",
+      "subject": "fs/ntfs3: fix -Wmaybe-uninitialized warning in ntfs_ioctl_fitrim",
+      "subsystem": "fs/ntfs3",
+      "assistedBy": [
+        {
+          "raw": "Codex:gpt-5.6-sol",
+          "identity": "Codex:gpt-5.6-sol",
+          "agent": "Codex",
+          "model": "gpt-5.6-sol"
         }
       ]
     },
@@ -4838,6 +5558,24 @@
           "identity": "Claude:claude-opus-5-5 [Claude Code]",
           "agent": "Claude",
           "model": "claude-opus-5-5 [Claude Code]"
+        }
+      ]
+    },
+    {
+      "sha": "23020b4670c44798b0f96f23214250456a17b9e4",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/23020b4670c44798b0f96f23214250456a17b9e4",
+      "authoredAt": "2026-11-07T16:54:43.000+02:00",
+      "committedAt": "2026-11-20T13:31:35.000+01:00",
+      "authorName": "Roman Vivchar",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: mtu3: add SoC platform data for FIFO quirk handling",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "LLM (debugging)",
+          "identity": "LLM (debugging)",
+          "agent": "LLM (debugging)",
+          "model": ""
         }
       ]
     },
@@ -6972,6 +7710,24 @@
       ]
     },
     {
+      "sha": "4aeff0f77f6598fea16c36d1e64aabdee189f620",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4aeff0f77f6598fea16c36d1e64aabdee189f620",
+      "authoredAt": "2026-10-30T16:23:34.000Z",
+      "committedAt": "2026-12-04T18:01:16.000+09:00",
+      "authorName": "Samarth Narang",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: serial: samsung: use dmaengine_terminate_sync() in release_dma",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "021b393ebd54ccd4cb99c63674bb38f080014239",
       "htmlUrl": "https://github.com/torvalds/linux/commit/021b393ebd54ccd4cb99c63674bb38f080014239",
       "authoredAt": "2026-10-30T16:20:41.000Z",
@@ -7076,6 +7832,24 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "e90fdc28148ff8cf6252a1e3f7b8fbdf8db200bd",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/e90fdc28148ff8cf6252a1e3f7b8fbdf8db200bd",
+      "authoredAt": "2026-10-30T20:36:40.000+08:00",
+      "committedAt": "2026-12-04T09:18:28.000+01:00",
+      "authorName": "Zhan Xusheng",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: sysrq: clear the old reset sequence when reset_seq changes",
+      "subsystem": "tty",
+      "assistedBy": [
+        {
+          "raw": "Kiro:claude-opus-5.5",
+          "identity": "Kiro:claude-opus-5.5",
+          "agent": "Kiro",
+          "model": "claude-opus-5.5"
         }
       ]
     },
@@ -7196,6 +7970,24 @@
       "committerName": "Jens Axboe",
       "subject": "block: only fail dma-buf bios that need block layer PI",
       "subsystem": "block",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4f336df4a0916586052f16ed4a32e899c0dc9c3a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4f336df4a0916586052f16ed4a32e899c0dc9c3a",
+      "authoredAt": "2026-10-29T07:12:20.000-07:00",
+      "committedAt": "2026-12-04T09:19:02.000+01:00",
+      "authorName": "Cheng Yongkang",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "tty: n_hdlc: fix duplicated prefix on partial writes",
+      "subsystem": "tty",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -7921,6 +8713,42 @@
           "raw": "LLM (find and analyze the bug)",
           "identity": "LLM (find and analyze the bug)",
           "agent": "LLM (find and analyze the bug)",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "6fa258721873ad476e3eaf2e829ce57519a28f80",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/6fa258721873ad476e3eaf2e829ce57519a28f80",
+      "authoredAt": "2026-10-27T19:38:35.000-04:00",
+      "committedAt": "2026-12-03T22:30:36.000+01:00",
+      "authorName": "Joseph Telaak",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: ehci-pci: Set has_hostpc for TDI EHCI on Intel CE5300",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "73946512200a7a1c92e7efcea9a67e22fd0d4760",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/73946512200a7a1c92e7efcea9a67e22fd0d4760",
+      "authoredAt": "2026-10-27T19:38:34.000-04:00",
+      "committedAt": "2026-12-03T22:30:33.000+01:00",
+      "authorName": "Joseph Telaak",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: ehci-pci: Skip SBRN and port-wake reads on Intel CE5300",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
           "model": ""
         }
       ]
@@ -9006,6 +9834,24 @@
       ]
     },
     {
+      "sha": "1b1833b8f797fc6ee6bbb2363661eae5c0b38cb0",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/1b1833b8f797fc6ee6bbb2363661eae5c0b38cb0",
+      "authoredAt": "2026-10-24T19:43:16.000+08:00",
+      "committedAt": "2026-12-10T16:20:37.000Z",
+      "authorName": "Jiahao Luo",
+      "committerName": "Jaegeuk Kim",
+      "subject": "f2fs: avoid false corruption report for stale file handles",
+      "subsystem": "f2fs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "9b30046de03acb3b3f2135d45af6be7ee0b565b6",
       "htmlUrl": "https://github.com/torvalds/linux/commit/9b30046de03acb3b3f2135d45af6be7ee0b565b6",
       "authoredAt": "2026-10-24T16:02:47.000+08:00",
@@ -9092,6 +9938,24 @@
           "identity": "Claude:claude-opus-5.5",
           "agent": "Claude",
           "model": "claude-opus-5.5"
+        }
+      ]
+    },
+    {
+      "sha": "cc9abbd69b76dc06ab06d842b2e3218706012c42",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cc9abbd69b76dc06ab06d842b2e3218706012c42",
+      "authoredAt": "2026-10-23T14:18:57.000-04:00",
+      "committedAt": "2026-12-03T22:30:01.000+01:00",
+      "authorName": "Shuangpeng Bai",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "usb: isp1760: fix use-after-free when kmem cache setup fails",
+      "subsystem": "usb",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -9222,6 +10086,60 @@
       ]
     },
     {
+      "sha": "f4bc93e900604bd1e436c3193ca1cc8030ebdad6",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f4bc93e900604bd1e436c3193ca1cc8030ebdad6",
+      "authoredAt": "2026-10-22T17:10:26.000-04:00",
+      "committedAt": "2026-12-04T09:14:56.000+01:00",
+      "authorName": "Austin Schlegel",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: tegra: ignore stale DMA completion callbacks",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "4526cbb6f1ed374d996339ba4c0073fbb8c0e537",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/4526cbb6f1ed374d996339ba4c0073fbb8c0e537",
+      "authoredAt": "2026-10-22T17:10:25.000-04:00",
+      "committedAt": "2026-12-04T09:14:53.000+01:00",
+      "authorName": "Austin Schlegel",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: tegra: fix TX DMA descriptor use-after-free",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "78b56a38bb8bfdde25f09ec94fbffe23a0a1c87a",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/78b56a38bb8bfdde25f09ec94fbffe23a0a1c87a",
+      "authoredAt": "2026-10-22T17:10:24.000-04:00",
+      "committedAt": "2026-12-04T09:14:49.000+01:00",
+      "authorName": "Austin Schlegel",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: tegra: fix RX DMA descriptor use-after-free",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "e24bfbc5e20711dafa0cdc2b3325c69de1cff068",
       "htmlUrl": "https://github.com/torvalds/linux/commit/e24bfbc5e20711dafa0cdc2b3325c69de1cff068",
       "authoredAt": "2026-10-22T17:03:37.000-04:00",
@@ -9271,6 +10189,24 @@
           "raw": "LLM Claude",
           "identity": "LLM Claude",
           "agent": "LLM Claude",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "a3f7d42467fc93b33719060fbbdb659c26535c64",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/a3f7d42467fc93b33719060fbbdb659c26535c64",
+      "authoredAt": "2026-10-22T20:36:39.000+01:00",
+      "committedAt": "2026-12-04T17:33:31.000+09:00",
+      "authorName": "Michael McAllister",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "serial: qcom-geni: Set UPSTAT_AUTOCTS for hardware flow control",
+      "subsystem": "serial",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
           "model": ""
         }
       ]
@@ -10032,6 +10968,24 @@
       ]
     },
     {
+      "sha": "33759c15cc3ad31627fbbafafe9cf010ef764b00",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/33759c15cc3ad31627fbbafafe9cf010ef764b00",
+      "authoredAt": "2026-10-21T03:32:57.000Z",
+      "committedAt": "2026-11-04T14:22:45.000+01:00",
+      "authorName": "Carlos Llamas",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "rust_binder: add state_hashed and transactions_hashed files",
+      "subsystem": "rust_binder",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "b24d65da95759ee5638c255f378843252eafcdca",
       "htmlUrl": "https://github.com/torvalds/linux/commit/b24d65da95759ee5638c255f378843252eafcdca",
       "authoredAt": "2026-10-21T10:56:19.000+08:00",
@@ -10698,6 +11652,60 @@
       ]
     },
     {
+      "sha": "36e6c13a7809a6d5893ead70d3de249f3b9a8270",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/36e6c13a7809a6d5893ead70d3de249f3b9a8270",
+      "authoredAt": "2026-10-19T17:16:17.000-04:00",
+      "committedAt": "2026-12-04T09:21:09.000+01:00",
+      "authorName": "Nicolas Pitre",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "vt: add DECRQM support to report mode states",
+      "subsystem": "vt",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "3303a5586873c624e044d3df1a99a29aac8d380f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/3303a5586873c624e044d3df1a99a29aac8d380f",
+      "authoredAt": "2026-10-19T17:16:16.000-04:00",
+      "committedAt": "2026-12-04T09:21:09.000+01:00",
+      "authorName": "Nicolas Pitre",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "vt: add DEC private mode 2027 to control VS16 widening",
+      "subsystem": "vt",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "7a51a3a6ad01892922b79c1eb509da2ff7087b23",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/7a51a3a6ad01892922b79c1eb509da2ff7087b23",
+      "authoredAt": "2026-10-19T17:16:15.000-04:00",
+      "committedAt": "2026-12-04T09:21:09.000+01:00",
+      "authorName": "Nicolas Pitre",
+      "committerName": "Greg Kroah-Hartman",
+      "subject": "vt: don't make VS16 widening depend on earlier screen contents",
+      "subsystem": "vt",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "4f1ce9ffb996a524acf864316479a7806ae500c6",
       "htmlUrl": "https://github.com/torvalds/linux/commit/4f1ce9ffb996a524acf864316479a7806ae500c6",
       "authoredAt": "2026-10-19T21:11:16.000+02:00",
@@ -10760,6 +11768,24 @@
       "committerName": "Andrew Morton",
       "subject": "mm/shrinker: allocate shrinker_info_unit from a dedicated kmem_cache",
       "subsystem": "mm/shrinker",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "bb98353572fe9457f0f98dac640e830370b8d42c",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bb98353572fe9457f0f98dac640e830370b8d42c",
+      "authoredAt": "2026-10-19T18:33:28.000+03:00",
+      "committedAt": "2026-11-02T00:29:01.000Z",
+      "authorName": "Rupesh Majhi",
+      "committerName": "Jonathan Cameron",
+      "subject": "iio: pressure: dps310: wait for a new sample after a ratio change",
+      "subsystem": "iio",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -11174,6 +12200,96 @@
       "committerName": "Takashi Iwai",
       "subject": "ALSA: pcmtest: Pin the module while pattern files are open",
       "subsystem": "alsa",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "467d024b256678dbcd5731d9a1c462640aec7892",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/467d024b256678dbcd5731d9a1c462640aec7892",
+      "authoredAt": "2026-10-19T11:36:20.000+03:00",
+      "committedAt": "2026-11-02T00:29:00.000Z",
+      "authorName": "Paulius Zaleckas",
+      "committerName": "Jonathan Cameron",
+      "subject": "iio: pressure: dps310: add Zilltek ZTS8032 support",
+      "subsystem": "iio",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "bde6eae2e0f856fa1ac3d72bb3d8a7d438a87e84",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/bde6eae2e0f856fa1ac3d72bb3d8a7d438a87e84",
+      "authoredAt": "2026-10-19T11:36:19.000+03:00",
+      "committedAt": "2026-11-02T00:29:00.000Z",
+      "authorName": "Paulius Zaleckas",
+      "committerName": "Jonathan Cameron",
+      "subject": "iio: pressure: dps310: add an OF match table",
+      "subsystem": "iio",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "71cd89885a5e482ffc30c6dbf4c327a37f42427f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/71cd89885a5e482ffc30c6dbf4c327a37f42427f",
+      "authoredAt": "2026-10-19T11:36:18.000+03:00",
+      "committedAt": "2026-11-02T00:29:00.000Z",
+      "authorName": "Paulius Zaleckas",
+      "committerName": "Jonathan Cameron",
+      "subject": "iio: pressure: dps310: add per-chip data",
+      "subsystem": "iio",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "c7d314c8a58e55e77202505b2833d3a30c321abb",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/c7d314c8a58e55e77202505b2833d3a30c321abb",
+      "authoredAt": "2026-10-19T11:36:17.000+03:00",
+      "committedAt": "2026-11-02T00:29:00.000Z",
+      "authorName": "Paulius Zaleckas",
+      "committerName": "Jonathan Cameron",
+      "subject": "dt-bindings: iio: pressure: infineon,dps310: Add Zilltek ZTS8032",
+      "subsystem": "dt-bindings",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "30aa8266a53f14f3a7d135858de87ccd8d1072fb",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/30aa8266a53f14f3a7d135858de87ccd8d1072fb",
+      "authoredAt": "2026-10-19T11:36:16.000+03:00",
+      "committedAt": "2026-11-02T00:29:00.000Z",
+      "authorName": "Paulius Zaleckas",
+      "committerName": "Jonathan Cameron",
+      "subject": "dt-bindings: vendor-prefixes: Add ZillTek Technology",
+      "subsystem": "dt-bindings",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -12570,6 +13686,24 @@
       ]
     },
     {
+      "sha": "ffae3e488cdba88099da30571890e3ce01198a8f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/ffae3e488cdba88099da30571890e3ce01198a8f",
+      "authoredAt": "2026-10-16T09:22:18.000+08:00",
+      "committedAt": "2026-11-02T00:28:53.000Z",
+      "authorName": "Liu Yufei",
+      "committerName": "Jonathan Cameron",
+      "subject": "iio: proximity: Add driver for Vishay VCNL36829",
+      "subsystem": "iio",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "26d7e34b4226709084461a07bf28d9066fa96d8c",
       "htmlUrl": "https://github.com/torvalds/linux/commit/26d7e34b4226709084461a07bf28d9066fa96d8c",
       "authoredAt": "2026-10-16T09:17:13.000+08:00",
@@ -12794,1356 +13928,6 @@
       "committerName": "Ilpo Järvinen",
       "subject": "platform/x86: asus-nb-wmi: Ignore unknown event 0xE5",
       "subsystem": "platform/x86",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6f6a6b9ae0b481b97dac141ae86becdf7bd0b471",
-      "authoredAt": "2026-10-15T23:47:36.000+02:00",
-      "committedAt": "2026-10-16T09:50:54.000+02:00",
-      "authorName": "Vasilij Markin",
-      "committerName": "Lukas Wunner",
-      "subject": "drm/appletbdrm: Add suspend and resume support",
-      "subsystem": "drm/appletbdrm",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "59eb22641f0c526dd064390b11cff99ae87c2858",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/59eb22641f0c526dd064390b11cff99ae87c2858",
-      "authoredAt": "2026-10-15T22:58:00.000+02:00",
-      "committedAt": "2026-10-15T22:26:02.000+01:00",
-      "authorName": "Richard Leitner",
-      "committerName": "Mark Brown",
-      "subject": "spi: imx: fix slab corruption from undersized DMA bounce buffers",
-      "subsystem": "spi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "98bc044d5a5374f8d3605fe55a8e2df6d6fc3f82",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/98bc044d5a5374f8d3605fe55a8e2df6d6fc3f82",
-      "authoredAt": "2026-10-15T19:31:07.000Z",
-      "committedAt": "2026-10-15T14:17:58.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: look up the file before queueing to io-wq",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c74193430febdd120e35936dda3e5aeec3a54405",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c74193430febdd120e35936dda3e5aeec3a54405",
-      "authoredAt": "2026-10-15T19:31:06.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/timeout: don't end a linked timeout with 1",
-      "subsystem": "io_uring/timeout",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b088ae34d4da730dc647261b893a6eb622fe5e1f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b088ae34d4da730dc647261b893a6eb622fe5e1f",
-      "authoredAt": "2026-10-15T19:31:05.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/timeout: no ABS update of multishot timeouts",
-      "subsystem": "io_uring/timeout",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8444de681a179e41a4eb92d5bbe770a0677074a6",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8444de681a179e41a4eb92d5bbe770a0677074a6",
-      "authoredAt": "2026-10-15T19:31:04.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/net: don't retry recv on uncommitted buffers",
-      "subsystem": "io_uring/net",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e1a64bc64897f4c2fe460922c345f2ed8f889b5f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e1a64bc64897f4c2fe460922c345f2ed8f889b5f",
-      "authoredAt": "2026-10-15T19:31:03.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: don't pass restart error codes to userspace",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a3d7ee11289f657aa9af826d8f0844221292a27a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a3d7ee11289f657aa9af826d8f0844221292a27a",
-      "authoredAt": "2026-10-15T19:31:02.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/openclose: keep the lock in io_pipe_fixed()",
-      "subsystem": "io_uring/openclose",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d492dcbb3b81c1c2d0aabef41fa1307093f3a556",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d492dcbb3b81c1c2d0aabef41fa1307093f3a556",
-      "authoredAt": "2026-10-15T19:31:01.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/sqpoll: let the thread sleep on disabled rings",
-      "subsystem": "io_uring/sqpoll",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6e773b5161506a4d0e739eb3aa4667d28f20219c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6e773b5161506a4d0e739eb3aa4667d28f20219c",
-      "authoredAt": "2026-10-15T19:31:00.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/kbuf: handle index wrap in last buffer check",
-      "subsystem": "io_uring/kbuf",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ab4536bf2e5617b04f2d9396f06393c7bbfb071d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ab4536bf2e5617b04f2d9396f06393c7bbfb071d",
-      "authoredAt": "2026-10-15T19:30:59.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/zcrx: fix buffer offsets in areas above 4GB",
-      "subsystem": "io_uring/zcrx",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "21ed976c12f6b77d7ea028a4fe9a08e69a56179f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/21ed976c12f6b77d7ea028a4fe9a08e69a56179f",
-      "authoredAt": "2026-10-15T19:30:58.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/napi: don't busy poll past an expired timeout",
-      "subsystem": "io_uring/napi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9c151648780d89e5446e5f89f3fa2e416c3bb911",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9c151648780d89e5446e5f89f3fa2e416c3bb911",
-      "authoredAt": "2026-10-15T19:30:57.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/napi: make stale entries time out after 60s",
-      "subsystem": "io_uring/napi",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "83cce67298ab1f4d2e9205a49f56975475cdb154",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/83cce67298ab1f4d2e9205a49f56975475cdb154",
-      "authoredAt": "2026-10-15T19:30:56.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/wait: no early -ETIME if min_wait finds work",
-      "subsystem": "io_uring/wait",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "dad82eb1805d76c555224e4030319e3844642b64",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/dad82eb1805d76c555224e4030319e3844642b64",
-      "authoredAt": "2026-10-15T19:30:55.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/timeout: use the right clock for ABS updates",
-      "subsystem": "io_uring/timeout",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3dc2a32cd356ee382aa4a8c7d844c53b2c0ad83b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3dc2a32cd356ee382aa4a8c7d844c53b2c0ad83b",
-      "authoredAt": "2026-10-15T19:30:54.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/timeout: keep repeat count on multishot update",
-      "subsystem": "io_uring/timeout",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c6c0b3eba88c3b13ca11ea112404982e86d58f7a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c6c0b3eba88c3b13ca11ea112404982e86d58f7a",
-      "authoredAt": "2026-10-15T19:30:53.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/timeout: don't skip over reached sequences",
-      "subsystem": "io_uring/timeout",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e4507a62c247081fffe299622c04c6f7c3d98e92",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e4507a62c247081fffe299622c04c6f7c3d98e92",
-      "authoredAt": "2026-10-15T19:30:52.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/fdinfo: fix CQE dump of CQE32 rings",
-      "subsystem": "io_uring/fdinfo",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0feb5bcd2d4261d656729892aef4d643461ea5ac",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0feb5bcd2d4261d656729892aef4d643461ea5ac",
-      "authoredAt": "2026-10-15T19:30:51.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/register: keep 128b SQEs intact on resize",
-      "subsystem": "io_uring/register",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e8dee8d5498c710a22a84076d8ecb661627032b4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e8dee8d5498c710a22a84076d8ecb661627032b4",
-      "authoredAt": "2026-10-15T19:30:50.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/register: handle index wrap when resizing",
-      "subsystem": "io_uring/register",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "0edf1930b8ed3c398d3cbdbafd8f72dbd1a3d9e4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0edf1930b8ed3c398d3cbdbafd8f72dbd1a3d9e4",
-      "authoredAt": "2026-10-15T19:30:49.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/register: don't wrap 32b CQEs when resizing",
-      "subsystem": "io_uring/register",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "79956bb39b4d372eb146955ea159ecb6fba37f5b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/79956bb39b4d372eb146955ea159ecb6fba37f5b",
-      "authoredAt": "2026-10-15T19:30:48.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: don't split 128b SQEs at the SQPOLL cap",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "78f9c9cffef02a290b6e97672aaa9c75df0d21da",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/78f9c9cffef02a290b6e97672aaa9c75df0d21da",
-      "authoredAt": "2026-10-15T19:30:47.000Z",
-      "committedAt": "2026-10-15T14:17:57.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: drop the CQE cache if a refill fails",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3eff68bce25584cded3fb6ec033ff9a1c9913d04",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3eff68bce25584cded3fb6ec033ff9a1c9913d04",
-      "authoredAt": "2026-10-15T19:30:46.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/futex: allocate private hash before waiting",
-      "subsystem": "io_uring/futex",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f2dbe87968a3aef74a11c025776d293b80964d3f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f2dbe87968a3aef74a11c025776d293b80964d3f",
-      "authoredAt": "2026-10-15T19:30:45.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/poll: drop stale double poll entry on rearm",
-      "subsystem": "io_uring/poll",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "356f92f2412686f822383b784fa102924407457a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/356f92f2412686f822383b784fa102924407457a",
-      "authoredAt": "2026-10-15T19:30:44.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/wait: look at all CQ waiters on wake up",
-      "subsystem": "io_uring/wait",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "b88902d8745a701d24275d012f0830e3628e2a22",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b88902d8745a701d24275d012f0830e3628e2a22",
-      "authoredAt": "2026-10-15T19:30:43.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: wake ring pollers for local task_work",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fe6ca13c98b1223f6005f32913ebd32e4df64b77",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fe6ca13c98b1223f6005f32913ebd32e4df64b77",
-      "authoredAt": "2026-10-15T19:30:42.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/cancel: let CANCEL_ALL find parked requests",
-      "subsystem": "io_uring/cancel",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3774e4d4c8533da2caae95556c4d635c7c4f45b8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3774e4d4c8533da2caae95556c4d635c7c4f45b8",
-      "authoredAt": "2026-10-15T19:30:41.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/cancel: recognize \"no timeout\" on 32-bit",
-      "subsystem": "io_uring/cancel",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8aa0e5db4845fb5ac11abe40d7b1cac0656c3ee3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8aa0e5db4845fb5ac11abe40d7b1cac0656c3ee3",
-      "authoredAt": "2026-10-15T19:30:40.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/cancel: don't forget that the work was running",
-      "subsystem": "io_uring/cancel",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "5cb049d2203d7a81a1c1a737c8df4575e71078e3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/5cb049d2203d7a81a1c1a737c8df4575e71078e3",
-      "authoredAt": "2026-10-15T19:30:39.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: don't lose a cancel as io-wq parks a request",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6d2d4c2530e95ff6ddeb98195d49d99dbca14369",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6d2d4c2530e95ff6ddeb98195d49d99dbca14369",
-      "authoredAt": "2026-10-15T19:30:38.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/poll: don't lose a cancel as io-wq arms poll",
-      "subsystem": "io_uring/poll",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e9efeb4fc97b0879512a3c3b995ed448f2487e12",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e9efeb4fc97b0879512a3c3b995ed448f2487e12",
-      "authoredAt": "2026-10-15T19:30:37.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: let cancel find picked up hashed work",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e231d2e8f80d3649ecd3851b7f2abdfbe606c04b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e231d2e8f80d3649ecd3851b7f2abdfbe606c04b",
-      "authoredAt": "2026-10-15T19:30:36.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: don't exit with a creation pending",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ad41f325be1271b22d99353819c90f0d5e45acc8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ad41f325be1271b22d99353819c90f0d5e45acc8",
-      "authoredAt": "2026-10-15T19:30:35.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: don't strand work when a worker exits",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f19c38feb96802ee53a99649d740d2bf630bcce7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f19c38feb96802ee53a99649d740d2bf630bcce7",
-      "authoredAt": "2026-10-15T19:30:34.000Z",
-      "committedAt": "2026-10-15T14:17:56.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: don't go to sleep on pending work",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "68a95c3968895cd198f42baadb23e635fecc5a66",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/68a95c3968895cd198f42baadb23e635fecc5a66",
-      "authoredAt": "2026-10-15T19:30:33.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/mpscq: disable preemption while pushing",
-      "subsystem": "io_uring/mpscq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "76a82c666abf155ad52d5f41043eac77dd3e41d8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/76a82c666abf155ad52d5f41043eac77dd3e41d8",
-      "authoredAt": "2026-10-15T19:30:32.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/cancel: rearm local work wake up before sleep",
-      "subsystem": "io_uring/cancel",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8257f6ec45ee07c6ed933c59d8982b03cc7bc1ca",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8257f6ec45ee07c6ed933c59d8982b03cc7bc1ca",
-      "authoredAt": "2026-10-15T19:30:31.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: don't lose the DEFER_TASKRUN wake up",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "22e643e61b9b6299b42ff7d88bab48bccada8a5d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/22e643e61b9b6299b42ff7d88bab48bccada8a5d",
-      "authoredAt": "2026-10-15T19:30:30.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring: don't flood a cancelling task with task_work",
-      "subsystem": "io_uring",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "436d48a2ed13112d2d27085325838e5bce6b4507",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/436d48a2ed13112d2d27085325838e5bce6b4507",
-      "authoredAt": "2026-10-15T19:30:29.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: don't hide a link from cancellations",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "63c103279a95e82280092f2f4232e91e8117a252",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/63c103279a95e82280092f2f4232e91e8117a252",
-      "authoredAt": "2026-10-15T19:30:28.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/io-wq: don't lose the signal that ends work",
-      "subsystem": "io_uring/io-wq",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "34f5a664c34d3cb62f6bec7f4156754594a7d25b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/34f5a664c34d3cb62f6bec7f4156754594a7d25b",
-      "authoredAt": "2026-10-15T19:30:27.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/wait: don't spin on a stuck overflow list",
-      "subsystem": "io_uring/wait",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4c83e39f4d1944d7146fd06094f2c8053238d55c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4c83e39f4d1944d7146fd06094f2c8053238d55c",
-      "authoredAt": "2026-10-15T19:30:26.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/cmd: don't leave list poison in ->hash_node",
-      "subsystem": "io_uring/cmd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c254eec4364b9f4b4cbdce43be3fb4df5a651a70",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c254eec4364b9f4b4cbdce43be3fb4df5a651a70",
-      "authoredAt": "2026-10-15T19:30:25.000Z",
-      "committedAt": "2026-10-15T13:45:23.000-06:00",
-      "authorName": "Josef Bacik",
-      "committerName": "Jens Axboe",
-      "subject": "io_uring/waitid: own the request before clearing ->head",
-      "subsystem": "io_uring/waitid",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c91e4bbfa9480136a1e41204b1f38fa1750de519",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c91e4bbfa9480136a1e41204b1f38fa1750de519",
-      "authoredAt": "2026-10-15T11:32:48.000-07:00",
-      "committedAt": "2026-10-16T10:18:41.000-07:00",
-      "authorName": "Matthew Brost",
-      "committerName": "Lizhi Hou",
-      "subject": "accel/amdxdna: Wait uninterruptibly for jobs in the HMM invalidate callback",
-      "subsystem": "accel/amdxdna",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d60a5fc09092a79cbfc293226facc0e32f7f23b5",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d60a5fc09092a79cbfc293226facc0e32f7f23b5",
-      "authoredAt": "2026-10-15T14:13:04.000-04:00",
-      "committedAt": "2026-12-11T10:17:50.000+01:00",
-      "authorName": "Zi Yan",
-      "committerName": "Alexander Gordeev",
-      "subject": "s390/mm: Always clear _SEGMENT_ENTRY_READ in pmdp_invalidate()",
-      "subsystem": "s390/mm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8e9bd28236e633238a7773c9dd809bd87a4db1c2",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8e9bd28236e633238a7773c9dd809bd87a4db1c2",
-      "authoredAt": "2026-10-15T20:17:59.000+03:00",
-      "committedAt": "2026-10-19T05:45:07.000-07:00",
-      "authorName": "Asaf Nuri Bertizlioğlu",
-      "committerName": "Guenter Roeck",
-      "subject": "hwmon: (coretemp) Document sysfs numbering and label meaning",
-      "subsystem": "hwmon",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "7f21312381fee99f58b383fa07374da3c614aec4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7f21312381fee99f58b383fa07374da3c614aec4",
-      "authoredAt": "2026-10-16T01:11:38.000+08:00",
-      "committedAt": "2026-10-15T21:52:34.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: mixer: oss: Serialize initial slot construction",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c5b7a30a5172317e1e3cba61d8c9f9c588c497bb",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c5b7a30a5172317e1e3cba61d8c9f9c588c497bb",
-      "authoredAt": "2026-10-16T00:58:38.000+08:00",
-      "committedAt": "2026-10-20T22:29:57.000-07:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Andrew Morton",
-      "subject": "ocfs2/cluster: initialize heartbeat regions before publishing them",
-      "subsystem": "ocfs2/cluster",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fb1baa000d7a0b597ab9eb29b179b03e70e5f6ee",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fb1baa000d7a0b597ab9eb29b179b03e70e5f6ee",
-      "authoredAt": "2026-10-15T11:37:52.000-04:00",
-      "committedAt": "2026-11-02T17:09:00.000-05:00",
-      "authorName": "Luiz Augusto von Dentz",
-      "committerName": "Luiz Augusto von Dentz",
-      "subject": "Bluetooth: hci_sync: Fix invalid Supervision_Timeout in LE Set Default Rate",
-      "subsystem": "bluetooth",
-      "assistedBy": [
-        {
-          "raw": "OpenCode:claude-opus-5.5",
-          "identity": "OpenCode:claude-opus-5.5",
-          "agent": "OpenCode",
-          "model": "claude-opus-5.5"
-        }
-      ]
-    },
-    {
-      "sha": "6f083fbccd5f06889bc08e1182bd02c0383b9121",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6f083fbccd5f06889bc08e1182bd02c0383b9121",
-      "authoredAt": "2026-10-15T10:20:13.000-05:00",
-      "committedAt": "2026-11-06T09:52:11.000+01:00",
-      "authorName": "Danish Khateeb",
-      "committerName": "Ingo Molnar",
-      "subject": "perf/core: Don't send SIGTRAP after exec removed the event",
-      "subsystem": "perf/core",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "293aae0123e1c178c7f76fd7a93bcced41e6663c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/293aae0123e1c178c7f76fd7a93bcced41e6663c",
-      "authoredAt": "2026-10-15T10:43:32.000-04:00",
-      "committedAt": "2026-10-16T19:10:46.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove TRANS_JOIN_NOLOCK",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a09f52a06dc45eba3c739700a9540fadb4d1efff",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a09f52a06dc45eba3c739700a9540fadb4d1efff",
-      "authoredAt": "2026-10-15T10:43:31.000-04:00",
-      "committedAt": "2026-10-16T19:10:46.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: stop reading free space inodes from the commit root",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "86ba02e70d841322c339adfdae328edbbba84545",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/86ba02e70d841322c339adfdae328edbbba84545",
-      "authoredAt": "2026-10-15T10:43:30.000-04:00",
-      "committedAt": "2026-10-16T19:10:46.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: stop special-casing free space inodes in the delalloc accounting",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "557a72b63a018d3375b7d724897a65dd3a94367c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/557a72b63a018d3375b7d724897a65dd3a94367c",
-      "authoredAt": "2026-10-15T10:43:29.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the free space inode special cases from the COW paths",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d6c5cf6c5834de8835500b0bbfb65b293427b127",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d6c5cf6c5834de8835500b0bbfb65b293427b127",
-      "authoredAt": "2026-10-15T10:43:28.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the free space inode ordered extent special cases",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "27b43d2e8f71dd30c784c543f7b17285847c279f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/27b43d2e8f71dd30c784c543f7b17285847c279f",
-      "authoredAt": "2026-10-15T10:43:27.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove BTRFS_RESERVE_FLUSH_FREE_SPACE_INODE",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "28933a094ea7843fd5fd77c5d79190e6fd564f0b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/28933a094ea7843fd5fd77c5d79190e6fd564f0b",
-      "authoredAt": "2026-10-15T10:43:26.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the free space cache trimming ranges",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9fb023c34f5e5bf1b3edf8670c0adda1790f82db",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9fb023c34f5e5bf1b3edf8670c0adda1790f82db",
-      "authoredAt": "2026-10-15T10:43:25.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: replace btrfs_set_free_space_cache_v1_active() with a cleanup helper",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3d10f3cc05d7659fb5fae1c587bf8a9ec5e950df",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3d10f3cc05d7659fb5fae1c587bf8a9ec5e950df",
-      "authoredAt": "2026-10-15T10:43:24.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the SPACE_CACHE mount option flag",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d8a4bb425e6999de91a8d5d53dd3e696109f493e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d8a4bb425e6999de91a8d5d53dd3e696109f493e",
-      "authoredAt": "2026-10-15T10:43:23.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove btrfs_disk_cache_state",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "324ad3a989753f9584f34553fac50d35d8df8bd1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/324ad3a989753f9584f34553fac50d35d8df8bd1",
-      "authoredAt": "2026-10-15T10:43:22.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the v1 space cache load path",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "8d598a2113c6824a9607c48d1f3939bd87f5ec56",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/8d598a2113c6824a9607c48d1f3939bd87f5ec56",
-      "authoredAt": "2026-10-15T10:43:21.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: drop the transaction handle from the prealloc helpers",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6bf076866eb0b321edb2bd1c7a70827ff3b3bcd3",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6bf076866eb0b321edb2bd1c7a70827ff3b3bcd3",
-      "authoredAt": "2026-10-15T10:43:20.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: rename cache_write_mutex to dirty_bgs_update_mutex",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "af8841bbe1f8b38a1e4d97f3559bd67cd262844d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/af8841bbe1f8b38a1e4d97f3559bd67cd262844d",
-      "authoredAt": "2026-10-15T10:43:19.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the v1 space cache write path",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "74c8f34811a3572a29eb52133e7ae89aa852df6e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/74c8f34811a3572a29eb52133e7ae89aa852df6e",
-      "authoredAt": "2026-10-15T10:43:18.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the free space cache endio workqueue",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6cc6b6ebeaccb97760f9763f3c24f1b595d4c2b7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6cc6b6ebeaccb97760f9763f3c24f1b595d4c2b7",
-      "authoredAt": "2026-10-15T10:43:17.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: remove the v1 space cache writeout from the transaction commit",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "fab81e9b9326582233f36d594c44bea9e66f8b52",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/fab81e9b9326582233f36d594c44bea9e66f8b52",
-      "authoredAt": "2026-10-15T10:43:16.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: stop enabling the v1 space cache from the on-disk state",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "4e89aff9ad6fcbec555c38169807c4023f93450f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/4e89aff9ad6fcbec555c38169807c4023f93450f",
-      "authoredAt": "2026-10-15T10:43:15.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: update the inode item when removing a free space inode",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "bca2cf55a7331e6b0ff95ad47fc2a7e8ecc7dc74",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/bca2cf55a7331e6b0ff95ad47fc2a7e8ecc7dc74",
-      "authoredAt": "2026-10-15T10:43:14.000-04:00",
-      "committedAt": "2026-10-16T19:10:45.000+02:00",
-      "authorName": "Tal Zussman",
-      "committerName": "David Sterba",
-      "subject": "btrfs: drop the extent maps of the written part of a failed ordered extent",
-      "subsystem": "btrfs",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "eae743b6d79c4c1c580d042427a247d1a0cb582c",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/eae743b6d79c4c1c580d042427a247d1a0cb582c",
-      "authoredAt": "2026-10-15T22:58:32.000+09:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Jiwoong Wi",
-      "committerName": "Chuck Lever",
-      "subject": "svcrdma: account for inline bytes in Read chunk page budget",
-      "subsystem": "svcrdma",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "e4c7c401c6b9174c0c893084fdaa6a84bd2520d7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e4c7c401c6b9174c0c893084fdaa6a84bd2520d7",
-      "authoredAt": "2026-10-15T14:55:56.000+02:00",
-      "committedAt": "2026-10-16T09:49:01.000+02:00",
-      "authorName": "Antoine Huret",
-      "committerName": "Peter Zijlstra",
-      "subject": "perf: Update cgroup time when rotating multiplexed events",
-      "subsystem": "perf",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "7fa2ad367abe6d3155daefb57331e7fce1a17afd",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7fa2ad367abe6d3155daefb57331e7fce1a17afd",
-      "authoredAt": "2026-10-15T07:33:07.000-04:00",
-      "committedAt": "2026-10-19T11:45:01.000-04:00",
-      "authorName": "Benjamin Coddington",
-      "committerName": "Anna Schumaker",
-      "subject": "NFSv4/flexfiles: fail I/O to the data server once a lock is lost",
-      "subsystem": "nfsv4/flexfiles",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "eeae08f98bda4350baa5a76f37b23fab4fa426f7",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/eeae08f98bda4350baa5a76f37b23fab4fa426f7",
-      "authoredAt": "2026-10-15T11:34:16.000+01:00",
-      "committedAt": "2026-11-09T19:17:57.000+10:00",
-      "authorName": "Matthew Auld",
-      "committerName": "Dave Airlie",
-      "subject": "drm/xe/madvise: use already clamped pat_index",
-      "subsystem": "drm/xe/madvise",
       "assistedBy": [
         {
           "raw": "LLM",
