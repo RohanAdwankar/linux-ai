@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-30T00:41:43.948Z",
+  "generatedAt": "2026-12-30T07:56:44.971Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 772,
-    "totalSubsystems": 209,
+    "totalCommits": 770,
+    "totalSubsystems": 213,
     "totalAuthors": 263,
-    "totalAgents": 81
+    "totalAgents": 82
   },
   "commits": [
     {
@@ -776,6 +776,24 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "sha": "aa91f06bfa6723ea09ea9ebdfa0de59f21c6b24b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/aa91f06bfa6723ea09ea9ebdfa0de59f21c6b24b",
+      "authoredAt": "2026-12-14T09:49:16.000+05:30",
+      "committedAt": "2026-12-23T09:23:28.000+01:00",
+      "authorName": "Aditya Merchant",
+      "committerName": "Ilya Dryomov",
+      "subject": "libceph: use alloc_page() for ceph_pagelist pages",
+      "subsystem": "libceph",
+      "assistedBy": [
+        {
+          "raw": "Claude:mythos-5.2",
+          "identity": "Claude:mythos-5.2",
+          "agent": "Claude",
+          "model": "mythos-5.2"
         }
       ]
     },
@@ -6702,6 +6720,24 @@
       ]
     },
     {
+      "sha": "cbc53c2f9c4938d16a33ebf9d4d603a935084954",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/cbc53c2f9c4938d16a33ebf9d4d603a935084954",
+      "authoredAt": "2026-11-04T02:15:29.000Z",
+      "committedAt": "2026-12-23T09:23:27.000+01:00",
+      "authorName": "Wentao Liang",
+      "committerName": "Ilya Dryomov",
+      "subject": "ceph: drop the mds request if the inline read getattr fails",
+      "subsystem": "ceph",
+      "assistedBy": [
+        {
+          "raw": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "identity": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "agent": "DeepSeek-V4.1-Flash and OpenAI Codex",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "28fe35febc69811a5ad850826f1596425aa31de7",
       "htmlUrl": "https://github.com/torvalds/linux/commit/28fe35febc69811a5ad850826f1596425aa31de7",
       "authoredAt": "2026-11-04T02:14:58.000Z",
@@ -6782,6 +6818,42 @@
       "committerName": "David Sterba",
       "subject": "btrfs: keep drop_progress when resuming snapshot deletion",
       "subsystem": "btrfs",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "11f6aa2e6dfbfec459f971cbf1dbef82437d6805",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/11f6aa2e6dfbfec459f971cbf1dbef82437d6805",
+      "authoredAt": "2026-11-03T14:52:35.000-05:00",
+      "committedAt": "2026-12-16T22:10:44.000+05:30",
+      "authorName": "Frank Li",
+      "committerName": "Vinod Koul",
+      "subject": "async_tx: use dmaengine_prep_dma_(pq|pq_val|interrupt|xor) instead of direct callback",
+      "subsystem": "async_tx",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "f70728fc2700febf0346e1249cead2f421b0a11f",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/f70728fc2700febf0346e1249cead2f421b0a11f",
+      "authoredAt": "2026-11-03T14:52:33.000-05:00",
+      "committedAt": "2026-12-16T22:10:44.000+05:30",
+      "authorName": "Frank Li",
+      "committerName": "Vinod Koul",
+      "subject": "async_tx: replace direct ->device_prep*() calls with standard DMA engine API",
+      "subsystem": "async_tx",
       "assistedBy": [
         {
           "raw": "LLM",
@@ -11454,6 +11526,24 @@
       ]
     },
     {
+      "sha": "afd88e7ad78170040612f608203734156b8a9eb1",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/afd88e7ad78170040612f608203734156b8a9eb1",
+      "authoredAt": "2026-10-20T08:38:55.000+01:00",
+      "committedAt": "2026-11-02T12:41:16.000+05:30",
+      "authorName": "Srinivas Kandagatla",
+      "committerName": "Vinod Koul",
+      "subject": "soundwire: stream: skip bps mismatch check for PDM streams",
+      "subsystem": "soundwire",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "d34a818a331f7e270fa9dc3db3d96f6a0d4fa7ab",
       "htmlUrl": "https://github.com/torvalds/linux/commit/d34a818a331f7e270fa9dc3db3d96f6a0d4fa7ab",
       "authoredAt": "2026-10-20T08:38:53.000+01:00",
@@ -13802,132 +13892,6 @@
       "committerName": "Takashi Iwai",
       "subject": "ALSA: pcm: allow capture reads while draining",
       "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "3f35598ccbe18a6a4e615d81dbbe22ff55e98409",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/3f35598ccbe18a6a4e615d81dbbe22ff55e98409",
-      "authoredAt": "2026-10-15T19:33:05.000-04:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Mike Snitzer",
-      "committerName": "Chuck Lever",
-      "subject": "NFSD: persist a synchronous direct-mode WRITE once, after all of its segments",
-      "subsystem": "nfsd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "364bf2c7472a3383db38311c48998a28ad83705d",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/364bf2c7472a3383db38311c48998a28ad83705d",
-      "authoredAt": "2026-10-15T19:33:04.000-04:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Mike Snitzer",
-      "committerName": "Chuck Lever",
-      "subject": "NFSD: do not use direct I/O for a READ smaller than its alignment",
-      "subsystem": "nfsd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "00241ea4a1062d8b6c0772911203a37f4b40f453",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/00241ea4a1062d8b6c0772911203a37f4b40f453",
-      "authoredAt": "2026-10-15T19:33:03.000-04:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Jonathan Flynn",
-      "committerName": "Chuck Lever",
-      "subject": "NFSD: add direct_misaligned_dontcache debugfs knob",
-      "subsystem": "nfsd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "905d023efd65599f98fae3f98f19f1d4bfd06ac4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/905d023efd65599f98fae3f98f19f1d4bfd06ac4",
-      "authoredAt": "2026-10-15T19:33:02.000-04:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Mike Snitzer",
-      "committerName": "Chuck Lever",
-      "subject": "NFSD: only split a direct-mode WRITE for a worthwhile direct middle",
-      "subsystem": "nfsd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f5d905b9bed368a49d2407e8c02f8f247535323a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f5d905b9bed368a49d2407e8c02f8f247535323a",
-      "authoredAt": "2026-10-15T19:33:01.000-04:00",
-      "committedAt": "2026-12-13T21:13:25.000-05:00",
-      "authorName": "Mike Snitzer",
-      "committerName": "Chuck Lever",
-      "subject": "NFSD: mark the direct middle of a split WRITE IOCB_DONTCACHE as well",
-      "subsystem": "nfsd",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "add870b1dad46c60f48bb3e6cd39594fad966ed0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/add870b1dad46c60f48bb3e6cd39594fad966ed0",
-      "authoredAt": "2026-10-16T00:10:55.000+02:00",
-      "committedAt": "2026-12-14T15:25:17.000+02:00",
-      "authorName": "Seyed Mohammad Mahdi Hosseini",
-      "committerName": "Ilpo Järvinen",
-      "subject": "platform/x86: asus-nb-wmi: Ignore Windows key lock event 0x4F",
-      "subsystem": "platform/x86",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "9c93ef470d296eaa108af47800919083e7313e7f",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/9c93ef470d296eaa108af47800919083e7313e7f",
-      "authoredAt": "2026-10-16T00:10:54.000+02:00",
-      "committedAt": "2026-12-14T15:25:14.000+02:00",
-      "authorName": "Seyed Mohammad Mahdi Hosseini",
-      "committerName": "Ilpo Järvinen",
-      "subject": "platform/x86: asus-nb-wmi: Ignore unknown event 0xE5",
-      "subsystem": "platform/x86",
       "assistedBy": [
         {
           "raw": "LLM",
