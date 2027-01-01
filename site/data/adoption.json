@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T18:48:49.487Z",
+  "generatedAt": "2027-01-01T00:41:22.090Z",
   "source": {
     "repo": "torvalds/linux",
     "query": "repo:torvalds/linux Assisted-by"
   },
   "stats": {
-    "totalCommits": 770,
-    "totalSubsystems": 214,
-    "totalAuthors": 265,
-    "totalAgents": 84
+    "totalCommits": 749,
+    "totalSubsystems": 211,
+    "totalAuthors": 257,
+    "totalAgents": 83
   },
   "commits": [
     {
@@ -152,6 +152,24 @@
           "identity": "DeepSeek:deepseek-v4.1-flash-1214",
           "agent": "DeepSeek",
           "model": "deepseek-v4.1-flash-1214"
+        }
+      ]
+    },
+    {
+      "sha": "811201f08a69d51d7bfe40bc7f8dac82cdf0b52b",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/811201f08a69d51d7bfe40bc7f8dac82cdf0b52b",
+      "authoredAt": "2026-12-19T09:58:34.000+08:00",
+      "committedAt": "2026-12-29T16:10:26.000-05:00",
+      "authorName": "XinCheng Wang",
+      "committerName": "Willem de Bruijn",
+      "subject": "net: wwan: t7xx: Serialize FSM notifier callbacks with unregistration",
+      "subsystem": "net",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
         }
       ]
     },
@@ -3146,6 +3164,24 @@
           "identity": "LLM",
           "agent": "LLM",
           "model": ""
+        }
+      ]
+    },
+    {
+      "sha": "13feaad167f8154c935f349e47cf390d09a9f667",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/13feaad167f8154c935f349e47cf390d09a9f667",
+      "authoredAt": "2026-11-30T16:12:52.000+09:00",
+      "committedAt": "2026-12-28T21:26:18.000+01:00",
+      "authorName": "Kyuwon Cho",
+      "committerName": "Johannes Berg",
+      "subject": "wifi: mac80211: wait for beacon users before releasing the AP channel",
+      "subsystem": "wifi",
+      "assistedBy": [
+        {
+          "raw": "Claude:claude-opus-5-5",
+          "identity": "Claude:claude-opus-5-5",
+          "agent": "Claude",
+          "model": "claude-opus-5-5"
         }
       ]
     },
@@ -13452,6 +13488,24 @@
       ]
     },
     {
+      "sha": "d16b45e4c2a664a9d8e9031db399fb59ceaed666",
+      "htmlUrl": "https://github.com/torvalds/linux/commit/d16b45e4c2a664a9d8e9031db399fb59ceaed666",
+      "authoredAt": "2026-10-16T12:06:59.000-04:00",
+      "committedAt": "2026-12-16T11:57:01.000+10:00",
+      "authorName": "Sasha Levin",
+      "committerName": "Dave Airlie",
+      "subject": "drm/nouveau/tegra: Keep the fuse clock enabled while the GPU is powered",
+      "subsystem": "drm/nouveau/tegra",
+      "assistedBy": [
+        {
+          "raw": "LLM",
+          "identity": "LLM",
+          "agent": "LLM",
+          "model": ""
+        }
+      ]
+    },
+    {
       "sha": "3cb40ea923dce2cf627228b071d7e64b1b8ad89b",
       "htmlUrl": "https://github.com/torvalds/linux/commit/3cb40ea923dce2cf627228b071d7e64b1b8ad89b",
       "authoredAt": "2026-10-16T11:37:41.000-03:00",
@@ -13466,438 +13520,6 @@
           "identity": "Claude:claude-opus-5-5",
           "agent": "Claude",
           "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "d2f7bdfdeac8137e942b32e0badc40e181127d7b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d2f7bdfdeac8137e942b32e0badc40e181127d7b",
-      "authoredAt": "2026-10-16T10:00:43.000-04:00",
-      "committedAt": "2026-10-24T01:56:38.000-07:00",
-      "authorName": "Nickolai Zeldovich",
-      "committerName": "Andrew Morton",
-      "subject": "resource: report a devm_request_resource() conflict under the lock",
-      "subsystem": "resource",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "ce6518e61e3b4bf4f97f7ac6204049b9eba7eb75",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ce6518e61e3b4bf4f97f7ac6204049b9eba7eb75",
-      "authoredAt": "2026-10-16T09:25:10.000-04:00",
-      "committedAt": "2026-11-04T12:04:48.000Z",
-      "authorName": "Nickolai Zeldovich",
-      "committerName": "Harry Yoo (Meta)",
-      "subject": "mempool: fix min_nr exceeding the elements array after concurrent resizes",
-      "subsystem": "mempool",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "c82dba3183ac66ea282e817b12edf735235fc4ac",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/c82dba3183ac66ea282e817b12edf735235fc4ac",
-      "authoredAt": "2026-10-16T21:13:34.000+08:00",
-      "committedAt": "2026-10-24T01:56:38.000-07:00",
-      "authorName": "Muchun Song",
-      "committerName": "Andrew Morton",
-      "subject": "mm: warn on unaligned compound zone device ranges",
-      "subsystem": "mm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "eaefbfc33fc582a8a2daf4106b8305496831e5f8",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/eaefbfc33fc582a8a2daf4106b8305496831e5f8",
-      "authoredAt": "2026-10-16T13:47:57.000+02:00",
-      "committedAt": "2026-11-19T22:40:06.000+01:00",
-      "authorName": "Méven Car",
-      "committerName": "Jiri Kosina",
-      "subject": "HID: logitech-headset: add a battery driver for the PRO X 2",
-      "subsystem": "hid",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5",
-          "identity": "Claude:claude-opus-5",
-          "agent": "Claude",
-          "model": "claude-opus-5"
-        }
-      ]
-    },
-    {
-      "sha": "2cfcd9fa8734c1c526de8a17bda00db0a454e276",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/2cfcd9fa8734c1c526de8a17bda00db0a454e276",
-      "authoredAt": "2026-10-16T12:37:26.000+02:00",
-      "committedAt": "2026-11-23T15:29:11.000-05:00",
-      "authorName": "Karl Mehltretter",
-      "committerName": "Theodore Ts'o",
-      "subject": "ext4: return an error when a journal block is not mapped",
-      "subsystem": "ext4",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "38cb2ef26b6411277826da54c6bcf94523541058",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/38cb2ef26b6411277826da54c6bcf94523541058",
-      "authoredAt": "2026-10-16T11:29:30.000+02:00",
-      "committedAt": "2026-10-16T13:12:11.000+01:00",
-      "authorName": "Art O Cathain",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: amd: acp-config: force SoundWire probe on Dell 14S DS14265",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "974d2712cb15014019595799b3ed68fef5fe9695",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/974d2712cb15014019595799b3ed68fef5fe9695",
-      "authoredAt": "2026-10-16T12:22:58.000+03:00",
-      "committedAt": "2026-10-19T10:03:59.000+02:00",
-      "authorName": "Adrian Ambrozewicz",
-      "committerName": "Bartosz Golaszewski",
-      "subject": "gpiolib: cdev: don't set GPIOD_FLAG_IS_OUT",
-      "subsystem": "gpiolib",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "f4dcbba2ec358f7079daddcda7594dad9746326a",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/f4dcbba2ec358f7079daddcda7594dad9746326a",
-      "authoredAt": "2026-10-16T16:50:30.000+08:00",
-      "committedAt": "2026-11-02T17:33:54.000+10:30",
-      "authorName": "Kyle Hsieh",
-      "committerName": "Andrew Jeffery",
-      "subject": "ARM: dts: aspeed: ventura2: Add Meta ventura2 BMC",
-      "subsystem": "arm",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "6bfe62df93de50425e27831643c2bb06d1b252ec",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/6bfe62df93de50425e27831643c2bb06d1b252ec",
-      "authoredAt": "2026-10-16T15:55:52.000+08:00",
-      "committedAt": "2026-10-21T19:25:29.000-03:00",
-      "authorName": "Changbin Du",
-      "committerName": "Arnaldo Carvalho de Melo",
-      "subject": "perf bench: Add atomic operations benchmark",
-      "subsystem": "perf bench",
-      "assistedBy": [
-        {
-          "raw": "opencode:DeepSeek-V4-Pro",
-          "identity": "opencode:DeepSeek-V4-Pro",
-          "agent": "opencode",
-          "model": "DeepSeek-V4-Pro"
-        }
-      ]
-    },
-    {
-      "sha": "e9ce64dce975a14700e835003847415e29918474",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/e9ce64dce975a14700e835003847415e29918474",
-      "authoredAt": "2026-10-16T07:50:31.000Z",
-      "committedAt": "2026-11-04T13:46:50.000+08:00",
-      "authorName": "Jérémy Jean",
-      "committerName": "Herbert Xu",
-      "subject": "crypto: essiv - fix use-after-free in AEAD path",
-      "subsystem": "crypto",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "25ea03135739225481d82c9d18a5090f3891ba45",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/25ea03135739225481d82c9d18a5090f3891ba45",
-      "authoredAt": "2026-10-16T09:31:32.000+02:00",
-      "committedAt": "2026-10-16T18:46:07.000+02:00",
-      "authorName": "Piotr Gliźniewicz",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: 6fire: add S/PDIF output",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "a050fabb16a5529a83e9d461b99056ae48761f5b",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/a050fabb16a5529a83e9d461b99056ae48761f5b",
-      "authoredAt": "2026-10-16T09:31:31.000+02:00",
-      "committedAt": "2026-10-16T18:46:07.000+02:00",
-      "authorName": "Piotr Gliźniewicz",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: 6fire: add a playback channel map",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "d030561d53cb272bb55ba2dd11aaa609e8240b7e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/d030561d53cb272bb55ba2dd11aaa609e8240b7e",
-      "authoredAt": "2026-10-16T09:31:30.000+02:00",
-      "committedAt": "2026-10-16T18:46:07.000+02:00",
-      "authorName": "Piotr Gliźniewicz",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: 6fire: take stream_mutex in the Digital Thru control",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "7308ce7c8459e994a36a22607e974e3e132a9275",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/7308ce7c8459e994a36a22607e974e3e132a9275",
-      "authoredAt": "2026-10-16T16:25:19.000+09:00",
-      "committedAt": "2026-10-16T22:13:43.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: sta350: Fix definition of Ch2 and Ch3 Volume Bypass controls",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "ea53ab9003d8655cf7e94428de3006e86fbd06a0",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ea53ab9003d8655cf7e94428de3006e86fbd06a0",
-      "authoredAt": "2026-10-16T16:25:18.000+09:00",
-      "committedAt": "2026-10-16T22:13:42.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: sta32x: Fix definition of Ch2 and Ch3 Volume Bypass controls",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "0a9efcb663b5a4d468cbb90de29c6dd3794af124",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/0a9efcb663b5a4d468cbb90de29c6dd3794af124",
-      "authoredAt": "2026-10-16T16:25:17.000+09:00",
-      "committedAt": "2026-10-16T22:13:42.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: tlv320adc3xxx: Fix definition of AGC Target Level control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "ebef9212cb469706e28002a20f9d48307d1fd867",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/ebef9212cb469706e28002a20f9d48307d1fd867",
-      "authoredAt": "2026-10-16T16:25:16.000+09:00",
-      "committedAt": "2026-10-16T22:13:42.000+01:00",
-      "authorName": "HyeongJun An",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: codecs: da732x: Fix definition of ADC2 EQ Overall Volume control",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "57c1c0d172b4bab5be7d44166c405d54db70a200",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/57c1c0d172b4bab5be7d44166c405d54db70a200",
-      "authoredAt": "2026-10-16T15:23:18.000+08:00",
-      "committedAt": "2026-11-03T07:32:14.000-05:00",
-      "authorName": "Wei-Shuo Chen",
-      "committerName": "Michael S. Tsirkin",
-      "subject": "virtio: use consistent virtqueue terminology",
-      "subsystem": "virtio",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "73cc469b0ff7551f8537ea919709973e6dc4f514",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/73cc469b0ff7551f8537ea919709973e6dc4f514",
-      "authoredAt": "2026-10-16T15:11:01.000+08:00",
-      "committedAt": "2026-10-21T22:56:17.000-03:00",
-      "authorName": "Luxiao Xu",
-      "committerName": "Paulo Alcantara",
-      "subject": "smb: client: fix buffer overflow in SMB2_tcon()",
-      "subsystem": "smb",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "59ef9a435499777b8e1c4e0eff52f813c64fb920",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/59ef9a435499777b8e1c4e0eff52f813c64fb920",
-      "authoredAt": "2026-10-16T05:16:36.000+02:00",
-      "committedAt": "2026-10-27T13:55:43.000-04:00",
-      "authorName": "Luigi Lauro",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amd/display: take a runtime PM reference only when a CRTC turns on",
-      "subsystem": "drm/amd/display",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "b456f591f925fbd6b33770d0eec1b51c2f9d41c1",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b456f591f925fbd6b33770d0eec1b51c2f9d41c1",
-      "authoredAt": "2026-10-16T05:16:36.000+02:00",
-      "committedAt": "2026-10-27T17:03:13.000-04:00",
-      "authorName": "Luigi Lauro",
-      "committerName": "Alex Deucher",
-      "subject": "drm/amd/display: take a runtime PM reference only when a CRTC turns on",
-      "subsystem": "drm/amd/display",
-      "assistedBy": [
-        {
-          "raw": "Claude:claude-opus-5-5",
-          "identity": "Claude:claude-opus-5-5",
-          "agent": "Claude",
-          "model": "claude-opus-5-5"
-        }
-      ]
-    },
-    {
-      "sha": "b72f6bb43dec5e89c26adf049056e24e85e5e65e",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/b72f6bb43dec5e89c26adf049056e24e85e5e65e",
-      "authoredAt": "2026-10-15T22:39:12.000-04:00",
-      "committedAt": "2026-11-06T15:04:50.000Z",
-      "authorName": "Myeonghun Pak",
-      "committerName": "Mark Brown",
-      "subject": "ASoC: fsl_esai: Disable reset work before suspending on remove",
-      "subsystem": "asoc",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "5618f6837ef3314e2c581d4c05ec13b7ed975cb4",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/5618f6837ef3314e2c581d4c05ec13b7ed975cb4",
-      "authoredAt": "2026-10-16T10:17:58.000+08:00",
-      "committedAt": "2026-10-16T10:21:56.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: seq: oss: Ignore sync echoes without a write queue",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
-        }
-      ]
-    },
-    {
-      "sha": "db2db2dec96e24d067cc5692ac5eec35830ee8d9",
-      "htmlUrl": "https://github.com/torvalds/linux/commit/db2db2dec96e24d067cc5692ac5eec35830ee8d9",
-      "authoredAt": "2026-10-16T10:02:29.000+08:00",
-      "committedAt": "2026-10-16T10:21:27.000+02:00",
-      "authorName": "Cen Zhang",
-      "committerName": "Takashi Iwai",
-      "subject": "ALSA: vmaster: Protect follower lookup and setup",
-      "subsystem": "alsa",
-      "assistedBy": [
-        {
-          "raw": "LLM",
-          "identity": "LLM",
-          "agent": "LLM",
-          "model": ""
         }
       ]
     }
